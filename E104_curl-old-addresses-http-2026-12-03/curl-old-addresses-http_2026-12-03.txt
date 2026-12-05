@@ -1,0 +1,30 @@
+curl runs from a second computer (Windows curl 8.13.0), 2026-12-03 ~22:30 UTC.
+Prompt lines removed; output otherwise as captured.
+
+== curl -v -m 15 --resolve vintage-erotica-forum.com:80:185.107.58.2 http://vintage-erotica-forum.com/ -o NUL
+*   Trying 185.107.58.2:80...
+* Connected to vintage-erotica-forum.com (185.107.58.2) port 80
+> GET / HTTP/1.1
+> Host: vintage-erotica-forum.com
+* Request completely sent off
+* Empty reply from server   (at 0:00:12)
+curl: (52) Empty reply from server
+
+== control, an unused address in the forums' block:
+== curl -v -m 15 --resolve x.test:80:185.107.58.20 http://x.test/ -o NUL
+*   Trying 185.107.58.20:80...
+* Connected to x.test (185.107.58.20) port 80
+> GET / HTTP/1.1
+> Host: x.test
+* Request completely sent off
+* Empty reply from server   (at 0:00:12)
+curl: (52) Empty reply from server
+
+== curl -v -m 15 --resolve planetsuzy.org:80:185.107.58.1 http://planetsuzy.org/ -o NUL
+*   Trying 185.107.58.1:80...
+* Connected to planetsuzy.org (185.107.58.1) port 80
+> GET / HTTP/1.1
+> Host: planetsuzy.org
+* Request completely sent off
+* Empty reply from server   (at 0:00:11-12)
+curl: (52) Empty reply from server

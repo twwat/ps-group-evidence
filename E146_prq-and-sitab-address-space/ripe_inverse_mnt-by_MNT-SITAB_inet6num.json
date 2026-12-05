@@ -1,0 +1,709 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {
+      "inverse-attribute": [
+        {
+          "value": "mnt-by"
+        }
+      ]
+    },
+    "type-filters": {
+      "type-filter": [
+        {
+          "id": "inet6num"
+        }
+      ]
+    },
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "MNT-SITAB"
+        }
+      ]
+    },
+    "sources": {}
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2001:678:10dc::/48"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2001:678:10dc::/48"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2001:678:10dc::/48"
+            },
+            {
+              "name": "netname",
+              "value": "SE-SITABINFRA-20250731"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-CA2694-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-CA2694-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "sponsoring-org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/MFCI1-RIPE"
+              },
+              "name": "admin-c",
+              "value": "MFCI1-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/MFCI1-RIPE"
+              },
+              "name": "tech-c",
+              "value": "MFCI1-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED PI"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/CLEARMINDS-MNT"
+              },
+              "name": "mnt-by",
+              "value": "CLEARMINDS-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-07-31T11:30:38Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-07-31T11:30:38Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2001:67c:25a4::/48"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2001:67c:25a4::/48"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2001:67c:25a4::/48"
+            },
+            {
+              "name": "netname",
+              "value": "SE-100TB"
+            },
+            {
+              "name": "remarks",
+              "value": "100TB.se IPv6"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "admin-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "tech-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED PI"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-routes",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-domains",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2011-11-22T15:21:48Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2023-02-09T18:00:15Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2a00:1c20:4081:fffe::/64"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4081:fffe::/64"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4081:fffe::/64"
+            },
+            {
+              "name": "netname",
+              "value": "SE-BBTA-SERVERNET"
+            },
+            {
+              "name": "descr",
+              "value": "BBTA Server Network (KST1)"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "admin-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "tech-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2011-09-03T20:39:09Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2018-09-17T16:44:36Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2a00:1c20:4081:ffff::/64"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4081:ffff::/64"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4081:ffff::/64"
+            },
+            {
+              "name": "netname",
+              "value": "SE-I2B-SERVERNET"
+            },
+            {
+              "name": "descr",
+              "value": "I2B Server Network (KST1)"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "admin-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "tech-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2011-09-03T20:39:09Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2018-09-17T16:44:31Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2a00:1c20:4085:1200::/56"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4085:1200::/56"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4085:1200::/56"
+            },
+            {
+              "name": "netname",
+              "value": "SE-I2B-MobileLinksEurope"
+            },
+            {
+              "name": "descr",
+              "value": "Mobile Links Europe AB, Stockholm"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "admin-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "tech-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2013-09-05T16:43:33Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2013-09-05T16:43:33Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2a00:1c20:4089:1200::/56"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4089:1200::/56"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20:4089:1200::/56"
+            },
+            {
+              "name": "netname",
+              "value": "SE-I2B-FRIPROGRAMVARU-SYNDIKATETGBG"
+            },
+            {
+              "name": "descr",
+              "value": "Fri programvaru-syndikatet Gbg, Stockholm"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "admin-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "tech-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2015-01-28T23:15:50Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2015-03-09T10:54:53Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inet6num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inet6num/2a00:1c20::/32"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20::/32"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inet6num",
+              "value": "2a00:1c20::/32"
+            },
+            {
+              "name": "netname",
+              "value": "SE-SITABINFRA-20100226"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "admin-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "tech-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ALLOCATED-BY-RIR"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-HM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-routes",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2010-02-26T12:26:17Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2018-09-17T16:44:26Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

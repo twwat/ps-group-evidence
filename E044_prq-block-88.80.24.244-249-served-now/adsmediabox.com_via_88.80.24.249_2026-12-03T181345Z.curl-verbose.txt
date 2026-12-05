@@ -1,0 +1,27 @@
+* Added adsmediabox.com:443:88.80.24.249 to DNS cache
+* Hostname adsmediabox.com was found in DNS cache
+*   Trying 88.80.24.249:443...
+* Connected to adsmediabox.com (88.80.24.249) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: adsmediabox.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 403 Forbidden
+< Server: nginx
+< Date: Thu, 03 Dec 2026 18:13:45 GMT
+< Content-Type: text/html
+< Content-Length: 146
+< Connection: keep-alive
+< 
+{ [146 bytes data]
+* Connection #0 to host adsmediabox.com left intact

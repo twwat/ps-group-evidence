@@ -1,0 +1,195 @@
+2026-12-04T001256Z  Part 1: HTTPS (openssl s_client, SNI + Host) to 88.80.17.14
+
+=== https://cdn5-static.motherlessmedia.com/images/no_image.jpg
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:58 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+connection: close
+
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty/1.31.9.1</center>
+</body>
+
+=== https://cdn5-thumbs.motherlessmedia.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:13:00 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+connection: close
+
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty/1.31.9.1</center>
+</body>
+
+=== https://cdn-nf.motherlessmedia.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:13:01 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+connection: close
+
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty/1.31.9.1</center>
+</body>
+
+=== https://thumbs2.sendvid.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:13:03 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+connection: close
+
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty/1.31.9.1</center>
+</body>
+
+=== https://cdn.crazyshit.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:13:05 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+connection: close
+
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty/1.31.9.1</center>
+</body>
+
+=== https://zz-made-up-name-7f3a.example/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:13:06 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+connection: close
+
+<html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty/1.31.9.1</center>
+</body>
+
+Part 2: PRQ 88.80.24.240 to .255: default certificate (no name, and asked as motherless.com), and the first response line on 443 and 80 asked as motherless.com, motherless.xxx and a made-up name
+
+##### 88.80.24.240
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10011 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10011 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10017 milliseconds with 0 bytes received
+
+##### 88.80.24.241
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (52) Empty reply from server
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (52) Empty reply from server
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (52) Empty reply from server
+
+##### 88.80.24.242
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10003 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10012 milliseconds with 0 bytes received
+
+##### 88.80.24.243
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10011 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10016 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10010 milliseconds with 0 bytes received
+
+##### 88.80.24.244
+default cert: subject=CN=kaotic.com
+  motherless.com | cert: subject=CN=kaotic.com | https: HTTP/1.1 200 OK | http: 301 162B https://kaotic.com/
+  motherless.xxx | cert: subject=CN=kaotic.com | https: HTTP/1.1 200 OK | http: 301 162B https://kaotic.com/
+  zz-made-up-name-7f3a.example | cert: subject=CN=kaotic.com | https: HTTP/1.1 200 OK | http: 301 162B https://kaotic.com/
+
+##### 88.80.24.245
+default cert: subject=CN=crazyshit.com
+  motherless.com | cert: subject=CN=crazyshit.com | https: HTTP/1.1 301 Moved Permanently | http: 301 162B https://crazyshit.com/
+  motherless.xxx | cert: subject=CN=crazyshit.com | https: HTTP/1.1 301 Moved Permanently | http: 301 162B https://crazyshit.com/
+  zz-made-up-name-7f3a.example | cert: subject=CN=crazyshit.com | https: HTTP/1.1 301 Moved Permanently | http: 301 162B https://crazyshit.com/
+
+##### 88.80.24.246
+default cert: subject=CN=babeforums.org
+  motherless.com | cert: subject=CN=babeforums.org | https: HTTP/1.1 301 Moved Permanently | http: 301 162B http://www.babeforums.org/
+  motherless.xxx | cert: subject=CN=babeforums.org | https: HTTP/1.1 301 Moved Permanently | http: 301 162B http://www.babeforums.org/
+  zz-made-up-name-7f3a.example | cert: subject=CN=babeforums.org | https: HTTP/1.1 301 Moved Permanently | http: 301 162B http://www.babeforums.org/
+
+##### 88.80.24.247
+default cert: subject=CN=collectionofbestporn.com
+  motherless.com | cert: subject=CN=collectionofbestporn.com | https: HTTP/1.1 502 Bad Gateway | http: 404 146B 
+  motherless.xxx | cert: subject=CN=collectionofbestporn.com | https: HTTP/1.1 502 Bad Gateway | http: 404 146B 
+  zz-made-up-name-7f3a.example | cert: subject=CN=collectionofbestporn.com | https: HTTP/1.1 502 Bad Gateway | http: 404 146B 
+
+##### 88.80.24.248
+default cert: subject=CN=imagebam.com
+  motherless.com | cert: subject=CN=imagebam.com | https: HTTP/1.1 301 Moved Permanently | http: 301 162B https://imagebam.com/
+  motherless.xxx | cert: subject=CN=imagebam.com | https: HTTP/1.1 301 Moved Permanently | http: 301 162B https://imagebam.com/
+  zz-made-up-name-7f3a.example | cert: subject=CN=imagebam.com | https: HTTP/1.1 301 Moved Permanently | http: 301 162B https://imagebam.com/
+
+##### 88.80.24.249
+default cert: subject=CN=adsmediabox.com
+  motherless.com | cert: subject=CN=adsmediabox.com | https: HTTP/1.1 403 Forbidden | http: 404 146B 
+  motherless.xxx | cert: subject=CN=adsmediabox.com | https: HTTP/1.1 403 Forbidden | http: 404 146B 
+  zz-made-up-name-7f3a.example | cert: subject=CN=adsmediabox.com | https: HTTP/1.1 403 Forbidden | http: 404 146B 
+
+##### 88.80.24.250
+default cert: subject=CN=motherless.xxx
+  motherless.com | cert: subject=CN=motherless.xxx | https: HTTP/1.1 302 Moved Temporarily | http: 302 138B https://motherless.xxx/
+  motherless.xxx | cert: subject=CN=motherless.xxx | https: HTTP/1.1 502 Bad Gateway | http: 301 162B https://motherless.xxx/
+  zz-made-up-name-7f3a.example | cert: subject=CN=motherless.xxx | https: HTTP/1.1 302 Moved Temporarily | http: 302 138B https://motherless.xxx/
+
+##### 88.80.24.251
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10014 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10006 milliseconds with 0 bytes received
+
+##### 88.80.24.252
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10005 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10009 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10004 milliseconds with 0 bytes received
+
+##### 88.80.24.253
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10014 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10010 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10014 milliseconds with 0 bytes received
+
+##### 88.80.24.254
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10018 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10010 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10013 milliseconds with 0 bytes received
+
+##### 88.80.24.255
+default cert: (no TLS answer)
+  motherless.com | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10012 milliseconds with 0 bytes received
+  motherless.xxx | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10014 milliseconds with 0 bytes received
+  zz-made-up-name-7f3a.example | cert: none | https: no answer | http: 000 0B curl: (28) Operation timed out after 10001 milliseconds with 0 bytes received

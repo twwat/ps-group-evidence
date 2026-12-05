@@ -1,0 +1,35 @@
+Transcription of a screenshot of VirusTotal's relations page for collectionofbestporn.com (2026-12-03 23:43 UTC);
+the screenshot is in E185. Transcribed by Claude from crops; file lists, whois and certificates not transcribed.
+
+Header: collectionofbestporn.com | Registrar Gransy, s.r.o. | Creation Date 13 years ago
+
+Passive DNS Replication (15) (Date resolved | Detections | Resolver | IP)
+2026-07-27 | 0/92 | VirusTotal | 88.80.24.247
+2023-02-25 | 0/92 | VirusTotal | 185.107.82.217
+2019-12-12 | 0/92 | VirusTotal | 46.166.142.228
+2014-12-09 | 0/92 | VirusTotal | 216.177.153.12
+2014-06-25 | 0/92 | VirusTotal | 209.95.37.30
+2014-03-28 | 0/92 | VirusTotal | 198.105.218.4
+2014-03-02 | 0/92 | VirusTotal | 206.190.151.162
+2014-01-14 | 0/92 | VirusTotal | 162.159.246.156
+2014-01-09 | 0/92 | VirusTotal | 162.159.247.156
+2013-12-25 | 0/92 | VirusTotal | 141.101.127.232
+2013-12-24 | 0/92 | VirusTotal | 108.162.200.233
+2013-10-21 | 0/92 | VirusTotal | 95.211.148.242
+2013-10-07 | 0/92 | VirusTotal | 95.211.10.129
+2013-09-02 | 0/92 | VirusTotal | 95.211.13.70
+2013-07-06 | 0/92 | VirusTotal | 185.7.249.1
+
+Subdomains (12) (Subdomain | IPs, "..." = more not shown)
+images.collectionofbestporn.com | 64.210.158.72, 64.210.158.70, 64.210.158.68
+webmail.collectionofbestporn.com | 46.166.142.249
+ds4436.collectionofbestporn.com | 216.177.153.12
+origin.collectionofbestporn.com | 94.199.254.167
+mail.collectionofbestporn.com | 46.166.142.249
+482216u.collectionofbestporn.com | 209.95.37.30
+media.collectionofbestporn.com | 216.177.153.13, 109.123.113.30, 5.135.141.234, ...
+videos.collectionofbestporn.com | 185.107.92.224, 185.107.95.34, 208.99.84.36, ...
+cdn-thumbs.collectionofbestporn.com | 185.107.92.224, 185.107.44.211, 208.99.84.22, ...
+www.collectionofbestporn.com | 88.80.24.247, 185.107.82.217, 46.166.142.228, ...
+cdn.collectionofbestporn.com | 185.107.92.224, 185.107.44.211, 67.22.48.16, ...
+collectionofbestporn.com | 88.80.24.247, 185.107.82.217, 46.166.142.228, ...

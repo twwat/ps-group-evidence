@@ -1,0 +1,74 @@
+=== http://planetsuzy.org/
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://www.planetsuzy.org/
+
+remote_ip=88.80.24.246 ttfb=0.052502 connect=0.028314
+=== http://vintage-erotica-forum.com/
+HTTP/1.1 200 OK
+Server: nginx
+Set-Cookie: bbasessionhash=9a38ddab3015b7a60e6fd33b82f897a6; path=/; domain=.vintage-erotica-forum.com; HttpOnly
+Set-Cookie: bbalastvisit=1796093000; expires=Wed, 01-Dec-2027 02:43:20 GMT; Max-Age=31536000; path=/; domain=.vintage-erotica-forum.com
+Set-Cookie: bbalastactivity=0; expires=Wed, 01-Dec-2027 02:43:20 GMT; Max-Age=31536000; path=/; domain=.vintage-erotica-forum.com
+X-UA-Compatible: IE=7
+Set-Cookie: _cstyle_c=2; expires=Wed, 01-Dec-2027 08:32:06 GMT; Max-Age=31556926; path=/
+Set-Cookie: bbanp_notices_displayed=37; path=/; domain=.vintage-erotica-forum.com
+
+remote_ip=88.80.24.246 ttfb=0.361038 connect=0.026832
+=== https://imgbox.com/
+HTTP/1.1 200 OK
+Server: nginx
+Status: 200 OK
+Access-Control-Max-Age: 3600
+X-Request-Id: d978332a-3c32-4850-aee0-6f617dca0e15
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Cache-Control, Authorization, X-Requested-With
+ETag: "33c1eb5090025d8bf9bcff8fda39b3f4"
+X-Runtime: 0.007366
+Access-Control-Request-Method: GET,POST,OPTIONS
+Set-Cookie: request_method=GET; path=/
+Set-Cookie: _imgbox_session=WFErUDdKR0ZJQzJ1SjBNMmpLaXNNUzJPRVhIa0J3ekxDSWZqZ0x0NmJkNzZrM0h3TzRrZUNoMGFZU0lvVU9YTWppeVlaKy9BbjRNQk54bG5lbmhmSi9XRFJuZlVZWmY1MUVRWUlTVk1jbjV6ZnNoSTBIL1FvQkpoOWxPQzVQcGRzNldxbUxNM2l5dXE3SElFSytJZWEweTc2NTUrdDRvejdaRkY3b0dYT29DODh4V2RhbnZURjVIQVV1VS9iYnd6LS1tbHdkYVlHb05KWFowYnlGSEdyMmR3PT0%3D--88c670c8dfe7341a0b6e4d962d8ca83e9a3467ce; path=/; expires=Wed, 01 Dec 2027 02:43:21 -0000; HttpOnly
+X-Powered-By: Phusion Passenger 5.0.30
+
+remote_ip=88.80.24.248 ttfb=1.467912 connect=0.027547
+=== https://www.imagebam.com/
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: https://imagebam.com/
+
+remote_ip=88.80.24.248 ttfb=0.083419 connect=0.027330
+=== https://www.imagevenue.com/
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: https://imagevenue.com/
+
+remote_ip=88.80.24.248 ttfb=0.089702 connect=0.030235
+=== https://sendvid.com/
+HTTP/1.1 200 OK
+Server: nginx
+Status: 200 OK
+ETag: "a7325bae5dd4cdab9cd698776ccf8170"
+X-XSS-Protection: 1; mode=block
+X-Runtime: 0.022518
+X-Request-Id: cdaee388-f563-4921-ae77-df634f3ae75c
+Set-Cookie: gsc=ImE0NGU1MjczLTk2OTYtNGEyNS05YTc2LWYyZWVlZDUwOGIyOCI%3D--2f8b47f638735246d3754b8c9a42f8c701679485; domain=.sendvid.com; path=/; expires=Sat, 01 Dec 2046 02:43:22 -0000
+Set-Cookie: _sendvid_session=SDkrOHR6d2NEd1NLdlozNTNVdncrZVBzcTFRMDh5a2p3bUxvN3Y1NEZ3bmRZMUJkZFZDU2wzdHNqMlRFb2lEYWgyR3NmeXM0dHRuNHRVd0xURFRPblJnV25lM1JzOXhLNlcyK21LMFZWU29nZEg5L2dkdmhJRTZiNnFtMWx6V1ZVZHIxNVRQUSthWjZQUElZUGY3RkFnPT0tLXpabVl1cnpjUnFNS09uRFdjK2NTK1E9PQ%3D%3D--b0a6e1ca00d151553c3b7facd51b27329d1945cf; path=/; expires=Mon, 31 May 2027 01:43:22 -0000; HttpOnly
+X-Powered-By: Phusion Passenger 5.0.30
+
+remote_ip=88.80.24.247 ttfb=0.131917 connect=0.051869
+=== https://adsmediabox.com/ads.js
+HTTP/1.1 200 OK
+Server: nginx
+Last-Modified: Wed, 29 Jul 2026 09:17:31 GMT
+ETag: "6a69c52b-17"
+
+remote_ip=88.80.24.249 ttfb=0.093521 connect=0.033753
+=== https://images2.imgbox.com/7c/3c/YVEIqA3T_o.png
+HTTP/1.1 200 OK
+Server: nginx
+Last-Modified: Thu, 06 Aug 2026 13:12:33 GMT
+ETag: "6a748841-1f9b"
+
+remote_ip=88.80.24.248 ttfb=0.081323 connect=0.026794
+=== ping 88.80.24.246
+rtt min/avg/max/mdev = 23.999/24.066/24.141/0.057 ms

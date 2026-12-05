@@ -1,0 +1,13 @@
+Google DNS-over-HTTPS, A lookups (with CNAME chain), 2026-12-04
+thumbs2.sendvid.com: status 0 [('CNAME', 'cdn.sendvid.com.'), ('A', '88.80.17.14')]
+thumbs3.sendvid.com: status 0 [('CNAME', 'cdn.sendvid.com.'), ('A', '88.80.17.14')]
+videos2.sendvid.com: status 0 [('CNAME', 'cdn-nf.sendvid.com.'), ('A', '88.80.17.14')]
+cdn.sendvid.com: status 0 [('A', '88.80.17.14')]
+cdn-nf.sendvid.com: status 0 [('A', '88.80.17.14')]
+cdn5-videos.motherlessmedia.com: status 3 []
+cdn-nf.motherlessmedia.com: status 3 []
+media.crazyshit.com: status 0 [('CNAME', 'cdn.crazyshit.com.'), ('A', '88.80.17.14')]
+mediav.crazyshit.com: status 0 [('CNAME', 'cdn.crazyshit.com.'), ('A', '88.80.17.14')]
+cdn.kaotic.com: status 0 [('A', '88.80.17.14')]
+cdn2.kaotic.com: status 0 [('CNAME', 'cdn.kaotic.com.'), ('A', '88.80.17.14')]
+cdns2.kaotic.com: status 0 [('CNAME', 'cdn.kaotic.com.'), ('A', '88.80.17.14')]

@@ -1,0 +1,577 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "198.136.24.0",
+      "length": 21
+    }
+  ],
+  "endAddress": "198.136.31.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-07-29T15:40:50-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-01-16T00:43:57-05:00"
+            }
+          ],
+          "handle": "ABUSE2878-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ABUSE2878-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ABUSE2878-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "Mon-Fri 9-5pm PST"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "abuse"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "119 N 600 W\nOgden\nUT\n84404\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Abuse"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "GorillaServers.com"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@GorillaServers.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-801-752-0084"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-07-29T15:41:01-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-01-16T00:52:10-05:00"
+            }
+          ],
+          "handle": "ARINA106-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ARINA106-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ARINA106-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "remarks": [
+            {
+              "description": [
+                "Mon-Fri 9-5pm PST"
+              ],
+              "title": "Registration Comments"
+            }
+          ],
+          "roles": [
+            "administrative"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "119 N 600 W\nOgden\nUT\n84404\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "ARIN Admin"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "GorillaServers.com"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "arin-admin@GorillaServers.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-801-752-0084"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-07-29T15:41:10-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-01-16T00:57:25-05:00"
+            }
+          ],
+          "handle": "NOC11801-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NOC11801-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NOC11801-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "noc"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "119 N 600 W\nOgden\nUT\n84404\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "NOC"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "GorillaServers.com"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "arin-noc@GorillaServers.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-801-752-0084;ext3"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-07-29T15:41:21-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-01-16T00:58:45-05:00"
+            }
+          ],
+          "handle": "TECHC24-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/TECHC24-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/TECHC24-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "119 N 600 W\nOgden\nUT\n84404\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Tech Contact"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "GorillaServers.com"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "arin-tech@GorillaServers.com"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-801-752-0084;ext3"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-11-25T11:09:46-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2011-01-28T12:14:16-05:00"
+        }
+      ],
+      "handle": "GORIL-3",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/GORIL-3",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/GORIL-3",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "GorillaServers, Inc."
+          ],
+          [
+            "adr",
+            {
+              "label": "119 N 600 W\nOgden\nUT\n84404\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2013-01-31T12:58:50-05:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2012-10-05T13:54:45-04:00"
+    }
+  ],
+  "handle": "NET-198-136-24-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/198.136.24.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-198-136-24-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+    }
+  ],
+  "name": "GSI-198-136-24-0",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/198.136.27.250"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-198-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "remarks": [
+    {
+      "description": [
+        "https://support.GorillaServers.com\r",
+        "Abuse: abuse@GorillaServers.com\r",
+        "Billing: billing@GorillaServers.com\r",
+        "Technical Support: support@GorillaServers.com"
+      ],
+      "title": "Registration Comments"
+    }
+  ],
+  "startAddress": "198.136.24.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

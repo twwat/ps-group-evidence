@@ -1,0 +1,528 @@
+{
+  "handle": "AS50827",
+  "startAutnum": 50827,
+  "endAutnum": 50827,
+  "name": "SPACEDUMP-SPLIT-AS",
+  "status": [
+    "active"
+  ],
+  "entities": [
+    {
+      "handle": "AO1000-RIPE",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Anders Olausson"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ]
+        ]
+      ],
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/autnum/50827",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/AO1000-RIPE"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "MNT-SPACEDUMP",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "MNT-SPACEDUMP"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ]
+        ]
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/autnum/50827",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/MNT-SPACEDUMP"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "ORG-SN138-RIPE",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "SpaceDump IT AB"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ],
+          [
+            "adr",
+            {
+              "label": "Hägnevägen 20B\n52230\nTidaholm\nSWEDEN"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+46765820000"
+          ],
+          [
+            "tel",
+            {
+              "type": "fax"
+            },
+            "text",
+            "+4676"
+          ]
+        ]
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/autnum/50827",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/ORG-SN138-RIPE"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "RIPE-NCC-END-MNT",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "RIPE-NCC-END-MNT"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "org",
+            {},
+            "text",
+            "ORG-NCC1-RIPE"
+          ]
+        ]
+      ],
+      "roles": [
+        "registrant"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/autnum/50827",
+          "rel": "self",
+          "href": "https://rdap.db.ripe.net/entity/RIPE-NCC-END-MNT"
+        },
+        {
+          "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+          "rel": "copyright",
+          "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+        }
+      ],
+      "objectClassName": "entity"
+    },
+    {
+      "handle": "SIAA1-RIPE",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "SpaceDump IT AB - Abuse"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "email",
+            {
+              "type": "abuse"
+            },
+            "text",
+            "abuse@spacedump.se"
+          ]
+        ]
+      ],
+      "roles": [
+        "abuse"
+      ],
+      "entities": [
+        {
+          "handle": "MNT-SPACEDUMP",
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "MNT-SPACEDUMP"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "individual"
+              ]
+            ]
+          ],
+          "roles": [
+            "registrant"
+          ],
+          "links": [
+            {
+              "value": "https://rdap.db.ripe.net/autnum/50827",
+              "rel": "self",
+              "href": "https://rdap.db.ripe.net/entity/MNT-SPACEDUMP"
+            },
+            {
+              "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+              "rel": "copyright",
+              "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+            }
+          ],
+          "objectClassName": "entity"
+        },
+        {
+          "handle": "SIR15-RIPE",
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "SpaceDump IT Registry"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ]
+            ]
+          ],
+          "roles": [
+            "administrative",
+            "technical"
+          ],
+          "links": [
+            {
+              "value": "https://rdap.db.ripe.net/autnum/50827",
+              "rel": "self",
+              "href": "https://rdap.db.ripe.net/entity/SIR15-RIPE"
+            },
+            {
+              "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+              "rel": "copyright",
+              "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+            }
+          ],
+          "objectClassName": "entity"
+        }
+      ],
+      "objectClassName": "entity"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "rdap-up",
+      "href": "https://rdap.db.ripe.net/autnums/rirSearch1/rdap-up/AS50827",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "rdap-up rdap-active",
+      "href": "https://rdap.db.ripe.net/autnums/rirSearch1/rdap-up/AS50827?status=active",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "rdap-down",
+      "href": "https://rdap.db.ripe.net/autnums/rirSearch1/rdap-down/AS50827",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "rdap-top",
+      "href": "https://rdap.db.ripe.net/autnums/rirSearch1/rdap-top/AS50827",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "rdap-top rdap-active",
+      "href": "https://rdap.db.ripe.net/autnums/rirSearch1/rdap-top/AS50827?status=active",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "rdap-bottom",
+      "href": "https://rdap.db.ripe.net/autnums/rirSearch1/rdap-bottom/AS50827",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.db.ripe.net/autnum/50827",
+      "rel": "self",
+      "href": "https://rdap.db.ripe.net/autnum/50827",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "http://www.ripe.net/data-tools/support/documentation/terms",
+      "rel": "copyright",
+      "href": "http://www.ripe.net/data-tools/support/documentation/terms"
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2010-03-31T12:15:49Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2018-09-04T10:49:51Z"
+    }
+  ],
+  "rdapConformance": [
+    "nro_rdap_profile_asn_flat_0",
+    "rirSearch1",
+    "autnums",
+    "cidr0",
+    "rdap_level_0",
+    "nro_rdap_profile_0",
+    "redacted"
+  ],
+  "notices": [
+    {
+      "title": "Filtered",
+      "description": [
+        "This output has been filtered."
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit:"
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/autnum/50827",
+          "rel": "inaccuracy-report",
+          "href": "https://www.ripe.net/contact-form?topic=ripe_dbm&show_form=true",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "RIPE"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the RIPE Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.db.ripe.net/autnum/50827",
+          "rel": "terms-of-service",
+          "href": "http://www.ripe.net/db/support/db-terms-conditions.pdf",
+          "type": "application/pdf"
+        }
+      ]
+    }
+  ],
+  "port43": "whois.ripe.net",
+  "objectClassName": "autnum",
+  "redacted": [
+    {
+      "name": {
+        "description": "Personal phone information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='AO1000-RIPE')].vcardArray[1][?(@[0]=='phone')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal e-mail information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='AO1000-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal address information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='AO1000-RIPE')].vcardArray[1][?(@[0]=='address')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal e-mail information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='ORG-SN138-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal phone information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='SIAA1-RIPE')].vcardArray[1][?(@[0]=='phone')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal e-mail information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='SIAA1-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+      "method": "removal"
+    },
+    {
+      "name": {
+        "description": "Personal address information"
+      },
+      "reason": {
+        "description": "Personal data"
+      },
+      "prePath": "$.entities[?(@.handle=='SIAA1-RIPE')].vcardArray[1][?(@[0]=='address')]",
+      "method": "removal"
+    }
+  ]
+}

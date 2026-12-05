@@ -1,0 +1,706 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "386C7C2A7BCCA70792DA136B260A1BC5",
+          "loaderId": "386C7C2A7BCCA70792DA136B260A1BC5",
+          "documentURL": "http://collectionofbestporn.com/",
+          "request": {
+            "url": "http://collectionofbestporn.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 15523795.3102,
+          "wallTime": 1785132532.16268,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "https://collectionofbestporn.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "http://collectionofbestporn.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "secure"
+          },
+          "type": "Document",
+          "frameId": "C5EA74D8D886CEC3ABF60C3707BFD184",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "386C7C2A7BCCA70792DA136B260A1BC5",
+            "loaderId": "386C7C2A7BCCA70792DA136B260A1BC5",
+            "documentURL": "http://collectionofbestporn.com/",
+            "request": {
+              "url": "http://collectionofbestporn.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 15523792.303709,
+            "wallTime": 1785132529.156177,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "C5EA74D8D886CEC3ABF60C3707BFD184",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "386C7C2A7BCCA70792DA136B260A1BC5",
+            "loaderId": "386C7C2A7BCCA70792DA136B260A1BC5",
+            "documentURL": "https://collectionofbestporn.com/",
+            "request": {
+              "url": "https://collectionofbestporn.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 15523792.305119,
+            "wallTime": 1785132529.157591,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://collectionofbestporn.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://collectionofbestporn.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "C5EA74D8D886CEC3ABF60C3707BFD184",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "386C7C2A7BCCA70792DA136B260A1BC5",
+            "loaderId": "386C7C2A7BCCA70792DA136B260A1BC5",
+            "documentURL": "http://collectionofbestporn.com/",
+            "request": {
+              "url": "http://collectionofbestporn.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 15523795.3102,
+            "wallTime": 1785132532.16268,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "https://collectionofbestporn.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "http://collectionofbestporn.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "secure"
+            },
+            "type": "Document",
+            "frameId": "C5EA74D8D886CEC3ABF60C3707BFD184",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 360,
+          "dataLength": 548,
+          "requestId": "386C7C2A7BCCA70792DA136B260A1BC5",
+          "type": "Document",
+          "response": {
+            "url": "http://collectionofbestporn.com/",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Connection": "keep-alive",
+              "Content-Encoding": "gzip",
+              "Content-Type": "text/html",
+              "Date": "Mon, 27 Jul 2026 06:08:52 GMT",
+              "Server": "nginx",
+              "Transfer-Encoding": "chunked"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.247",
+            "remotePort": 80,
+            "encodedDataLength": 179,
+            "timing": {
+              "requestTime": 15523795.312264,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.081,
+              "sendEnd": 0.121,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 34.194,
+              "receiveHeadersEnd": 35.568
+            },
+            "responseTime": 1785132532198.922,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "insecure"
+          },
+          "hasExtraInfo": true,
+          "hash": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+          "size": 548,
+          "asn": {
+            "ip": "88.80.24.247",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "2377763.2",
+          "loaderId": "386C7C2A7BCCA70792DA136B260A1BC5",
+          "documentURL": "http://collectionofbestporn.com/",
+          "request": {
+            "url": "http://collectionofbestporn.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "Referer": "http://collectionofbestporn.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 15523795.363218,
+          "wallTime": 1785132532.215714,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "C5EA74D8D886CEC3ABF60C3707BFD184",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 360,
+          "dataLength": 548,
+          "requestId": "2377763.2",
+          "type": "Other",
+          "response": {
+            "url": "http://collectionofbestporn.com/favicon.ico",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Transfer-Encoding": "chunked",
+              "Content-Encoding": "gzip",
+              "Date": "Mon, 27 Jul 2026 06:08:52 GMT",
+              "Content-Type": "text/html",
+              "Server": "nginx",
+              "Connection": "keep-alive"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.247",
+            "remotePort": 80,
+            "encodedDataLength": 179,
+            "timing": {
+              "requestTime": 15523795.363757,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.169,
+              "sendEnd": 0.218,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 34.424,
+              "receiveHeadersEnd": 34.638
+            },
+            "responseTime": 1785132532250.645,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "insecure"
+          },
+          "hasExtraInfo": true,
+          "hash": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+          "size": 548,
+          "asn": {
+            "ip": "88.80.24.247",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1785132532203.371,
+          "url": "http://collectionofbestporn.com/"
+        }
+      },
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1785132532251.635,
+          "url": "http://collectionofbestporn.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-07-27T06:08:49.152Z",
+      "frameStartedLoading": "2026-07-27T06:08:49.155Z",
+      "frameNavigated": "2026-07-27T06:08:52.203Z",
+      "domContentEventFired": "2026-07-27T06:08:52.213Z",
+      "frameStoppedLoading": "2026-07-27T06:08:52.215Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://collectionofbestporn.com/",
+        "to": "https://collectionofbestporn.com/",
+        "status": 307
+      },
+      {
+        "from": "https://collectionofbestporn.com/",
+        "to": "http://collectionofbestporn.com/",
+        "status": 307
+      }
+    ],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "88.80.24.247"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "asns": [
+      "33837"
+    ],
+    "domains": [
+      "collectionofbestporn.com"
+    ],
+    "servers": [
+      "nginx"
+    ],
+    "urls": [
+      "http://collectionofbestporn.com/",
+      "http://collectionofbestporn.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": [
+      "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "collectionofbestporn.com",
+            "rank": 776354
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "88.80.24.247",
+            "geoip": {
+              "country": "SE",
+              "region": "",
+              "timezone": "Europe/Stockholm",
+              "city": "",
+              "ll": [
+                59.3247,
+                18.056
+              ],
+              "country_name": "Sweden",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "88.80.24.247",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          }
+        ]
+      },
+      "wappa": {
+        "data": []
+      },
+      "rdns": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS33837",
+    "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+    "city": "",
+    "country": "SE",
+    "domain": "collectionofbestporn.com",
+    "ip": "88.80.24.247",
+    "server": "nginx",
+    "url": "http://collectionofbestporn.com/",
+    "apexDomainAgeDays": 4596,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "404 Not Found",
+    "domainAgeDays": 4596,
+    "umbrellaRank": 776354,
+    "apexDomain": "collectionofbestporn.com",
+    "status": "404"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "domain": "collectionofbestporn.com",
+        "size": 1096,
+        "encodedSize": 720,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "collectionofbestporn.com"
+        ],
+        "ip": "88.80.24.247",
+        "asn": {
+          "ip": "88.80.24.247",
+          "asn": "33837",
+          "country": "SE",
+          "description": "PRQ-AS Fredrik Holmqvist, SE",
+          "name": "PRQ-AS Fredrik Holmqvist",
+          "route": "88.80.16.0/20"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "SE",
+          "region": "",
+          "timezone": "Europe/Stockholm",
+          "city": "",
+          "ll": [
+            59.3247,
+            18.056
+          ],
+          "country_name": "Sweden",
+          "metro": 0
+        },
+        "size": 1096,
+        "encodedSize": 720,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 1096,
+        "encodedSize": 720,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "regDomain": "collectionofbestporn.com",
+        "size": 1096,
+        "encodedSize": 720,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": "SE"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 548,
+        "encodedSize": 360,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.247"
+        ],
+        "type": "Other",
+        "compression": "1.5",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 548,
+        "encodedSize": 360,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.247"
+        ],
+        "type": "Document",
+        "compression": "1.5",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 1096,
+        "encodedSize": 720,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "server": "nginx"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 1096,
+        "encodedSize": 720,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "protocols": {},
+        "securityState": "insecure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "DE"
+  },
+  "task": {
+    "method": "api",
+    "source": "9174b71b",
+    "tags": [
+      "tranco_l76g4"
+    ],
+    "time": "2026-07-27T06:08:58.746Z",
+    "url": "http://collectionofbestporn.com/",
+    "uuid": "019fa230-b4ef-72ee-bb7e-cd9ed6541096",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019fa230-b4ef-72ee-bb7e-cd9ed6541096/",
+    "screenshotURL": "https://urlscan.io/screenshots/019fa230-b4ef-72ee-bb7e-cd9ed6541096.png",
+    "domURL": "https://urlscan.io/dom/019fa230-b4ef-72ee-bb7e-cd9ed6541096/",
+    "domain": "collectionofbestporn.com",
+    "apexDomain": "collectionofbestporn.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -89,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

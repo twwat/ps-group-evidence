@@ -1,0 +1,28 @@
+* Added planetsuzy.org:443:88.80.24.246 to DNS cache
+* Hostname planetsuzy.org was found in DNS cache
+*   Trying 88.80.24.246:443...
+* Connected to planetsuzy.org (88.80.24.246) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: planetsuzy.org
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 301 Moved Permanently
+< Server: nginx
+< Date: Thu, 03 Dec 2026 18:13:35 GMT
+< Content-Type: text/html
+< Content-Length: 162
+< Connection: keep-alive
+< Location: http://planetsuzy.org/
+< 
+{ [162 bytes data]
+* Connection #0 to host planetsuzy.org left intact

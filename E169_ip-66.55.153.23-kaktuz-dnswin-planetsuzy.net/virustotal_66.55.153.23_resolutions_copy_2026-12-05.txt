@@ -1,0 +1,9 @@
+Pasted copy of VirusTotal's page for IP 66.55.153.23, Passive DNS Replication section, 2026-12-05.
+Columns: Date resolved | Detections | Resolver | Domain
+
+2020-12-11 | 0/92 | VirusTotal | dev.kaktuz.net
+2019-11-28 | 0/92 | VirusTotal | ns3.dnswin.com
+2019-09-26 | 0/92 | VirusTotal | planetsuzy.net
+2014-11-27 | 0/92 | VirusTotal | ns3.trafficbroker.com
+2014-05-02 | 0/92 | VirusTotal | www.planetsuzy.net
+2013-04-01 | 0/92 | VirusTotal | stats.adsbookie.com

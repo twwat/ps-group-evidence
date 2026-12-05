@@ -1,0 +1,10 @@
+Pasted text, 2026-12-04 (source not stated; undated). Addresses for two motherless.com mail names:
+
+smtp.motherless.com
+46.166.188.37
+46.166.188.36
+46.166.188.38
+
+pop3.motherless.com
+185.107.81.234
+185.107.81.233

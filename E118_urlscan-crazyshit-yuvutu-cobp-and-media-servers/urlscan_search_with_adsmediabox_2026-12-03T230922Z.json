@@ -1,0 +1,10 @@
+{
+  "query": "domain:adsmediabox.com AND page.domain:(crazyshit.com OR www.crazyshit.com OR yuvutu.com OR www.yuvutu.com OR collectionofbestporn.com OR www.collectionofbestporn.com)",
+  "response": {
+    "results": [],
+    "total": 0,
+    "took": 26,
+    "has_more": false,
+    "search_date_limit_days": 365
+  }
+}

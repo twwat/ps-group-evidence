@@ -1,0 +1,85 @@
+rch results (11 / 11, sorted by date, took 40ms)
+	URL	Age	Size		IPs		
+1
+	Public
+200URL: crazyshit.com/login/
+Redirect from: www.crazyshit.com/login/
+IP: 172.67.222.130 - Server: cloudflare
+	11 days
+Via: manual
+	191 KB	13	5	3	
+2
+	Public
+URL: crazyshit.com/
+Tags: tranco_l76g4
+	2 months
+Via: api
+	359 KB	2	1	0	
+3
+	Public
+522URL: www.crazyshit.com/login/
+IP: 104.21.54.19 - Server: cloudflare
+	4 months
+Via: manual
+	17 KB	8	2	1	
+4
+	Public
+522URL: crazyshit.com/
+IP: 172.67.222.130 - Server: cloudflare
+	4 months
+Via: manual
+	17 KB	8	2	1	
+5
+	Public
+200URL: www.crazyshit.com/login/
+IP: 104.21.54.19 - Server: cloudflare
+	5 months
+Via: manual
+	196 KB	13	6	2	
+6
+	Public
+URL: crazyshit.com/
+	5 months
+Via: api
+		1	1	0	
+7
+	Public
+403URL: mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer...
+IP: 88.208.31.2 - Server: nginx/1.20.1
+GeoIP: NL - AS39572 (ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL)
+	8 months
+Via: manual
+	224 B	2	1	1	
+8
+	Public
+403URL: mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer...
+IP: 88.208.31.2 - Server: nginx/1.20.1
+GeoIP: NL - AS39572 (ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL)
+	8 months
+Via: manual
+	224 B	2	1	1	
+9
+	Public
+200URL: crazyshit.com/
+IP: 172.67.222.130 - Server: cloudflare
+	8 months
+Via: api
+	60 KB	55	3	1	
+10
+	Public
+403URL: mediav.crazyshit.com/
+IP: 88.208.31.2 - Server: nginx/1.20.1
+GeoIP: NL - AS39572 (ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL)
+	9 months
+Via: manual
+	235 B	2	1	1	
+11
+	Public
+404URL: media.crazyshit.com/
+IP: 45.133.44.3 - Server: nginx/1.26.0
+GeoIP: US - AS39572 (ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL)
+	11 months
+Via: manual
+	2 KB	2	1	1	
+
+(11 results in total, 11 s

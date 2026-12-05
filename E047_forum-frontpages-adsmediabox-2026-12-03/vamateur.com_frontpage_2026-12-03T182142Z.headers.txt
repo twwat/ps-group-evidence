@@ -1,0 +1,16 @@
+GET https://vamateur.com/ at 2026-12-03T182142Z
+final URL: http://www.vamateur.com/
+status: 200
+
+Server: nginx
+Date: Thu, 03 Dec 2026 18:21:42 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 202594
+Connection: close
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Last-Modified: Thu, 03 Dec 2026 18:21:42 GMT
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-cache, max-age=0
+Set-Cookie: xf_csrf=7Z7I18-VI0ZxEI6E; path=/
+

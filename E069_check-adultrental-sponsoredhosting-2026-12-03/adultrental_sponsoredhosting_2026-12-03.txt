@@ -1,0 +1,6 @@
+# Checked 2026-12-03 ~19:45Z from this machine (system resolver; Python urllib; curl)
+adultrental.com      A 185.107.68.36   (inside Customer 319 block 185.107.68.32/27)
+  https://adultrental.com/  -> TLS connection closed by the server (UNEXPECTED_EOF_WHILE_READING), no page
+  http://adultrental.com/   -> connection closed with no reply (curl exit 52, empty reply)
+sponsoredhosting.com A 172.64.80.1     (Cloudflare)
+  https://sponsoredhosting.com/ -> HTTP 522 (Cloudflare could not reach the site's own server)

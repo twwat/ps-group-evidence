@@ -1,0 +1,688 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "35B24A94C522F883178F6E46EFDE6F67",
+          "loaderId": "35B24A94C522F883178F6E46EFDE6F67",
+          "documentURL": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+          "request": {
+            "url": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\", \"Not;A=Brand\";v=\"8\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 15086729.669763,
+          "wallTime": 1784695466.522234,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "025DF176E83E1B9494D884AB9A6CA5FB",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 170,
+          "dataLength": 94,
+          "requestId": "35B24A94C522F883178F6E46EFDE6F67",
+          "type": "Document",
+          "response": {
+            "url": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+            "status": 403,
+            "statusText": "Forbidden",
+            "headers": {
+              "cache-control": "no-cache",
+              "content-type": "text/html"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "212.63.223.227",
+            "remotePort": 443,
+            "encodedDataLength": 76,
+            "timing": {
+              "requestTime": 15086729.670434,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 5.178,
+              "connectStart": 5.371,
+              "connectEnd": 148.717,
+              "sslStart": 75.558,
+              "sslEnd": 148.708,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 148.803,
+              "sendEnd": 148.844,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 228.411,
+              "receiveHeadersEnd": 229.253
+            },
+            "responseTime": 1784695466751.309,
+            "protocol": "http/1.0",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "*.imgbox.com",
+              "sanList": [
+                "*.imgbox.com",
+                "imgbox.com"
+              ],
+              "issuer": "GoGetSSL RSA DV SSL CA 2",
+              "validFrom": 1762128000,
+              "validTo": 1796342399,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1762163985015,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F288B0CB0B132DAC914B4361E6861D9FF4DD793CC6FBC34201FA122AC220086D02207A042334950E441ABD930A66D81835E7102FD311F04B8FC3174BEF6EB1E65C9B"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h2'",
+                  "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+                  "timestamp": 1762163985134,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022029BB1450D10373F26BD06B0635F1AD9934731DA857F714AE1453E366749F698A02210094068E5A46FBD71152107D15C7FE7C4FAC1B33A9CBA546CF51F0B5BD3FE12361"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Oak2026h2'",
+                  "logId": "ACAB30706CEBEC8431F413D2F4915F111E422443B1F2A68C4F3C2B3BA71E02C3",
+                  "timestamp": 1762163984916,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100C19071C4505B402788A7E984735023FECEB728ACF7CD600437B19830CE3A3308022100EF4A07D6137C8DCF761115A7A25D83F849795004F0DFB1F0B6263DD443640DF3"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "9221cfedfc5e03790f46c7890bca21fcc47c5788d89dab0aa0799c492b6ae78a",
+          "size": 94,
+          "asn": {
+            "ip": "212.63.223.227",
+            "asn": "50827",
+            "country": "SE",
+            "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+            "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+            "route": "212.63.223.0/24"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "22498.2",
+          "loaderId": "35B24A94C522F883178F6E46EFDE6F67",
+          "documentURL": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+          "request": {
+            "url": "https://images2.imgbox.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\", \"Not;A=Brand\";v=\"8\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 15086729.916682,
+          "wallTime": 1784695466.769175,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "025DF176E83E1B9494D884AB9A6CA5FB",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 292,
+          "dataLength": 108,
+          "requestId": "22498.2",
+          "type": "Other",
+          "response": {
+            "url": "https://images2.imgbox.com/favicon.ico",
+            "status": 503,
+            "statusText": "Service Unavailable",
+            "headers": {
+              "transfer-encoding": "chunked",
+              "cache-control": "no-cache",
+              "date": "Wed, 22 Jul 2026 04:44:26 GMT",
+              "content-type": "text/html",
+              "server": "nginx/1.14.2"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "212.63.223.227",
+            "remotePort": 443,
+            "encodedDataLength": 173,
+            "timing": {
+              "requestTime": 15086729.917253,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.162,
+              "dnsEnd": 0.177,
+              "connectStart": 0.177,
+              "connectEnd": 125.574,
+              "sslStart": 62.318,
+              "sslEnd": 125.562,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 125.679,
+              "sendEnd": 125.74,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 188.545,
+              "receiveHeadersEnd": 188.995
+            },
+            "responseTime": 1784695466958.262,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "*.imgbox.com",
+              "sanList": [
+                "*.imgbox.com",
+                "imgbox.com"
+              ],
+              "issuer": "GoGetSSL RSA DV SSL CA 2",
+              "validFrom": 1762128000,
+              "validTo": 1796342399,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1762163985015,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F288B0CB0B132DAC914B4361E6861D9FF4DD793CC6FBC34201FA122AC220086D02207A042334950E441ABD930A66D81835E7102FD311F04B8FC3174BEF6EB1E65C9B"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h2'",
+                  "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+                  "timestamp": 1762163985134,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022029BB1450D10373F26BD06B0635F1AD9934731DA857F714AE1453E366749F698A02210094068E5A46FBD71152107D15C7FE7C4FAC1B33A9CBA546CF51F0B5BD3FE12361"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Oak2026h2'",
+                  "logId": "ACAB30706CEBEC8431F413D2F4915F111E422443B1F2A68C4F3C2B3BA71E02C3",
+                  "timestamp": 1762163984916,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100C19071C4505B402788A7E984735023FECEB728ACF7CD600437B19830CE3A3308022100EF4A07D6137C8DCF761115A7A25D83F849795004F0DFB1F0B6263DD443640DF3"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "212a2d2e355cec068c4c4f041281aa42b663d3defcb647b11974f362712159fc",
+          "size": 108,
+          "asn": {
+            "ip": "212.63.223.227",
+            "asn": "50827",
+            "country": "SE",
+            "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+            "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+            "route": "212.63.223.0/24"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+          "timestamp": 1784695466755.896,
+          "url": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X"
+        }
+      },
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 503 (Service Unavailable)",
+          "timestamp": 1784695466959.678,
+          "url": "https://images2.imgbox.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-07-22T04:44:26.517Z",
+      "frameStartedLoading": "2026-07-22T04:44:26.521Z",
+      "frameNavigated": "2026-07-22T04:44:26.756Z",
+      "domContentEventFired": "2026-07-22T04:44:26.767Z",
+      "frameStoppedLoading": "2026-07-22T04:44:26.768Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "212.63.223.227"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "asns": [
+      "50827"
+    ],
+    "domains": [
+      "images2.imgbox.com"
+    ],
+    "servers": [
+      "nginx/1.14.2"
+    ],
+    "urls": [
+      "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+      "https://images2.imgbox.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "*.imgbox.com",
+        "issuer": "GoGetSSL RSA DV SSL CA 2",
+        "validFrom": 1762128000,
+        "validTo": 1796342399
+      }
+    ],
+    "hashes": [
+      "9221cfedfc5e03790f46c7890bca21fcc47c5788d89dab0aa0799c492b6ae78a",
+      "212a2d2e355cec068c4c4f041281aa42b663d3defcb647b11974f362712159fc"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "images2.imgbox.com",
+            "rank": 62088
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "212.63.223.227",
+            "geoip": {
+              "country": "SE",
+              "region": "",
+              "timezone": "Europe/Stockholm",
+              "city": "",
+              "ll": [
+                59.3247,
+                18.056
+              ],
+              "country_name": "Sweden",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "212.63.223.227",
+            "asn": "50827",
+            "country": "SE",
+            "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+            "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+            "route": "212.63.223.0/24"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS50827",
+    "asnname": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+    "city": "",
+    "country": "SE",
+    "domain": "images2.imgbox.com",
+    "ip": "212.63.223.227",
+    "url": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+    "apexDomainAgeDays": 4865,
+    "language": "en",
+    "mimeType": "text/html",
+    "tlsValidDays": 395,
+    "tlsAgeDays": 261,
+    "domainAgeDays": 3172,
+    "tlsValidFrom": "2025-11-03T00:00:00.000Z",
+    "umbrellaRank": 62088,
+    "apexDomain": "imgbox.com",
+    "tlsIssuer": "GoGetSSL RSA DV SSL CA 2",
+    "status": "403"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "212.63.223.227"
+        ],
+        "domain": "images2.imgbox.com",
+        "size": 202,
+        "encodedSize": 462,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "images2.imgbox.com"
+        ],
+        "ip": "212.63.223.227",
+        "asn": {
+          "ip": "212.63.223.227",
+          "asn": "50827",
+          "country": "SE",
+          "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+          "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+          "route": "212.63.223.0/24"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "SE",
+          "region": "",
+          "timezone": "Europe/Stockholm",
+          "city": "",
+          "ll": [
+            59.3247,
+            18.056
+          ],
+          "country_name": "Sweden",
+          "metro": 0
+        },
+        "size": 202,
+        "encodedSize": 462,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 1,
+        "size": 108,
+        "encodedSize": 292,
+        "ips": [
+          "212.63.223.227"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      },
+      {
+        "count": 1,
+        "size": 94,
+        "encodedSize": 170,
+        "ips": [
+          "212.63.223.227"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.0"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "212.63.223.227"
+        ],
+        "regDomain": "imgbox.com",
+        "size": 202,
+        "encodedSize": 462,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "images2",
+            "country": "SE"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 108,
+        "encodedSize": 292,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "212.63.223.227"
+        ],
+        "type": "Other",
+        "compression": "0.4",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 94,
+        "encodedSize": 170,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "212.63.223.227"
+        ],
+        "type": "Document",
+        "compression": "0.6",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 1,
+        "size": 108,
+        "encodedSize": 292,
+        "ips": [
+          "212.63.223.227"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "server": "nginx/1.14.2"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 202,
+        "encodedSize": 462,
+        "ips": [
+          "212.63.223.227"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_256_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "BE"
+  },
+  "task": {
+    "method": "api",
+    "source": "ef110507",
+    "tags": [],
+    "time": "2026-07-22T04:44:33.545Z",
+    "url": "https://images2.imgbox.com/96/0f/uHfDfyf5_o.png][X",
+    "uuid": "019f8823-a9d3-7479-ba02-d3dcff19900b",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019f8823-a9d3-7479-ba02-d3dcff19900b/",
+    "screenshotURL": "https://urlscan.io/screenshots/019f8823-a9d3-7479-ba02-d3dcff19900b.png",
+    "domURL": "https://urlscan.io/dom/019f8823-a9d3-7479-ba02-d3dcff19900b/",
+    "domain": "images2.imgbox.com",
+    "apexDomain": "imgbox.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -97,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

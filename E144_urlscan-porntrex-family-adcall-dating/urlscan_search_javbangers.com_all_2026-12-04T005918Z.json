@@ -1,0 +1,122 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "javbangers.com/video/97307/g-queen-464-yui-kawagoe-3"
+        },
+        "page": {
+          "url": "javbangers.com/video/97307/g-queen-464-yui-kawagoe-3"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.javbangers.com",
+        "apexDomain": "javbangers.com",
+        "time": "2026-08-02T16:42:30.998Z",
+        "uuid": "019fc35a-ef8a-7058-bc1d-21b439844e5a",
+        "url": "https://www.javbangers.com/video/97307/g-queen-464-yui-kawagoe-3"
+      },
+      "stats": {
+        "uniqIPs": 29,
+        "uniqCountries": 5,
+        "dataLength": 19758933,
+        "encodedDataLength": 8771957,
+        "requests": 159
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "ip": "88.80.24.2",
+        "apexDomainAgeDays": 2381,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "G Queen - 464 Yui Kawagoe 3",
+        "url": "https://www.javbangers.com/video/97307/g-queen-464-yui-kawagoe-3",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 45,
+        "ptr": "edge.serverdozen.nl",
+        "domainAgeDays": 2422,
+        "tlsValidFrom": "2026-06-17T22:09:15.000Z",
+        "domain": "www.javbangers.com",
+        "umbrellaRank": 999555,
+        "apexDomain": "javbangers.com",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019fc35a-ef8a-7058-bc1d-21b439844e5a",
+      "_score": null,
+      "sort": [
+        1785688950998,
+        "019fc35a-ef8a-7058-bc1d-21b439844e5a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fc35a-ef8a-7058-bc1d-21b439844e5a/",
+      "screenshot": "https://urlscan.io/screenshots/019fc35a-ef8a-7058-bc1d-21b439844e5a.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "bing.com/ck/a"
+        },
+        "page": {
+          "url": "javbangers.com/playlists/13813/sky-angel"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.bing.com",
+        "apexDomain": "bing.com",
+        "time": "2026-05-25T11:01:58.870Z",
+        "uuid": "019e5ecc-5b2b-73e8-b69b-f7e7787e2565",
+        "url": "https://www.bing.com/ck/a?!&&p=90de2cbc5fb357cebc0aabc8fcab42e8cb16150df29a8a8919804a44a3323cceJmltdHM9MTc3OTY2NzIwMA&ptn=3&ver=2&hsh=4&fclid=01ebec82-056f-668c-30c5-fbe604a467eb&psq=sky+angel+porn&u=a1aHR0cHM6Ly93d3cuamF2YmFuZ2Vycy5jb20vcGxheWxpc3RzLzEzODEzL3NreS1hbmdlbC8"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 5,
+        "dataLength": 4622968,
+        "encodedDataLength": 1733325,
+        "requests": 64
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "88.80.24.2",
+        "apexDomainAgeDays": 2312,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Sky Angel",
+        "url": "https://www.javbangers.com/playlists/13813/sky-angel/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 36,
+        "ptr": "edge.serverdozen.nl",
+        "domainAgeDays": 2352,
+        "tlsValidFrom": "2026-04-18T22:47:18.000Z",
+        "domain": "www.javbangers.com",
+        "apexDomain": "javbangers.com",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "tlsIssuer": "E8",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019e5ecc-5b2b-73e8-b69b-f7e7787e2565",
+      "_score": null,
+      "sort": [
+        1779706918870,
+        "019e5ecc-5b2b-73e8-b69b-f7e7787e2565"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019e5ecc-5b2b-73e8-b69b-f7e7787e2565/",
+      "screenshot": "https://urlscan.io/screenshots/019e5ecc-5b2b-73e8-b69b-f7e7787e2565.png"
+    }
+  ],
+  "total": 2,
+  "took": 650,
+  "has_more": false,
+  "search_date_limit_days": 365
+}

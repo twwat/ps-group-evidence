@@ -1,0 +1,127 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "imgbox.com"
+        },
+        "page": {
+          "url": "imgbox.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "imgbox.com",
+        "apexDomain": "imgbox.com",
+        "time": "2026-08-07T03:27:19.257Z",
+        "uuid": "019fda42-b7d2-7665-b6ac-f4225d4901eb",
+        "url": "http://imgbox.com/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 2,
+        "dataLength": 1797788,
+        "encodedDataLength": 991897,
+        "requests": 28
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "88.80.24.248",
+        "apexDomainAgeDays": 4881,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "imgbox - fast, simple image host",
+        "url": "https://imgbox.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 4881,
+        "tlsValidFrom": "2026-08-06T10:45:30.000Z",
+        "domain": "imgbox.com",
+        "umbrellaRank": 52771,
+        "apexDomain": "imgbox.com",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019fda42-b7d2-7665-b6ac-f4225d4901eb",
+      "_score": null,
+      "sort": [
+        1786073239257,
+        "019fda42-b7d2-7665-b6ac-f4225d4901eb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fda42-b7d2-7665-b6ac-f4225d4901eb/",
+      "screenshot": "https://urlscan.io/screenshots/019fda42-b7d2-7665-b6ac-f4225d4901eb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "imagevenue.com"
+        },
+        "page": {
+          "url": "imagevenue.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "imagevenue.com",
+        "apexDomain": "imagevenue.com",
+        "time": "2026-07-19T14:49:21.289Z",
+        "uuid": "019f7ada-4da4-74ed-8292-15893f3316f8",
+        "url": "https://imagevenue.com/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 4,
+        "dataLength": 1709780,
+        "encodedDataLength": 1318420,
+        "requests": 32
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "redirected": "parent-domain",
+        "ip": "212.63.223.228",
+        "apexDomainAgeDays": 3069,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "ImageVenue.com - Image Hosting and Image Upload",
+        "url": "https://www.imagevenue.com/",
+        "tlsValidDays": 395,
+        "tlsAgeDays": 258,
+        "domainAgeDays": 3069,
+        "tlsValidFrom": "2025-11-03T00:00:00.000Z",
+        "domain": "www.imagevenue.com",
+        "umbrellaRank": 626324,
+        "apexDomain": "imagevenue.com",
+        "asnname": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+        "asn": "AS50827",
+        "tlsIssuer": "GoGetSSL RSA DV SSL CA 2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019f7ada-4da4-74ed-8292-15893f3316f8",
+      "_score": null,
+      "sort": [
+        1784472561289,
+        "019f7ada-4da4-74ed-8292-15893f3316f8"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019f7ada-4da4-74ed-8292-15893f3316f8/",
+      "screenshot": "https://urlscan.io/screenshots/019f7ada-4da4-74ed-8292-15893f3316f8.png"
+    }
+  ],
+  "total": 2,
+  "took": 41,
+  "has_more": false,
+  "search_date_limit_days": 365
+}

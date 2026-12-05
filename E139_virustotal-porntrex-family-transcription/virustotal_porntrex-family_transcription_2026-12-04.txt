@@ -1,0 +1,23 @@
+Transcription of five screenshots of VirusTotal relations pages (2026-12-04 00:42 to 00:45 UTC), for porntrex.com,
+javbangers.com, javwhores.com, camwhoresbay.com and whoreshub.com; the screenshots are in E185.
+Transcribed by Claude, 2026-12-04, from crops; only the rows below.
+Public source: https://www.virustotal.com/gui/domain/<domain>/relations
+
+== Header registrar ==
+porntrex.com Gransy, s.r.o. | javbangers.com Gransy, s.r.o. | whoreshub.com Gransy, s.r.o. | camwhoresbay.com (none shown) | javwhores.com Fushi Tarazu, Incorporated
+
+== Passive DNS (Date resolved | IP) ==
+porntrex.com: 2025-06-24 88.80.24.7 | 2023-09-19 45.150.66.9 | 2021-12-09 109.201.134.96 | 2021-10-01 89.248.168.72 | 2021-06-16 109.201.134.47 | 2019-12-12 109.201.133.9 | 2019-09-25 185.94.236.244 | 2018-04-28 185.109.161.4 | 2018-03-03 104.23.242.144 | 2017-10-01 46.166.139.47 | (2017 and earlier: Cloudflare 104.x and others)
+javbangers.com: 2025-06-25 88.80.24.2 | 2025-05-19 45.150.66.5 | 2023-05-25 217.22.27.254 | 2020-04-12 185.94.237.100 | 2019-12-14 199.182.107.39
+camwhoresbay.com: 2025-06-30 88.80.24.4 | 2023-09-05 45.150.66.7 | 2023-04-07 185.94.237.95 | 2022-02-16 185.94.236.17 | 2020-02-25 185.94.237.99 | 2019-12-06 199.182.107.34 | 2019-02-26 37.187.251.124
+whoreshub.com: 2025-06-26 88.80.24.5 | 2023-08-21 45.150.66.8 | 2023-05-20 217.22.27.255 | 2022-10-02 185.94.237.105 | 2020-04-01 185.94.237.104
+javwhores.com: 2026-11-27 103.224.182.217 | 2026-10-02 185.53.179.113 | 2020-02-25 46.166.189.98 | 2019-12-12 199.182.107.39 | 2019-02-07 185.107.83.68 | 2017-10-22 185.107.80.9 | 2015-12-27 195.43.83.128
+
+== Historical Whois (Last Updated | Registrar | Registrant), the move to Gransy ==
+porntrex.com: 2025-12-29 TLD Registrar Solutions Ltd. | edeae57e15fec50a ; 2025-12-29 Gransy, s.r.o. | - ; 2025-12-30 Gransy ; 2026-09-06 Gransy  (TLD Registrar Solutions from 2019-09-02)
+javbangers.com: 2025-12-20 Internet Domain Service BS Corp | edeae57e15fec50a ; 2026-01-04 Gransy, s.r.o. | -  (Internet Domain Service BS from 2019-12-14)
+camwhoresbay.com: 2025-12-16 Internet Domain Service BS Corp | edeae57e15fec50a ; 2025-12-29 Gransy, s.r.o. | - ; 2026-01-02 Gransy  (Internet Domain Service BS from 2019-10-25)
+whoreshub.com: 2025-12-29 Internet Domain Service BS Corp | edeae57e15fec50a ; 2026-01-05 Gransy, s.r.o. | -  (Internet Domain Service BS from 2020-04-01; earlier hashes 41bcd369aa7088ea, 1f8f4166599d23ee)
+
+== Certificates ==
+javbangers.com: 2019-08-14 subject *.javwhores.com (javwhores.com's certificate presented for javbangers.com)

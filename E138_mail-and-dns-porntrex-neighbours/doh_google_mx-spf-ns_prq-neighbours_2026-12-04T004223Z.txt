@@ -1,0 +1,17 @@
+2026-12-04T004223Z  Google DNS-over-HTTPS: A, NS, MX, SPF of the other adsmediabox users on PRQ (porntrex.com, javbangers.com, camwhoresbay.com, whoreshub.com)
+porntrex.com  A: 88.80.24.7
+porntrex.com  NS: ns1.porntrex.com. | ns2.porntrex.com.
+porntrex.com  MX: 10 smtp.mail-usa.com.
+porntrex.com  TXT: v=spf1 include:_spf.mail-usa.com -all
+javbangers.com  A: 88.80.24.2
+javbangers.com  NS: ns2.javbangers.com. | ns1.javbangers.com.
+javbangers.com  MX: 10 smtp.mail-usa.com.
+javbangers.com  TXT: v=spf1 include:_spf.mail-usa.com -all
+camwhoresbay.com  A: 88.80.24.4
+camwhoresbay.com  NS: ns2.camwhoresbay.com. | ns1.camwhoresbay.com.
+camwhoresbay.com  MX: 10 smtp.mail-usa.com.
+camwhoresbay.com  TXT: v=spf1 include:_spf.mail-usa.com -all
+whoreshub.com  A: 88.80.24.5
+whoreshub.com  NS: ns1.whoreshub.com. | ns2.whoreshub.com.
+whoreshub.com  MX: 10 smtp.mail-usa.com.
+whoreshub.com  TXT: v=spf1 include:_spf.mail-usa.com -all

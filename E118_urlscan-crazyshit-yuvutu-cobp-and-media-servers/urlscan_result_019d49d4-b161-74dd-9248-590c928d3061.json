@@ -1,0 +1,3888 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://crazyshit.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 51848264.838863,
+          "wallTime": 1775060179.075083,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 23577,
+          "dataLength": 135140,
+          "requestId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "type": "Document",
+          "response": {
+            "url": "https://crazyshit.com/",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "no-store, no-cache, must-revalidate",
+              "cf-cache-status": "DYNAMIC",
+              "cf-ray": "9e58e5c78cf2ebba-YYZ",
+              "content-encoding": "zstd",
+              "content-type": "text/html; charset=UTF-8",
+              "date": "Wed, 01 Apr 2026 16:16:19 GMT",
+              "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "pragma": "no-cache",
+              "priority": "u=0,i",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=P%2FGNprG1zZJQToECdBaev3Fd1OD%2BZlfTx9V2HNvVUScTJmRMSedtSiWEMSSP1cdfBziiXGREqd7XwaZUdZ99Wm6Wk3ByrCOzrvcmzf9W6LCAaK1NabGsyZRpp6prINHA\"}]}",
+              "server": "cloudflare",
+              "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=6,cfOrigin;dur=221\ncfExtPri",
+              "vary": "accept-encoding"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 732,
+            "timing": {
+              "requestTime": 51848264.839843,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 3.102,
+              "connectStart": 3.387,
+              "connectEnd": 36.494,
+              "sslStart": 3.387,
+              "sslEnd": 36.494,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 36.592,
+              "sendEnd": 36.737,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 297.752,
+              "receiveHeadersEnd": 299.508
+            },
+            "responseTime": 1775060179373.853,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1769960051,
+              "validTo": 1777739566,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1769963651654,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220420FE8C5598C6B9E31005FDC518FAE4E8AFD07F1C4DD875E5EEEE4D67F772AAA02204A1D41E765F5323C431277D3ECC6E718D08E24656B5E9CF174AEE0FA2DE46583"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1769963651641,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402205AE14485B946C4625E935EFC535C1FC8F4D6C176DA58A7E3DA8F327FD1F0AB9A02205DFBB1C18EAD66A57D0559A212E0C1D81818E2F526E06D76E90491B15FBE6EB9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "a24b6b43046a2eecdb9ba5ef5de9dcdb6ead46ff582b534030edeb29dffbd323",
+          "size": 135132,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.2",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.157052,
+          "wallTime": 1775060179.393326,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 21,
+            "columnNumber": 123
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 25661,
+          "dataLength": 141715,
+          "requestId": "1040288.2",
+          "type": "Stylesheet",
+          "response": {
+            "url": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "zstd",
+              "cf-cache-status": "HIT",
+              "etag": "W/\"696f50ae-22993\"",
+              "age": "2655",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=STD%2Bv%2FyWt%2F8zvWdcgVobeoxKKpV0cC90QHYcBGILjUSfZlemnR1PfcK%2FZtEQMTFUbQu3SLaucu4HF%2BIkAVnX3ykZ6A0LrBw3Lq5ImIG7V%2BEPpsKKqVQzcUEqMd5fYPWYgB%2FGHUFsiw%3D%3D\"}]}",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "date": "Wed, 01 Apr 2026 16:16:19 GMT",
+              "content-type": "text/css",
+              "last-modified": "Tue, 20 Jan 2026 09:53:50 GMT",
+              "priority": "u=0,i=?0",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cache-control": "max-age=14400",
+              "cf-ray": "9e58e5c95d07ebba-YYZ",
+              "access-control-allow-origin": "*",
+              "server": "cloudflare"
+            },
+            "mimeType": "text/css",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 480,
+            "timing": {
+              "requestTime": 51848265.16035,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 10.657,
+              "sendEnd": 10.898,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 34.073,
+              "receiveHeadersEnd": 34.455
+            },
+            "responseTime": 1775060179430.673,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1769960051,
+              "validTo": 1777739566,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1769963651654,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220420FE8C5598C6B9E31005FDC518FAE4E8AFD07F1C4DD875E5EEEE4D67F772AAA02204A1D41E765F5323C431277D3ECC6E718D08E24656B5E9CF174AEE0FA2DE46583"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1769963651641,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402205AE14485B946C4625E935EFC535C1FC8F4D6C176DA58A7E3DA8F327FD1F0AB9A02205DFBB1C18EAD66A57D0559A212E0C1D81818E2F526E06D76E90491B15FBE6EB9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "9a7661f6415b169225527fc39bde315bb5586ec03685edfa0d9443b64fb976e2",
+          "size": 141715,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.3",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51848265.157639,
+          "wallTime": 1775060179.393882,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 22,
+            "columnNumber": 115
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.3",
+            "timestamp": 51848296.746288,
+            "type": "Stylesheet",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.4",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.1.0/css/all.css",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51848265.157814,
+          "wallTime": 1775060179.394111,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 23,
+            "columnNumber": 109
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 8726,
+          "dataLength": 45687,
+          "requestId": "1040288.4",
+          "type": "Stylesheet",
+          "response": {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.1.0/css/all.css",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cf-cdnjs-via": "cfworker/kv",
+              "content-encoding": "br",
+              "cf-cache-status": "HIT",
+              "etag": "\"5eb03e5f-b277\"",
+              "age": "532951",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vgXOx%2FJuV3V%2Fx%2FANXY9%2BsfOd2oz5C1QxZfKfqJVDQuF0R4YMCjHsqjWXRfoQ1FAJ9zTyXVAuCTXd2wPa7%2BEs0yLYgkI0amfP6FBA%2B%2FnG1gL2I4BMyd5i6TcGB2QRX%2FVVNLH90rUA\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Mon, 22 Mar 2027 16:16:19 GMT",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "date": "Wed, 01 Apr 2026 16:16:19 GMT",
+              "content-type": "text/css; charset=utf-8",
+              "last-modified": "Mon, 04 May 2020 16:10:07 GMT",
+              "vary": "Accept-Encoding",
+              "priority": "u=0,i=?0",
+              "strict-transport-security": "max-age=15780000",
+              "cache-control": "public, max-age=30672000",
+              "timing-allow-origin": "*",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+              "cross-origin-resource-policy": "cross-origin",
+              "cf-ray": "9e58e5c99804130e-YYZ",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "8071",
+              "server": "cloudflare"
+            },
+            "mimeType": "text/css",
+            "charset": "utf-8",
+            "remoteIPAddress": "104.17.24.14",
+            "remotePort": 443,
+            "encodedDataLength": 653,
+            "timing": {
+              "requestTime": 51848265.161643,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.112,
+              "dnsEnd": 3.037,
+              "connectStart": 3.281,
+              "connectEnd": 49.595,
+              "sslStart": 3.281,
+              "sslEnd": 49.595,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 49.746,
+              "sendEnd": 49.976,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 73.425,
+              "receiveHeadersEnd": 79.516
+            },
+            "responseTime": 1775060179471.32,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "cdnjs.cloudflare.com",
+              "sanList": [
+                "cdnjs.cloudflare.com",
+                "*.cdnjs.cloudflare.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1773448729,
+              "validTo": 1781228325,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773452330209,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E35238BAF46AADE4A82FFC98DF94632D2694821AA8409D47B3252F0C5D283C83022100C12EC282D6C164066CB9664E0E9206C5D1D608DF745DF50BB63AA38C2CCD9986"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h1' log",
+                  "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                  "timestamp": 1773452330250,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100D84759A8F862CD1A6E1C994F2174E1A845254C373A22D74154A0B81B6A37C6DE022100FA4C12BE0381BB3F8E53BDC33E6C220BA74031F8ACD417A6DEA9D5BE97F56D39"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15780000"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "ce91e2144ea27f82292ef2c87c5d9e1d0b9994df63836130293865aca18fc550",
+          "size": 45687,
+          "asn": {
+            "ip": "104.17.24.14",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.16.0.0/14"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.5",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/js/site_ads.js?ad_slot=31233&ad_ids=312",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.158075,
+          "wallTime": 1775060179.394312,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 24,
+            "columnNumber": 94
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 490,
+          "dataLength": 20,
+          "requestId": "1040288.5",
+          "type": "Script",
+          "response": {
+            "url": "https://static.crazyshit.com/static/js/site_ads.js?ad_slot=31233&ad_ids=312",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cf-cache-status": "HIT",
+              "etag": "\"65fc227a-14\"",
+              "age": "6065",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FvKfNPzOJzHMiQ061wNxA6ZouJ74c8Pz02rEb7PfwshEIt%2BlftykxIX0I8Duu6XEACXKesojA7VWMq4f3L9oMU9CO6CzAhXvpJjVO%2FSWhjIlsuec7CDHBSCsYBwNoApfYO2Blu3GEw%3D%3D\"}]}",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "date": "Wed, 01 Apr 2026 16:16:19 GMT",
+              "content-type": "application/javascript",
+              "last-modified": "Thu, 21 Mar 2024 12:05:14 GMT",
+              "priority": "u=1,i=?0",
+              "cache-control": "max-age=14400",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cf-ray": "9e58e5c96d09ebba-YYZ",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "20",
+              "server": "cloudflare"
+            },
+            "mimeType": "application/javascript",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 468,
+            "timing": {
+              "requestTime": 51848265.162172,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 14.337,
+              "sendEnd": 14.519,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 49.551,
+              "receiveHeadersEnd": 52.065
+            },
+            "responseTime": 1775060179447.977,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1769960051,
+              "validTo": 1777739566,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1769963651654,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220420FE8C5598C6B9E31005FDC518FAE4E8AFD07F1C4DD875E5EEEE4D67F772AAA02204A1D41E765F5323C431277D3ECC6E718D08E24656B5E9CF174AEE0FA2DE46583"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1769963651641,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402205AE14485B946C4625E935EFC535C1FC8F4D6C176DA58A7E3DA8F327FD1F0AB9A02205DFBB1C18EAD66A57D0559A212E0C1D81818E2F526E06D76E90491B15FBE6EB9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "a10a792274d79b2290d2d65ecc9e516811fdef06dc2e5e756c1eb0792b300c40",
+          "size": 20,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.6",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": false
+          },
+          "timestamp": 51848265.158176,
+          "wallTime": 1775060179.394402,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 37,
+            "columnNumber": 84
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.6",
+            "timestamp": 51848296.746028,
+            "type": "Script",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.7",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/images/blank-tile.png",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.158311,
+          "wallTime": 1775060179.394542,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 229,
+            "columnNumber": 103
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 2762,
+          "dataLength": 2292,
+          "requestId": "1040288.7",
+          "type": "Image",
+          "response": {
+            "url": "https://static.crazyshit.com/static/images/blank-tile.png",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cf-cache-status": "HIT",
+              "etag": "\"65fc227a-8f4\"",
+              "age": "6252",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ki57jGyfB%2Fs3tFyf9NOzbfdB4qEwNzIwM6KmQHTcNNfHEQs3mLB6Sx8zpOEMBCK6jbybXhv0S2sJOeK%2FHEiDqzLh9lq%2FBK6oJ72RWtuH58GSZGBR2BRBLRYdZnhHzrlBKuT36sQQlQ%3D%3D\"}]}",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "date": "Wed, 01 Apr 2026 16:16:19 GMT",
+              "content-type": "image/png",
+              "last-modified": "Thu, 21 Mar 2024 12:05:14 GMT",
+              "priority": "u=2,i",
+              "cache-control": "max-age=14400",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cf-ray": "9e58e5c96d08ebba-YYZ",
+              "accept-ranges": "bytes",
+              "content-length": "2292",
+              "server": "cloudflare"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 468,
+            "timing": {
+              "requestTime": 51848265.163132,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 13.677,
+              "sendEnd": 13.802,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 49.502,
+              "receiveHeadersEnd": 51.913
+            },
+            "responseTime": 1775060179448.88,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1769960051,
+              "validTo": 1777739566,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1769963651654,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220420FE8C5598C6B9E31005FDC518FAE4E8AFD07F1C4DD875E5EEEE4D67F772AAA02204A1D41E765F5323C431277D3ECC6E718D08E24656B5E9CF174AEE0FA2DE46583"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1769963651641,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402205AE14485B946C4625E935EFC535C1FC8F4D6C176DA58A7E3DA8F327FD1F0AB9A02205DFBB1C18EAD66A57D0559A212E0C1D81818E2F526E06D76E90491B15FBE6EB9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "06a8023bd88c0aa5475b376fe332341349e07ecddd7e7f15621b1913eaca302f",
+          "size": 3056,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.8",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/f3df2418.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.158423,
+          "wallTime": 1775060179.394698,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 230,
+            "columnNumber": 226
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.8",
+            "timestamp": 51848296.746585,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.10",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/7f95cae1.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.158619,
+          "wallTime": 1775060179.394844,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 243,
+            "columnNumber": 233
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.10",
+            "timestamp": 51848296.746325,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.12",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/473628b5.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.158711,
+          "wallTime": 1775060179.394934,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 256,
+            "columnNumber": 231
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.12",
+            "timestamp": 51848296.746539,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.14",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/0ae864d2.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.15878,
+          "wallTime": 1775060179.395004,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 269,
+            "columnNumber": 264
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.14",
+            "timestamp": 51848296.746344,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.16",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/2fbe001a.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.158879,
+          "wallTime": 1775060179.39512,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 282,
+            "columnNumber": 224
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.16",
+            "timestamp": 51848296.746162,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.18",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/1a281297.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159024,
+          "wallTime": 1775060179.395249,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 303,
+            "columnNumber": 226
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.18",
+            "timestamp": 51848296.746373,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.20",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/55ebc359.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159124,
+          "wallTime": 1775060179.395364,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 316,
+            "columnNumber": 262
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.20",
+            "timestamp": 51848296.746618,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.22",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/ae7f4ad8.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159209,
+          "wallTime": 1775060179.395436,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 329,
+            "columnNumber": 264
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.22",
+            "timestamp": 51848296.746195,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.24",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/dc0a582c.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159286,
+          "wallTime": 1775060179.395534,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 342,
+            "columnNumber": 225
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.24",
+            "timestamp": 51848296.746601,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.26",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/48071565.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159426,
+          "wallTime": 1775060179.395652,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 355,
+            "columnNumber": 227
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.26",
+            "timestamp": 51848296.746632,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.28",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/e113e997.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159559,
+          "wallTime": 1775060179.395791,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 376,
+            "columnNumber": 226
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.28",
+            "timestamp": 51848296.746092,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.30",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/a248f90b.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.15963,
+          "wallTime": 1775060179.395849,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 389,
+            "columnNumber": 259
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.30",
+            "timestamp": 51848296.746216,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.32",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/5ef535f8.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159724,
+          "wallTime": 1775060179.395952,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 402,
+            "columnNumber": 264
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.32",
+            "timestamp": 51848296.746223,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.34",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/a68f68d1.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159792,
+          "wallTime": 1775060179.396012,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 415,
+            "columnNumber": 241
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.34",
+            "timestamp": 51848296.746176,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.36",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/de8ec647.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159834,
+          "wallTime": 1775060179.396062,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 428,
+            "columnNumber": 229
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.36",
+            "timestamp": 51848296.746676,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.38",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/4f189fcb.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159889,
+          "wallTime": 1775060179.396108,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 449,
+            "columnNumber": 234
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.38",
+            "timestamp": 51848296.746403,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.40",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/13848524.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.159964,
+          "wallTime": 1775060179.396191,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 462,
+            "columnNumber": 237
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.40",
+            "timestamp": 51848296.74646,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.42",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/35c05652.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.160114,
+          "wallTime": 1775060179.396346,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 475,
+            "columnNumber": 265
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.42",
+            "timestamp": 51848296.746428,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.44",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/99a74415.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.161405,
+          "wallTime": 1775060179.397665,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 488,
+            "columnNumber": 224
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.44",
+            "timestamp": 51848296.746355,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.46",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/3d3b53f3.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.161759,
+          "wallTime": 1775060179.397997,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 501,
+            "columnNumber": 234
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.46",
+            "timestamp": 51848296.746466,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.52",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/5ca5977f.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.162316,
+          "wallTime": 1775060179.398576,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 570,
+            "columnNumber": 267
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.52",
+            "timestamp": 51848296.746481,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.56",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2025/10/e7689f16.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.162512,
+          "wallTime": 1775060179.398742,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 598,
+            "columnNumber": 259
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.56",
+            "timestamp": 51848296.746206,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.60",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/ff3525d3.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.162654,
+          "wallTime": 1775060179.39889,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 626,
+            "columnNumber": 256
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.60",
+            "timestamp": 51848296.746653,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.62",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2025/09/d615877f.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.162773,
+          "wallTime": 1775060179.399002,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 640,
+            "columnNumber": 261
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.62",
+            "timestamp": 51848296.746334,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.64",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/02/613f67a1.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.162971,
+          "wallTime": 1775060179.399272,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 654,
+            "columnNumber": 246
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.64",
+            "timestamp": 51848296.746495,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.68",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/01/ec6fbd09.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.163231,
+          "wallTime": 1775060179.39946,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 682,
+            "columnNumber": 249
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.68",
+            "timestamp": 51848296.746451,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.70",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/195c11c8.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.163368,
+          "wallTime": 1775060179.3996,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 696,
+            "columnNumber": 256
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.70",
+            "timestamp": 51848296.746114,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.74",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/4097d2ba.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.163527,
+          "wallTime": 1775060179.399757,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 724,
+            "columnNumber": 260
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.74",
+            "timestamp": 51848296.7461,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.76",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/9f36a6af.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.163666,
+          "wallTime": 1775060179.399898,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 738,
+            "columnNumber": 251
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.76",
+            "timestamp": 51848296.746141,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.78",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/44fed162.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.163783,
+          "wallTime": 1775060179.400013,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 773,
+            "columnNumber": 250
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.78",
+            "timestamp": 51848296.746513,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.80",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/3c03cbf4.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.163893,
+          "wallTime": 1775060179.400124,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 786,
+            "columnNumber": 248
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.80",
+            "timestamp": 51848296.746169,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.82",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/96139a39.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164038,
+          "wallTime": 1775060179.40027,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 799,
+            "columnNumber": 251
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.82",
+            "timestamp": 51848296.746546,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.84",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/64f250a1.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164147,
+          "wallTime": 1775060179.400373,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 812,
+            "columnNumber": 283
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.84",
+            "timestamp": 51848296.746189,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.86",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/b3feac27.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164252,
+          "wallTime": 1775060179.400481,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 825,
+            "columnNumber": 271
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.86",
+            "timestamp": 51848296.746082,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.88",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/6b640deb.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164363,
+          "wallTime": 1775060179.400597,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 838,
+            "columnNumber": 255
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.88",
+            "timestamp": 51848296.746107,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.90",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/2eab9706.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164479,
+          "wallTime": 1775060179.400708,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 851,
+            "columnNumber": 261
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.90",
+            "timestamp": 51848296.746555,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.92",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/060e8f9b.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.1646,
+          "wallTime": 1775060179.400833,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 864,
+            "columnNumber": 286
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.92",
+            "timestamp": 51848296.746362,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.94",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/e4d61fa8.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164719,
+          "wallTime": 1775060179.400947,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 877,
+            "columnNumber": 250
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.94",
+            "timestamp": 51848296.746489,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.96",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/6eaebec2.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164831,
+          "wallTime": 1775060179.401059,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 890,
+            "columnNumber": 283
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.96",
+            "timestamp": 51848296.746435,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.98",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/a9d96d99.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164926,
+          "wallTime": 1775060179.401149,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 903,
+            "columnNumber": 250
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.98",
+            "timestamp": 51848296.746155,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.100",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/5eb8a38d.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.164997,
+          "wallTime": 1775060179.401222,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 916,
+            "columnNumber": 245
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.100",
+            "timestamp": 51848296.746384,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.102",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/03/43119c9a.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.165085,
+          "wallTime": 1775060179.401333,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 929,
+            "columnNumber": 250
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.102",
+            "timestamp": 51848296.74657,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.104",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/02/29dcba18.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.165231,
+          "wallTime": 1775060179.401467,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 942,
+            "columnNumber": 283
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.104",
+            "timestamp": 51848296.746474,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.106",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://media.crazyshit.com/thumbs/2026/02/1ca26930.jpg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.165342,
+          "wallTime": 1775060179.401571,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 955,
+            "columnNumber": 250
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.106",
+            "timestamp": 51848296.746442,
+            "type": "Image",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.107",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/js/clipboard.min.js?v=1711022714",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.165446,
+          "wallTime": 1775060179.40168,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 1231,
+            "columnNumber": 107
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "InBodyParserBlocking"
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.107",
+            "timestamp": 51848296.746046,
+            "type": "Script",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.108",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/dist/main/index.min.js?v=1768819463",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51848265.165527,
+          "wallTime": 1775060179.401757,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 1232,
+            "columnNumber": 113
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "InBodyParserBlocking"
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.108",
+            "timestamp": 51848296.746055,
+            "type": "Script",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.109",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-CSZ0LMVHGD",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": false
+          },
+          "timestamp": 51848265.165632,
+          "wallTime": 1775060179.401863,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 1252,
+            "columnNumber": 85
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "PotentiallyBlocking"
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.109",
+            "timestamp": 51848296.746071,
+            "type": "Script",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "1040288.110",
+          "loaderId": "4FE5C6F7C8623D4C535609EBFDFCD063",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+              "Origin": "https://crazyshit.com",
+              "Referer": "https://crazyshit.com/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": false
+          },
+          "timestamp": 51848265.165759,
+          "wallTime": 1775060179.401997,
+          "initiator": {
+            "type": "parser",
+            "url": "https://crazyshit.com/",
+            "lineNumber": 1268,
+            "columnNumber": 495
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "4F8D068C1764F1421B3D1A61083F9463",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "1040288.110",
+            "timestamp": 51848296.746064,
+            "type": "Script",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://crazyshit.com/",
+          "host": "crazyshit.com",
+          "type": "parser"
+        }
+      }
+    ],
+    "cookies": [
+      {
+        "name": "PHPSESSID",
+        "value": "pm1ep38uovb5vummt2d049da4g",
+        "domain": "crazyshit.com",
+        "path": "/",
+        "expires": -1,
+        "size": 35,
+        "httpOnly": false,
+        "secure": false,
+        "session": true,
+        "priority": "Medium",
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      },
+      {
+        "name": "client_id",
+        "value": "1ab2d0d5-f08b-42ed-b1c1-90b72024df90",
+        "domain": ".crazyshit.com",
+        "path": "/",
+        "expires": 1777652179.375673,
+        "size": 45,
+        "httpOnly": false,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      }
+    ],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-04-01T16:16:19.069Z",
+      "frameStartedLoading": "2026-04-01T16:16:19.208Z",
+      "frameNavigated": "2026-04-01T16:16:19.547Z",
+      "frameStoppedLoading": "2026-04-01T16:16:51.067Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "104.17.24.14",
+      "172.67.222.130"
+    ],
+    "countries": [],
+    "asns": [
+      "13335"
+    ],
+    "domains": [
+      "static.crazyshit.com",
+      "cdnjs.cloudflare.com",
+      "crazyshit.com",
+      "static.cloudflareinsights.com",
+      "www.googletagmanager.com",
+      "media.crazyshit.com",
+      "ajax.googleapis.com",
+      "fonts.googleapis.com"
+    ],
+    "servers": [
+      "cloudflare"
+    ],
+    "urls": [
+      "https://crazyshit.com/",
+      "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+      "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.1.0/css/all.css",
+      "https://static.crazyshit.com/static/js/site_ads.js?ad_slot=31233&ad_ids=312",
+      "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+      "https://static.crazyshit.com/static/images/blank-tile.png",
+      "https://media.crazyshit.com/thumbs/2026/03/f3df2418.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/7f95cae1.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/473628b5.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/0ae864d2.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/2fbe001a.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/1a281297.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/55ebc359.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/ae7f4ad8.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/dc0a582c.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/48071565.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/e113e997.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/a248f90b.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/5ef535f8.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/a68f68d1.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/de8ec647.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/4f189fcb.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/13848524.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/35c05652.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/99a74415.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/3d3b53f3.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/5ca5977f.jpg",
+      "https://media.crazyshit.com/thumbs/2025/10/e7689f16.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/ff3525d3.jpg",
+      "https://media.crazyshit.com/thumbs/2025/09/d615877f.jpg",
+      "https://media.crazyshit.com/thumbs/2026/02/613f67a1.jpg",
+      "https://media.crazyshit.com/thumbs/2026/01/ec6fbd09.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/195c11c8.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/4097d2ba.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/9f36a6af.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/44fed162.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/3c03cbf4.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/96139a39.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/64f250a1.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/b3feac27.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/6b640deb.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/2eab9706.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/060e8f9b.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/e4d61fa8.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/6eaebec2.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/a9d96d99.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/5eb8a38d.jpg",
+      "https://media.crazyshit.com/thumbs/2026/03/43119c9a.jpg",
+      "https://media.crazyshit.com/thumbs/2026/02/29dcba18.jpg",
+      "https://media.crazyshit.com/thumbs/2026/02/1ca26930.jpg",
+      "https://static.crazyshit.com/static/js/clipboard.min.js?v=1711022714",
+      "https://static.crazyshit.com/static/dist/main/index.min.js?v=1768819463",
+      "https://www.googletagmanager.com/gtag/js?id=G-CSZ0LMVHGD",
+      "https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "crazyshit.com",
+        "issuer": "WE1",
+        "validFrom": 1769960051,
+        "validTo": 1777739566
+      },
+      {
+        "subjectName": "cdnjs.cloudflare.com",
+        "issuer": "WE1",
+        "validFrom": 1773448729,
+        "validTo": 1781228325
+      }
+    ],
+    "hashes": [
+      "a24b6b43046a2eecdb9ba5ef5de9dcdb6ead46ff582b534030edeb29dffbd323",
+      "9a7661f6415b169225527fc39bde315bb5586ec03685edfa0d9443b64fb976e2",
+      "ce91e2144ea27f82292ef2c87c5d9e1d0b9994df63836130293865aca18fc550",
+      "a10a792274d79b2290d2d65ecc9e516811fdef06dc2e5e756c1eb0792b300c40",
+      "06a8023bd88c0aa5475b376fe332341349e07ecddd7e7f15621b1913eaca302f"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "crazyshit.com",
+            "rank": 519044
+          },
+          {
+            "hostname": "cdnjs.cloudflare.com",
+            "rank": 299
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "172.67.222.130",
+            "geoip": {
+              "country": "",
+              "region": "",
+              "timezone": "",
+              "city": "",
+              "ll": [
+                null,
+                null
+              ],
+              "country_name": "Ascension Island"
+            }
+          },
+          {
+            "ip": "104.17.24.14",
+            "geoip": {
+              "country": "",
+              "region": "",
+              "timezone": "",
+              "city": "",
+              "ll": [
+                null,
+                null
+              ],
+              "country_name": "Ascension Island"
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          {
+            "ip": "104.17.24.14",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.16.0.0/14"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": [
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "(?:F|f)o(?:n|r)t-?(?:A|a)wesome(?:.*?([0-9a-fA-F]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "Font Awesome",
+            "icon": "Font Awesome.svg",
+            "website": "https://fontawesome.com/",
+            "categories": [
+              {
+                "groups": [
+                  9
+                ],
+                "name": "Font scripts",
+                "priority": 9
+              }
+            ]
+          },
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "cdnjs\\.cloudflare\\.com"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "cdnjs",
+            "icon": "cdnjs.svg",
+            "website": "https://cdnjs.com",
+            "categories": [
+              {
+                "groups": [
+                  7
+                ],
+                "name": "CDN",
+                "priority": 9
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "page": {
+    "asn": "AS13335",
+    "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+    "city": "",
+    "country": "",
+    "domain": "crazyshit.com",
+    "ip": "172.67.222.130",
+    "server": "cloudflare",
+    "url": "https://crazyshit.com/",
+    "apexDomainAgeDays": 3811,
+    "mimeType": "text/html",
+    "title": "Making Memes Extreme - Crazy Shit",
+    "tlsValidDays": 90,
+    "tlsAgeDays": 59,
+    "domainAgeDays": 3811,
+    "tlsValidFrom": "2026-02-01T15:34:11.000Z",
+    "umbrellaRank": 519044,
+    "apexDomain": "crazyshit.com",
+    "tlsIssuer": "WE1",
+    "status": "200"
+  },
+  "scanner": {
+    "country": "ca"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 3,
+        "ips": [
+          "172.67.222.130"
+        ],
+        "domain": "static.crazyshit.com",
+        "size": 144027,
+        "encodedSize": 28913,
+        "countries": [],
+        "index": 1,
+        "initiators": [
+          "crazyshit.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "104.17.24.14"
+        ],
+        "domain": "cdnjs.cloudflare.com",
+        "size": 45687,
+        "encodedSize": 8726,
+        "countries": [],
+        "index": 3,
+        "initiators": [
+          "crazyshit.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "172.67.222.130"
+        ],
+        "domain": "crazyshit.com",
+        "size": 135140,
+        "encodedSize": 23577,
+        "countries": [],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "static.cloudflareinsights.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 54,
+        "initiators": [
+          "crazyshit.com"
+        ]
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "www.googletagmanager.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 53,
+        "initiators": [
+          "crazyshit.com"
+        ]
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "media.crazyshit.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 7,
+        "initiators": [
+          "crazyshit.com"
+        ]
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "ajax.googleapis.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 5,
+        "initiators": [
+          "crazyshit.com"
+        ]
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "fonts.googleapis.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 2,
+        "initiators": [
+          "crazyshit.com"
+        ]
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 4,
+        "domains": [
+          "crazyshit.com",
+          "static.crazyshit.com"
+        ],
+        "ip": "172.67.222.130",
+        "asn": {
+          "ip": "172.67.222.130",
+          "asn": "13335",
+          "country": "US",
+          "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "name": "Cloudflare",
+          "route": "172.67.128.0/17"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "",
+          "region": "",
+          "timezone": "",
+          "city": "",
+          "ll": [
+            null,
+            null
+          ],
+          "country_name": "Ascension Island"
+        },
+        "size": 279167,
+        "encodedSize": 52490,
+        "countries": [],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 1,
+        "domains": [
+          "cdnjs.cloudflare.com"
+        ],
+        "ip": "104.17.24.14",
+        "asn": {
+          "ip": "104.17.24.14",
+          "asn": "13335",
+          "country": "US",
+          "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "name": "Cloudflare",
+          "route": "104.16.0.0/14"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "",
+          "region": "",
+          "timezone": "",
+          "city": "",
+          "ll": [
+            null,
+            null
+          ],
+          "country_name": "Ascension Island"
+        },
+        "size": 45687,
+        "encodedSize": 8726,
+        "countries": [],
+        "index": 3,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 5,
+        "size": 324854,
+        "encodedSize": 61216,
+        "ips": [
+          "172.67.222.130",
+          "104.17.24.14"
+        ],
+        "countries": [],
+        "securityState": {},
+        "protocol": "h3"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 4,
+        "ips": [
+          "172.67.222.130"
+        ],
+        "regDomain": "crazyshit.com",
+        "size": 279167,
+        "encodedSize": 52490,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": ""
+          },
+          {
+            "domain": "static",
+            "country": ""
+          },
+          {
+            "domain": "media",
+            "failed": true
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "104.17.24.14"
+        ],
+        "regDomain": "cloudflare.com",
+        "size": 45687,
+        "encodedSize": 8726,
+        "countries": [],
+        "index": 3,
+        "subDomains": [
+          {
+            "domain": "cdnjs",
+            "country": ""
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "cloudflareinsights.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 54,
+        "subDomains": [
+          {
+            "domain": "static",
+            "failed": true
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "googletagmanager.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 53,
+        "subDomains": [
+          {
+            "domain": "www",
+            "failed": true
+          }
+        ]
+      },
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "googleapis.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 2,
+        "subDomains": [
+          {
+            "domain": "fonts",
+            "failed": true
+          },
+          {
+            "domain": "ajax",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 2,
+        "size": 187402,
+        "encodedSize": 34387,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "172.67.222.130",
+          "104.17.24.14"
+        ],
+        "type": "Stylesheet",
+        "compression": "5.4",
+        "percentage": 3
+      },
+      {
+        "count": 1,
+        "size": 2292,
+        "encodedSize": 2762,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "172.67.222.130"
+        ],
+        "type": "Image",
+        "compression": "0.8",
+        "percentage": 1
+      },
+      {
+        "count": 1,
+        "size": 20,
+        "encodedSize": 490,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "172.67.222.130"
+        ],
+        "type": "Script",
+        "compression": "0.0",
+        "percentage": 1
+      },
+      {
+        "count": 1,
+        "size": 135140,
+        "encodedSize": 23577,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "172.67.222.130"
+        ],
+        "type": "Document",
+        "compression": "5.7",
+        "percentage": 1
+      }
+    ],
+    "securePercentage": 9,
+    "secureRequests": 5,
+    "serverStats": [
+      {
+        "count": 5,
+        "size": 324854,
+        "encodedSize": 61216,
+        "ips": [
+          "172.67.222.130",
+          "104.17.24.14"
+        ],
+        "countries": [],
+        "server": "cloudflare"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 5,
+        "size": 324854,
+        "encodedSize": 61216,
+        "ips": [
+          "172.67.222.130",
+          "104.17.24.14"
+        ],
+        "countries": [],
+        "protocols": {
+          "QUIC /  / AES_128_GCM": 5
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "US"
+  },
+  "task": {
+    "method": "api",
+    "source": "734715f9",
+    "tags": [],
+    "time": "2026-04-01T16:17:01.799Z",
+    "url": "https://crazyshit.com/",
+    "uuid": "019d49d4-b161-74dd-9248-590c928d3061",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019d49d4-b161-74dd-9248-590c928d3061/",
+    "screenshotURL": "https://urlscan.io/screenshots/019d49d4-b161-74dd-9248-590c928d3061.png",
+    "domURL": "https://urlscan.io/dom/019d49d4-b161-74dd-9248-590c928d3061/",
+    "domain": "crazyshit.com",
+    "apexDomain": "crazyshit.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -96,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 1,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1529451326588,
+      "lastUpdatedTimestamp": 1588059404649,
+      "times": 5,
+      "tlp": "white",
+      "query": "mail2.adreactor.com",
+      "answer": "46.166.179.116",
+      "minTtl": 300,
+      "maxTtl": 300,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1588059009115,
+      "firstSeenTimestamp": 1529451085571,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 1
+}

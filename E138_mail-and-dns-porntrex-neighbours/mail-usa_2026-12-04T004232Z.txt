@@ -1,0 +1,4 @@
+mail-usa.com  A: 172.64.80.1  NS: demi.ns.cloudflare.com. | anuj.ns.cloudflare.com.  TXT: v=spf1 include:_spf.mail-usa.com -all
+smtp.mail-usa.com  A: 88.80.22.80  NS: status 0, no answer  TXT: v=spf1 a -all
+_spf.mail-usa.com  A: status 0, no answer  NS: status 0, no answer  TXT: v=spf1 ip4:88.80.22.80 ip6:2a00:16b0:242:25::f -all
+ns1.porntrex.com  A: 91.200.176.1  NS: status 3, no answer  TXT: status 3, no answer

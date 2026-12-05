@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "hello.porn.",
+      "type": 1
+    }
+  ],
+  "Answer": [
+    {
+      "name": "hello.porn.",
+      "type": 1,
+      "TTL": 253,
+      "data": "172.64.80.1"
+    }
+  ],
+  "Comment": "Response from 108.162.194.56."
+}

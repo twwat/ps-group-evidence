@@ -1,0 +1,16 @@
+GET https://doolls.org/ at 2026-12-03T182140Z
+final URL: http://www.doolls.org/
+status: 200
+
+Server: nginx
+Date: Thu, 03 Dec 2026 18:21:41 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 164407
+Connection: close
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Last-Modified: Thu, 03 Dec 2026 18:21:41 GMT
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: private, no-cache, max-age=0
+Set-Cookie: xf_csrf=S_fPTfVjGhKWR70k; path=/
+

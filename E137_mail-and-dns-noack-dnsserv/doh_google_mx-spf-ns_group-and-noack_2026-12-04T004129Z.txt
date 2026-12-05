@@ -1,0 +1,54 @@
+2026-12-04T004129Z  Google DNS-over-HTTPS (dns.google/resolve): MX and TXT (SPF) of every group domain; NS/A of PRQ's, No-Ack's and the dnsserv names
+imgbox.com  MX: 10 smtp.noackhosting.net.
+imgbox.com  TXT: v=spf1 mx include:_spf.no-ack.net -all
+imagebam.com  MX: 0 smtp.noackhosting.net.
+imagebam.com  TXT: v=spf1 mx include:_spf.no-ack.net -all
+imagevenue.com  MX: 0 smtp.noackhosting.net.
+imagevenue.com  TXT: v=spf1 mx include:_spf.no-ack.net -all
+sendvid.com  MX: 1 smtp.noackhosting.net.
+sendvid.com  TXT: v=spf1 mx include:_spf.no-ack.net -all
+yuvutu.com  MX: 5 mail.yuvutu.com.
+yuvutu.com  TXT: v=spf1 include:_spf.google.com ip4:185.107.82.205 ~all
+collectionofbestporn.com  MX: 10 mail.collectionofbestporn.com.
+collectionofbestporn.com  TXT: v=spf1 a mx a:mail.collectionofbestporn.com ip4:185.107.82.198 ~all
+adsmediabox.com  MX: status 0, no answer
+adsmediabox.com  TXT: 
+kaotic.com  MX: 10 mx.noackinfra.se.
+kaotic.com  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+crazyshit.com  MX: 10 mx.noackinfra.se.
+crazyshit.com  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+planetsuzy.org  MX: 10 mx.noackinfra.se.
+planetsuzy.org  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+vintage-erotica-forum.com  MX: 10 mx.noackinfra.se.
+vintage-erotica-forum.com  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+fritchy.com  MX: 10 mx.noackinfra.se.
+fritchy.com  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+nudecelebforum.com  MX: 10 mx.noackinfra.se.
+nudecelebforum.com  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+topboard.org  MX: 10 mx.noackinfra.se.
+topboard.org  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+babeforums.org  MX: 10 mx.noackinfra.se.
+babeforums.org  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+gayheaven.org  MX: 0 mx.noackinfra.se.
+gayheaven.org  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+doolls.org  MX: 10 mx.noackinfra.se.
+doolls.org  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+vamateur.com  MX: 10 mx.noackinfra.se.
+vamateur.com  TXT: v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all
+motherless.com  MX: status 3, no answer
+motherless.com  TXT: 
+motherless.xxx  MX: status 3, no answer
+motherless.xxx  TXT: 
+
+prq.se  NS: ns1.dnsserv.eu. | ns1.dnsserv.name. | ns1.dnsserv.uk. | ns1.dnsserv.se. | ns1.dnsserv.nu.
+prq.se  A: 88.80.31.228
+noackhosting.net  NS: ns1.dnsserv.eu. | ns1.dnsserv.uk. | ns1.dnsserv.name. | dns-anycast.no-ack.net. | ns1.dnsserv.se.
+noackhosting.net  A: 185.231.102.125
+noackinfra.se  NS: dns-anycast.no-ack.net. | ns1.dnsserv.name. | ns1.dnsserv.se. | ns1.dnsserv.uk. | ns1.dnsserv.eu.
+noackinfra.se  A: 185.231.102.125
+no-ack.net  NS: ns1.dnsserv.se. | ns1.dnsserv.uk. | dns-anycast.no-ack.net. | ns1.dnsserv.name. | ns1.dnsserv.eu.
+no-ack.net  A: 185.231.102.125
+smtp.noackhosting.net  A: 193.234.38.3 | 185.231.101.74  TXT: status 0, no answer
+mx.noackinfra.se  A: 195.47.238.36  TXT: status 0, no answer
+_spf.no-ack.net  A: status 0, no answer  TXT: v=spf1 include:_net1.no-ack.net  include:_net2.no-ack.net  include:_net3.no-ack.net include:_net5.no-ack.net  ~all
+dns-anycast.no-ack.net  A: 31.22.94.53  TXT: status 0, no answer

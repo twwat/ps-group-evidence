@@ -1,0 +1,10 @@
+Forum software, from each front page via 88.80.24.246 over http, 2026-12-04
+planetsuzy.org: 200 vBulletin vBulletin 3.8.7 | generator=['vBulletin 3.8.7']
+vintage-erotica-forum.com: 200 vBulletin vBulletin 3.8.7 | generator=['vBulletin 3.8.7']
+fritchy.com: 200 vBulletin | generator=[]
+nudecelebforum.com: 200 XenForo | generator=[]
+topboard.org: 200 XenForo | generator=[]
+babeforums.org: 200 XenForo | generator=[]
+gayheaven.org: 200 XenForo | generator=[]
+doolls.org: 200 XenForo | generator=[]
+vamateur.com: 200 XenForo | generator=[]

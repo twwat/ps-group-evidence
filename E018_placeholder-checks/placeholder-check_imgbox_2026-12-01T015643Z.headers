@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Tue, 01 Dec 2026 01:56:43 GMT
+Content-Type: image/jpeg
+Content-Length: 8091
+Last-Modified: Thu, 06 Aug 2026 13:12:33 GMT
+Connection: keep-alive
+ETag: "6a748841-1f9b"
+Accept-Ranges: bytes
+

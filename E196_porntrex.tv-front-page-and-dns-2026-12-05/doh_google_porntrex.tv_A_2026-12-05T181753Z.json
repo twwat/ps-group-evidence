@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "porntrex.tv.",
+      "type": 1
+    }
+  ],
+  "Answer": [
+    {
+      "name": "porntrex.tv.",
+      "type": 1,
+      "TTL": 21600,
+      "data": "88.80.24.3"
+    }
+  ],
+  "Comment": "Response from 2400:52e0:fff0::1."
+}

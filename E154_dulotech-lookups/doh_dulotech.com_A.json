@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "dulotech.com.",
+      "type": 1
+    }
+  ],
+  "Authority": [
+    {
+      "name": "dulotech.com.",
+      "type": 6,
+      "TTL": 1800,
+      "data": "ns1.101domain.com. ADMIN.dulotech.com. 2022112919 10800 3600 604800 3600"
+    }
+  ],
+  "Comment": "Response from 162.159.24.202."
+}

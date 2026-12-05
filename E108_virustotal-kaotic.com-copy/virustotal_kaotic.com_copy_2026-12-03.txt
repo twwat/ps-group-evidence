@@ -1,0 +1,148 @@
+Copy (pasted text) of VirusTotal's page for kaotic.com
+(https://www.virustotal.com/gui/domain/kaotic.com/relations), 2026-12-03 ~23:10 UTC, in two pastes. Reformatted to one
+line per entry; values as pasted. Note: "we see godaddy in 2019-11-01, cloudflare to 2024-01-31, gransy
+from 2024-02-01".
+
+Historical Whois (Last Updated | Registrar | Registrant)
+2026-06-04 | NICENIC INTERNATIONAL GROUP CO., LIMITED | -
+2026-05-23 | NICENIC INTERNATIONAL GROUP CO., LIMITED | -
+2025-12-06 | Gransy, s.r.o. | -
+2025-10-20 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2025-08-21 | Gransy, s.r.o. | -
+2025-08-09 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | 1780b7a4f56eb49b | 3432650ec337c945 | bee87f18cfbf0c9e | edeae57e15fec50a ( | CZ | Jaurisova 515/4)
+2025-08-07 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | 70b32a4b36bc2873 | e7823e66ab5889c3 (CZDomain +420.226517351Admin | G-1424964)
+2025-08-07 | G-1424964 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ | SK)
+2025-07-26 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2025-07-26 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ | NL)
+2025-07-19 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | Not Disclosed | 41882669d34343d4 | 7909ef02b334c281 | ad81f616267b28de | c115d08aa7925b83 | edeae57e15fec50a ( | CZ | RO)
+2025-07-14 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a | fee8521072481ae3 (CZ | Domain CZ)
+2025-07-12 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | MainReg INC. | 3432650ec337c945 | edeae57e15fec50a (CZ | G-1424964)
+2025-07-11 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | Not Disclosed | 7909ef02b334c281 | cc0e112217884bf6 (SK | ns1.dnsbackup.net)
+2025-07-11 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ | SK)
+2025-07-05 | +420.734463373GRANSY S.R.O D/B/A SUBREG.CZ | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | whois.regtons.com | 3432650ec337c945 | 472aade00b17609a | ad81f616267b28de | edeae57e15fec50a (CZ | Not DisclosedCZ | US | VN)
+2025-06-10 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | MainReg INC. | edeae57e15fec50a (CZ)
+2025-05-26 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | dd017f6e45fc9f6b | edeae57e15fec50a (CZ | HU)
+2025-04-15 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2025-03-11 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | Praha 4 (CZ) | ad81f616267b28de | edeae57e15fec50a (CZ)
+2025-02-25 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2024-12-18 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ | HU)
+2024-11-14 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | MainReg INC. | 87fdd8c1f079e1fd | edeae57e15fec50a (14000 | CZ)
+2024-10-24 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | Whois protection, this company does not own this domain name s.r.o.GRANSY S.R.O D/B/A SUBREG.CZ | 64baa0e8c4c11f8e | edeae57e15fec50a | f86c3b0d0d330896 (CZ | CZName Server:)
+2024-09-27 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2024-08-15 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | 082c25bc807d8c72 | edeae57e15fec50a (CZ | IN)
+2024-08-14 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | 7909ef02b334c281 | ad81f616267b28de ( | CZ)
+2024-08-06 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ | HU)
+2024-07-11 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | 086ca8078023b4a0 (CZ)
+2024-06-21 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ)
+2024-05-24 | Gransy, s.r.o. | -
+2024-05-18 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | whois.regtons.com | 5b9a85df2f821811 | 7909ef02b334c281 ( | Not Disclosed)
+2024-05-15 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | 03f31208303888a9 | ad81f616267b28de (Not Disclosed | Securest Ltd.CZ)
+2024-03-29 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ)
+2024-03-12 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | ad81f616267b28de | edeae57e15fec50a (CZ)
+2024-02-20 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2024-02-01 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2024-01-31 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2024-01-27 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2023-10-23 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2023-10-16 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2021-02-08 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2020-05-17 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2020-04-16 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (US)
+2019-11-04 | CloudFlare, Inc. | Cloudflare, Inc. | acfd0ee3752cd95d (DATA REDACTED)
+2019-11-01 | GoDaddy.com, LLC | -
+2019-09-30 | GoDaddy.com, LLC | 80315b2e6ac1a801 (US)
+2019-08-30 | GoDaddy.com, LLC | 80315b2e6ac1a801 (US)
+
+Historical SSL Certificates (First seen | Subject | Thumbprint)
+2026-11-24 | kaotic.com | cf6bc40fe21c1a9ce9400ff31fa12032542db3a4
+2026-09-22 | kaotic.com | b93123017443f12fd2825179dc9c105d82a5ea5a
+2026-07-24 | kaotic.com | a7e98146bdec8b646984ea7417e294b03ea7597f
+2026-05-26 | kaotic.com | b9614ac07bfec351f93c3dd25850b0e85084fb48
+2026-03-28 | kaotic.com | 7508dfb97e10c1fee5b5e592255eb0b20ce54a0d
+2026-01-29 | kaotic.com | e9748d399428354267688990353bb393b0d08aef
+2025-12-01 | kaotic.com | 7fde2afcb704a6938dc094665aaf249f01a38224
+2025-10-02 | kaotic.com | a4c5db21ce1fd6140791788899febd9ea929e4bb
+2025-08-04 | kaotic.com | 9f28239c558f5954861c7ab65bfe2eec00f63f4c
+2025-06-09 | kaotic.com | 3d2c8b36ebc337844dafb55cc9098a3e5d46e1e1
+2025-04-08 | kaotic.com | bb0320571e79a7116126421e1626a577d8bcaf36
+2025-02-08 | kaotic.com | 90ce030123b08132efb000764bce45ccb5654437
+2024-12-11 | kaotic.com | d74df657766fd9ca65927e323e1d8bde7a401e89
+2024-10-13 | kaotic.com | 842bd8a9c695201892c07d80ca05170e64eb2da5
+2024-08-15 | kaotic.com | 23233aef8b7b4fd1377d054ac409c73b837d0d11
+2024-06-17 | kaotic.com | 3e64cd5c49432c1cccbf7cca2706cc69ba20a6fd
+2024-04-20 | kaotic.com | 964e5700cf6c9fe49e692ce70bb4dae371393059
+2024-02-20 | kaotic.com | d33aabd9f8832956de586cd17f8ecbd02e9b25bb
+2024-02-01 | kaotic.com | d1fbef3780933bb0b943f50254a8b382790aec29
+2023-12-03 | kaotic.com | 5234a4413206749b9c1b2364d33bf106ace7031d
+2023-10-05 | kaotic.com | 7fb54208b9f3f7dd3db6e286bcbe8877d70605fa
+2023-08-07 | kaotic.com | 741a1e7296d98a7663ad7ff3f5d4c75e86dcd920
+2023-06-10 | kaotic.com | b7033be3b557af0fd2195864c2aecc4356f1838d
+2023-04-11 | *.kaotic.com | 292e793388192ee1babedcf88c8724340e873cc4
+2022-05-11 | sni.cloudflaressl.com | 50fc8ce75bf9264c03b4951f9666ad43ffd9b6a2
+2021-06-11 | sni.cloudflaressl.com | ef13d6582651cf32aa7635db85c01476cc30b9a4
+2020-07-09 | sni.cloudflaressl.com | 71dfb121c7b5859f5f9ecac41e9dd429bc90db44
+2020-02-29 | kaotic.com | a256dbff4e73474f3599f8916fcc326e7c1f6378
+2020-02-01 | sni.cloudflaressl.com | 82f0f7be4d08f82a806ec703d7791c1b245a9aa1
+2019-09-17 | sni.cloudflaressl.com | d1deb18d0bc39a290005d2d196f05138876a0eff
+(the 2020-02-01 and 2020-02-29 entries appeared three times and twice in the paste)
+
+Passive DNS Replication (32) (Date resolved | Detections | Resolver | IP)
+2024-02-20 | 0/92 | VirusTotal | 172.67.175.187
+2024-02-20 | 0/92 | VirusTotal | 104.21.35.143
+2023-08-09 | 0/92 | VirusTotal | 138.124.181.116
+2022-05-17 | 0/92 | Offensive Security | 188.114.96.6
+2022-05-16 | 0/92 | Offensive Security | 188.114.97.6
+2022-03-31 | 0/92 | VirusTotal | 104.21.235.109
+2022-03-31 | 0/92 | VirusTotal | 104.21.235.110
+2022-02-03 | 3/92 | Offensive Security | 188.114.97.3
+2022-01-31 | 1/92 | Offensive Security | 188.114.96.3
+2021-10-21 | 0/92 | VirusTotal | 185.189.69.44
+2021-09-19 | 0/92 | VirusTotal | 172.67.157.57
+2021-09-19 | 0/92 | VirusTotal | 104.21.56.247
+2021-08-23 | 0/92 | VirusTotal | 172.67.179.189
+2021-08-23 | 0/92 | VirusTotal | 104.21.59.149
+2021-05-18 | 0/92 | VirusTotal | 172.67.145.173
+2021-05-18 | 0/92 | VirusTotal | 104.21.79.127
+2021-05-03 | 0/92 | VirusTotal | 172.67.70.207
+2021-05-03 | 0/92 | VirusTotal | 104.26.4.88
+2021-05-03 | 0/92 | VirusTotal | 104.26.5.88
+2021-01-15 | 0/92 | VirusTotal | 104.21.39.204
+2020-05-27 | 1/92 | VirusTotal | 172.67.148.122
+2020-02-29 | 0/92 | VirusTotal | 199.80.60.5
+2019-12-12 | 0/92 | VirusTotal | 104.18.45.148
+2019-12-12 | 0/92 | VirusTotal | 104.18.44.148
+2019-09-16 | 0/92 | VirusTotal | 199.80.56.47
+2017-11-20 | 0/92 | VirusTotal | 199.80.58.111
+2015-07-09 | 0/92 | VirusTotal | 104.27.181.127
+2015-07-01 | 0/92 | VirusTotal | 104.27.180.127
+2015-03-22 | 0/92 | VirusTotal | 199.80.56.45
+2014-03-03 | 0/92 | VirusTotal | 74.82.53.228
+2013-09-07 | 0/92 | VirusTotal | 204.140.25.254
+2013-04-01 | 0/92 | VirusTotal | 108.60.201.2
+
+Subdomains (Subdomain | IPs, "..." = more not shown)
+x.kaotic.com | 88.80.24.244, 96.62.74.25, 185.107.82.219
+autoconfig.kaotic.com | 185.107.58.21
+autodiscover.kaotic.com | 185.107.58.21
+mail.kaotic.com | 185.107.58.21
+cdn2.kaotic.com | 88.80.17.14, 45.133.44.2, 45.133.44.1, ...
+cdns2.kaotic.com | 88.80.17.14, 185.185.15.2, 138.124.181.116
+mg337uh4d39awm9d.kaotic.com | 88.80.24.244, 96.62.74.25, 185.107.82.219, ...
+content-mh.kaotic.com | 104.18.45.148, 104.18.44.148
+contentv-mh.kaotic.com | 23.237.127.15, 31.3.2.105, 31.3.2.135, ...
+dev.kaotic.com | 199.80.56.45
+forum.kaotic.com | 199.80.56.45
+sexchat.kaotic.com | 64.38.230.2
+store.kaotic.com | 199.80.56.45
+cdns.kaotic.com | 151.139.128.11, 151.139.128.10
+cdn.kaotic.com | 88.80.17.14, 104.21.235.110, 104.21.235.109, ...
+dd5716c9.kaotic.com | 185.189.69.44, 199.80.60.5
+content-img.kaotic.com | 151.139.128.11, 151.139.128.10, 104.18.45.148, ...
+ads.kaotic.com | 88.80.24.244, 96.62.74.25, 185.107.82.219, ...
+beta.kaotic.com | 104.21.35.143, 172.67.175.187, 104.21.235.110, ...
+content.kaotic.com | 188.114.96.6, 188.114.97.6, 104.21.235.110, ...
+e48a0752.kaotic.com | 199.80.56.43
+kaotic.com | 172.67.175.187, 104.21.35.143, 138.124.181.116, ...
+media.kaotic.com | 199.80.56.47
+contents.kaotic.com | 88.208.31.2
+www.kaotic.com | 104.21.35.143, 172.67.175.187, 172.64.136.36

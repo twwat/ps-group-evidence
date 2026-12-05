@@ -1,0 +1,5 @@
+Statement by the author of this investigation, 2026-12-03 (own observation, not a captured record):
+imagebam.com's front page carried the same claims before the 2026-07-21 raid as it does now ("Files are securely hosted on
+multiple servers using a CDN to keep them online at all times"; "top-tier hosting facilities located in multiple countries").
+A capture that can confirm it: archive.org, imagebam.com, 2026-07-20 21:42 UTC (listed in E005):
+https://web.archive.org/web/20260720214200/https://imagebam.com/  (not fetched: archive.org refuses this machine).

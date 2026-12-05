@@ -1,0 +1,9 @@
+Domains on the certificate each address presents (openssl s_client -connect 88.80.24.N:443, checked 2026-12-01)
+
+88.80.24.244: *.kaotic.com kaotic.com
+88.80.24.245: *.crazyshit.com crazyshit.com
+88.80.24.246: *.babeforums.org babeforums.org
+88.80.24.247: collectionofbestporn.com sendvid.com www.collectionofbestporn.com www.sendvid.com www.yuvutu.com yuvutu.com
+88.80.24.248: *.imagebam.com imagebam.com
+88.80.24.249: adsmediabox.com www.adsmediabox.com
+88.80.24.250: *.motherless.xxx motherless.xxx

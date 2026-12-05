@@ -1,0 +1,204 @@
+Connecting to 88.80.24.248
+CONNECTED(0000016C)
+depth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X2
+verify return:1
+depth=2 C=US, O=ISRG, CN=Root YE
+verify return:1
+depth=1 C=US, O=Let's Encrypt, CN=YE1
+verify return:1
+depth=0 CN=imgbox.com
+verify return:1
+---
+Certificate chain
+ 0 s:CN=imgbox.com
+   i:C=US, O=Let's Encrypt, CN=YE1
+   a:PKEY: id-ecPublicKey, 256 (bit); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Oct  5 18:03:58 2026 GMT; NotAfter: Jan  3 18:03:57 2027 GMT
+-----BEGIN CERTIFICATE-----
+MIIDkzCCAxmgAwIBAgISBYIAgvWiKR/io1K3HfIlRoZjMAoGCCqGSM49BAMDMDMx
+CzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZ
+RTEwHhcNMjYxMDA1MTgwMzU4WhcNMjcwMTAzMTgwMzU3WjAVMRMwEQYDVQQDEwpp
+bWdib3guY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgMNRzKbbnTHhZhli
+iPmmMdGFqKeT3RHRHsTUWPnyQnS6nuujl+3zcwf4OFN02r3H7Px/xfE3T5G4v16Z
+ylEdL6OCAikwggIlMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcD
+ATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBQosOCHTwgnYQ67jX9UE57EkdnC1DAf
+BgNVHSMEGDAWgBS7IMpHC/7X5Zz5jwkqo4w3RbG82DAzBggrBgEFBQcBAQQnMCUw
+IwYIKwYBBQUHMAKGF2h0dHA6Ly95ZTEuaS5sZW5jci5vcmcvMCMGA1UdEQQcMBqC
+DCouaW1nYm94LmNvbYIKaW1nYm94LmNvbTATBgNVHSAEDDAKMAgGBmeBDAECATAv
+BgNVHR8EKDAmMCSgIqAghh5odHRwOi8veWUxLmMubGVuY3Iub3JnLzEwMC5jcmww
+ggEOBgorBgEEAdZ5AgQCBIH/BIH8APoAdwAcn2gs6frwRWlQ+BuWiofd2zIQ2Ezm
+yLLjglJKxM9ZnwAAAaENciuvAAAEAwBIMEYCIQCKlx2rjhSJiiiL/cCJwH+C8xaa
+WqeidZBIzRIOatasjgIhANfTtmUa6O24Zf8NBrmZSmAsjRmQty9HStFAirpZYJCj
+AH8AGouda43XkdHNBUnttgNV1ga2T60w23H+eI8Px8j7xLEAAAGhDXIvzAAIAAAF
+AAWffOAEAwBIMEYCIQD3g7CeA2vEThOEpkIc/uEoQutNQD2IjCW95L89/WEaoAIh
+AP99RBSfHFvEikPaKkmnK7nELGv7Mzln06hGgFpxb90RMAoGCCqGSM49BAMDA2gA
+MGUCMDnQ4iB/AQGwWd29/yBko70O918Wbp76FYD3joF2JVXxh2+Ame/KJUfnQS+J
+4UX+FgIxALsiFUJQqwCkChMfrqYiZTeml2X9IxUcZgmuRobtFkg7urn0iE4RpsA2
+pw8+jwtuyQ==
+-----END CERTIFICATE-----
+ 1 s:C=US, O=Let's Encrypt, CN=YE1
+   i:C=US, O=ISRG, CN=Root YE
+   a:PKEY: id-ecPublicKey, 384 (bit); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Sep  3 00:00:00 2025 GMT; NotAfter: Sep  2 23:59:59 2028 GMT
+-----BEGIN CERTIFICATE-----
+MIICizCCAhGgAwIBAgIQXd1w3TH4AchcGGp6BLgK/jAKBggqhkjOPQQDAzAuMQsw
+CQYDVQQGEwJVUzENMAsGA1UEChMESVNSRzEQMA4GA1UEAxMHUm9vdCBZRTAeFw0y
+NTA5MDMwMDAwMDBaFw0yODA5MDIyMzU5NTlaMDMxCzAJBgNVBAYTAlVTMRYwFAYD
+VQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTEwdjAQBgcqhkjOPQIBBgUr
+gQQAIgNiAAQHZVB1/mimla2hfSurylScjPMZaOJXLz/NnAc2sylm8WDyhU9Ccp+z
+ASQi5vSwGGJjSGklkD9fdPR8GpyDIOIjCEfrnbt/v+ZSEPLLEGbaM6EccDbN7p9x
+teIm2Avf+ryjge4wgeswDgYDVR0PAQH/BAQDAgGGMBMGA1UdJQQMMAoGCCsGAQUF
+BwMBMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFLsgykcL/tflnPmPCSqj
+jDdFsbzYMB8GA1UdIwQYMBaAFKPIJlqOoUzQNWP8myPIOq5W809WMDIGCCsGAQUF
+BwEBBCYwJDAiBggrBgEFBQcwAoYWaHR0cDovL3llLmkubGVuY3Iub3JnLzATBgNV
+HSAEDDAKMAgGBmeBDAECATAnBgNVHR8EIDAeMBygGqAYhhZodHRwOi8veWUuYy5s
+ZW5jci5vcmcvMAoGCCqGSM49BAMDA2gAMGUCMQDgjUEahFT/h3DRakqiPZpLvPgf
+Zwkt6K2EOMmh1nvEzl83eMLYcod4GCl3b0J1Nn0CMBNYmEQJb4CEG5WoOe7aRn/L
+VKu6saHmHEynI7ysIPd8zQsK1HdmhlHKlw9Z5GpGvA==
+-----END CERTIFICATE-----
+ 2 s:C=US, O=ISRG, CN=Root YE
+   i:C=US, O=Internet Security Research Group, CN=ISRG Root X2
+   a:PKEY: id-ecPublicKey, 384 (bit); sigalg: ecdsa-with-SHA384
+   v:NotBefore: May 13 00:00:00 2026 GMT; NotAfter: Sep  2 23:59:59 2032 GMT
+-----BEGIN CERTIFICATE-----
+MIICpjCCAiugAwIBAgIRAIchZfw0tuX7qK3Vs3BftTowCgYIKoZIzj0EAwMwTzEL
+MAkGA1UEBhMCVVMxKTAnBgNVBAoTIEludGVybmV0IFNlY3VyaXR5IFJlc2VhcmNo
+IEdyb3VwMRUwEwYDVQQDEwxJU1JHIFJvb3QgWDIwHhcNMjYwNTEzMDAwMDAwWhcN
+MzIwOTAyMjM1OTU5WjAuMQswCQYDVQQGEwJVUzENMAsGA1UEChMESVNSRzEQMA4G
+A1UEAxMHUm9vdCBZRTB2MBAGByqGSM49AgEGBSuBBAAiA2IABDwS/6vhrcVqcbBo
++wgdI3fwn9x7DNJJOY/lTOti0vkwuRN87RhEhTH17E7XyFjWsPYhIPt/wzOqxTd2
+b+4ZJNy9ID04YywF9U5zasDVyGSNErVNtz8uSGh5izW87j77GaOB6zCB6DAOBgNV
+HQ8BAf8EBAMCAQYwEwYDVR0lBAwwCgYIKwYBBQUHAwEwDwYDVR0TAQH/BAUwAwEB
+/zAdBgNVHQ4EFgQUo8gmWo6hTNA1Y/ybI8g6rlbzT1YwHwYDVR0jBBgwFoAUfEKW
+rt5LSDv6kviejM9ti6lyN5UwMgYIKwYBBQUHAQEEJjAkMCIGCCsGAQUFBzAChhZo
+dHRwOi8veDIuaS5sZW5jci5vcmcvMBMGA1UdIAQMMAowCAYGZ4EMAQIBMCcGA1Ud
+HwQgMB4wHKAaoBiGFmh0dHA6Ly94Mi5jLmxlbmNyLm9yZy8wCgYIKoZIzj0EAwMD
+aQAwZgIxAMU19WCtmxVND8UHBZRoma49Z7jPs64Dma0eTu1OChVbB/2J7GV3nvYK
+Ax54uk1G9QIxAO0miLVJu8PLNiXXXkiE/gsK3CTRTF/aeo4bMX42Zw40csRU6AC2
+6hSW1/IWaas6dg==
+-----END CERTIFICATE-----
+ 3 s:C=US, O=Internet Security Research Group, CN=ISRG Root X2
+   i:C=US, O=Internet Security Research Group, CN=ISRG Root X1
+   a:PKEY: id-ecPublicKey, 384 (bit); sigalg: RSA-SHA256
+   v:NotBefore: May 13 00:00:00 2026 GMT; NotAfter: Sep  2 23:59:59 2032 GMT
+-----BEGIN CERTIFICATE-----
+MIIEcDCCAligAwIBAgIQbI8dxyfHEX97r4U6yYD5zTANBgkqhkiG9w0BAQsFADBP
+MQswCQYDVQQGEwJVUzEpMCcGA1UEChMgSW50ZXJuZXQgU2VjdXJpdHkgUmVzZWFy
+Y2ggR3JvdXAxFTATBgNVBAMTDElTUkcgUm9vdCBYMTAeFw0yNjA1MTMwMDAwMDBa
+Fw0zMjA5MDIyMzU5NTlaME8xCzAJBgNVBAYTAlVTMSkwJwYDVQQKEyBJbnRlcm5l
+dCBTZWN1cml0eSBSZXNlYXJjaCBHcm91cDEVMBMGA1UEAxMMSVNSRyBSb290IFgy
+MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEzZvVn4CDCuwJSvMWSj5cz3es3mcFDR0H
+ttwW+1qLFNvicWDEukWVEYmO6gbf9yoWHKS5xcUy4APgHoIYOIvXRdgKam7mAHf7
+AlF9ItgKbppbd9/w+kHsOdx1ymgHDB/qo4H1MIHyMA4GA1UdDwEB/wQEAwIBBjAd
+BgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwDwYDVR0TAQH/BAUwAwEB/zAd
+BgNVHQ4EFgQUfEKWrt5LSDv6kviejM9ti6lyN5UwHwYDVR0jBBgwFoAUebRZ5nu2
+5eQBc4AIiMgaWPbpm24wMgYIKwYBBQUHAQEEJjAkMCIGCCsGAQUFBzAChhZodHRw
+Oi8veDEuaS5sZW5jci5vcmcvMBMGA1UdIAQMMAowCAYGZ4EMAQIBMCcGA1UdHwQg
+MB4wHKAaoBiGFmh0dHA6Ly94MS5jLmxlbmNyLm9yZy8wDQYJKoZIhvcNAQELBQAD
+ggIBAD2/e9frmMxNpCV03qUHegg+MV2wz9644YoXdqtH8RyWYcBO7xfjjGEXdU1e
+/o0OkEFiynUCOSIk/vLLo7ttz6CPAeNlWfC0XNkoGeWgK6jjXvozBaGuGH5n0Ufo
+shMeWTuURqNN5G00sSXDTBrpp2+mgvdZQjb8K11TYMA25QA+YHNfbIEL0BniAhKS
+2gsnJjSzrdZLI+EZ7SEyqdR2rkjd1KutLDU+n3TFyxjniZVGur4YlhMP3mY/dV95
+IruAkkjOZier6hGBdEgZXXvaCz9u9iVEadsIE75pAGL8oHV5vxdARDiotRpul1IN
+/UZwzAbrfUFcw1HkAcYD/mlZfnQ2ieCF2MS7j3Vhv7JPDKp45fmykmzYNSrumRW0
+upFFKDBOoF7hsOb7oLyHS+Uft6jOUfOrogj8YUx38hKb2K20r42OgsSdDdxdeYWc
+MS3Sb6mwJeSZEYxJ2gaXnDSPaKhhrNkYwljyVQyr4Nq+MEJytXNTnHqaAcrNwZlV
+pcJL1KBnMrMjP7eanvUwL3FYj3cF17jtboLt7gLoi4+2rWZFvn+w54jmd/FIuhhZ
+cEaU/wvU6BUNMtcVquVGHp7itQeDth5j+XL3j4WJ2SABwzUl6OeYdgpIt/ITZa+p
+TT0mQ/r5XyA4MEAiabn7XJjvCERlF2dcn2wqJw+CreTkkQ2R
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN=imgbox.com
+issuer=C=US, O=Let's Encrypt, CN=YE1
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ECDSA
+Server Temp Key: X25519, 253 bits
+---
+SSL handshake has read 3807 bytes and written 405 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Server public key is 256 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: B0D3C7087436DE0CED99B4D08E02931DB67308E2E4DCD1A8C5237129C29E9F5B
+    Session-ID-ctx: 
+    Resumption PSK: F40D82F2B7F1853F1735C41FFB80B15C938284DC1051813563DAC35A1196505CE00A9958A357951FDF9F3121031E0D5B
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 40 af 1f 4b 87 31 13 ed-66 72 f6 3a 2d b8 6b 24   @..K.1..fr.:-.k$
+    0010 - b8 8f 0a e7 cc d9 7c 9d-33 0e b6 7e 3d 93 18 ad   ......|.3..~=...
+    0020 - 2d 23 d5 de 23 be 6e 6f-47 36 a7 0e 99 cf e5 e0   -#..#.noG6......
+    0030 - c3 f3 fa 49 6f bf 2f 45-0b 9e 73 f9 60 69 42 c7   ...Io./E..s.`iB.
+    0040 - ea 33 0c 69 42 ec 39 71-bc 94 a5 bd 5b 47 62 4c   .3.iB.9q....[GbL
+    0050 - 68 f4 ee ec 95 f3 c3 51-58 bf e8 89 9c 26 e2 95   h......QX....&..
+    0060 - 68 b6 54 6f 15 cb 09 a8-b3 06 f7 9b ec 10 ba 9c   h.To............
+    0070 - ac 00 ad c9 8f b1 4e 23-c4 3e da e0 77 0b 1d de   ......N#.>..w...
+    0080 - bc 38 1b 14 1a a8 30 bf-41 fe bb b6 80 18 cf 3a   .8....0.A......:
+    0090 - e7 9a 91 a4 80 22 1a 26-a9 c8 33 b2 b5 24 23 c1   .....".&..3..$#.
+    00a0 - ca 10 5e 65 04 33 ce b0-57 e1 3c 85 7d 62 e3 a3   ..^e.3..W.<.}b..
+    00b0 - fc 7e 78 70 8d ef d5 1f-95 30 c6 09 c5 b7 04 31   .~xp.....0.....1
+    00c0 - 03 c3 99 e0 19 77 79 00-47 e1 be 84 03 94 0d 24   .....wy.G......$
+    00d0 - 56 a0 8c 30 ca fd 43 c4-8b 27 37 e8 d7 9c 3b e5   V..0..C..'7...;.
+    00e0 - 41 ac d7 37 32 78 87 a1-46 a1 ad 52 3a 35 ce 61   A..72x..F..R:5.a
+
+    Start Time: 1796321623
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+---
+Post-Handshake New Session Ticket arrived:
+SSL-Session:
+    Protocol  : TLSv1.3
+    Cipher    : TLS_AES_256_GCM_SHA384
+    Session-ID: 4214201BC61488808EA38F20218505BB900D7EF410E5066835A00EEBA002F947
+    Session-ID-ctx: 
+    Resumption PSK: 329D27CBA3F118974F3929987307AD83BE8E52D2CAD5247522B0F6D4289DF45F254051DE1E86918AC4A14EABA5769994
+    PSK identity: None
+    PSK identity hint: None
+    SRP username: None
+    TLS session ticket lifetime hint: 300 (seconds)
+    TLS session ticket:
+    0000 - 40 af 1f 4b 87 31 13 ed-66 72 f6 3a 2d b8 6b 24   @..K.1..fr.:-.k$
+    0010 - 93 07 fe 97 74 bc d5 e0-bc 68 65 70 41 c9 7f 1a   ....t....hepA...
+    0020 - 0a c2 40 ad e9 30 df 95-53 7d 69 26 7f 94 f9 2f   ..@..0..S}i&.../
+    0030 - ad 33 ba 30 cb 6a 71 97-98 4d 0f 27 64 b7 d3 74   .3.0.jq..M.'d..t
+    0040 - df aa 2c c4 35 c7 6a e5-74 b3 14 c6 1b c6 76 2c   ..,.5.j.t.....v,
+    0050 - f0 ec 78 4a 65 83 25 22-ea e3 f9 33 37 20 44 ed   ..xJe.%"...37 D.
+    0060 - 20 94 2e ff 4b d9 e6 4d-14 7d 8d 53 a7 f9 44 be    ...K..M.}.S..D.
+    0070 - ad a2 32 ae 6f 4d 10 b6-8c 22 ba 0e f9 21 7d 64   ..2.oM..."...!}d
+    0080 - ee c4 4f 2f e0 06 17 bf-b0 af 2b 49 1d fb e8 0f   ..O/......+I....
+    0090 - 42 4e 64 3a 50 be 5c ce-05 ed f7 ba 66 97 3e f2   BNd:P.\.....f.>.
+    00a0 - fb b2 f3 16 72 43 7c f5-0b 6e f6 3d 71 10 83 c1   ....rC|..n.=q...
+    00b0 - af 57 39 e5 91 66 8b b0-73 6a 2a 53 75 f6 57 5f   .W9..f..sj*Su.W_
+    00c0 - d9 00 1d 9b cb 43 ed 6f-c8 40 30 db 72 ec 47 df   .....C.o.@0.r.G.
+    00d0 - 62 8d 48 e9 9b 32 80 09-a5 82 ca 72 d7 25 22 5a   b.H..2.....r.%"Z
+    00e0 - 56 11 92 e0 f5 f7 c9 c2-24 bf 7d 8f de 06 77 70   V.......$.}...wp
+
+    Start Time: 1796321623
+    Timeout   : 7200 (sec)
+    Verify return code: 0 (ok)
+    Extended master secret: no
+    Max Early Data: 0
+---
+read R BLOCK
+DONE

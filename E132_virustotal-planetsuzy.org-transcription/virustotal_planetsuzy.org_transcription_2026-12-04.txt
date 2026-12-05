@@ -1,0 +1,13 @@
+Transcription of a screenshot of VirusTotal's relations page for planetsuzy.org (2026-12-04 00:27 UTC), all sections
+expanded; the screenshot is in E185. Transcribed by Claude, 2026-12-04, from a full-resolution crop of the top of the page;
+only the sections below were transcribed.
+Public source: https://www.virustotal.com/gui/domain/planetsuzy.org/relations
+
+== Passive DNS Replication (14) (Date resolved | IP), all rows ==
+2026-07-25 88.80.24.246 | 2023-03-13 185.107.58.2 | 2023-03-13 185.107.58.1 | 2019-12-09 46.166.136.5 | 2019-12-09 46.166.136.4 | 2019-09-30 109.201.152.98 | 2019-09-30 109.201.152.100 | 2015-10-08 109.201.152.97 | 2015-08-17 37.59.134.141 | 2015-08-16 37.59.134.140 | 2013-04-01 89.238.136.173 | 2013-04-01 89.238.136.174 | 2013-04-01 89.238.161.181 | 2013-04-01 89.238.161.182
+
+== Subdomains (95), first rows ==
+autodiscover.planetsuzy.org: 185.107.58.25
+autoconfig.planetsuzy.org: 185.107.58.25
+static.planetsuzy.org: 88.80.24.246, 185.107.58.2, 185.107.58.1, ...
+(most other rows: 109.201.152.97/.98/.100)

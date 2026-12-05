@@ -1,0 +1,185 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {},
+    "type-filters": {},
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        },
+        {
+          "value": "no-filtering"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "212.63.223.0"
+        }
+      ]
+    },
+    "sources": {}
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "inetnum",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inetnum/212.63.223.0 - 212.63.223.255"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "212.63.223.0 - 212.63.223.255"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "212.63.223.0 - 212.63.223.255"
+            },
+            {
+              "name": "netname",
+              "value": "LIP-NET"
+            },
+            {
+              "name": "country",
+              "value": "SE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/SIR15-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SIR15-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/SIR15-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SIR15-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "SUB-ALLOCATED PA"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SPACEDUMP"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SPACEDUMP",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2022-10-16T16:04:13Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2022-10-16T16:06:40Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "name": "remarks",
+              "value": "For abuse/complaints please contact dmca@imagebam.com, dmca@imgbox.com or dmca@imagevenue.com"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/212.63.223.0/24AS50827"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "212.63.223.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS50827"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "212.63.223.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS50827"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SPACEDUMP"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SPACEDUMP",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SPACEDUMP"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SPACEDUMP",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2021-10-06T10:55:44Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2021-10-06T10:55:44Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

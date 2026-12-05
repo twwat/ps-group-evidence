@@ -1,0 +1,386 @@
+{
+  "errormessages": {
+    "errormessage": []
+  },
+  "versions": {
+    "type": "organisation",
+    "key": "ORG-NE3-RIPE",
+    "version": [
+      {
+        "deleted": null,
+        "revision": 1,
+        "date": "2007-06-19T08:39:06Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 2,
+        "date": "2007-06-20T08:38:18Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 3,
+        "date": "2007-06-20T08:38:45Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 4,
+        "date": "2007-06-22T14:02:54Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 5,
+        "date": "2007-06-25T07:33:00Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 6,
+        "date": "2007-06-26T08:26:01Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 7,
+        "date": "2007-06-26T09:54:47Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 8,
+        "date": "2007-06-26T12:31:02Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 9,
+        "date": "2007-07-28T17:48:35Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 10,
+        "date": "2007-08-13T18:26:35Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 11,
+        "date": "2009-06-11T11:28:14Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 12,
+        "date": "2010-02-17T09:42:53Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 13,
+        "date": "2010-06-05T05:45:52Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 14,
+        "date": "2010-06-05T05:47:35Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 15,
+        "date": "2010-06-05T05:48:00Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 16,
+        "date": "2010-07-15T09:10:52Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 17,
+        "date": "2010-07-22T10:28:22Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 18,
+        "date": "2010-11-13T14:46:47Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 19,
+        "date": "2010-11-13T14:53:27Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 20,
+        "date": "2010-11-15T08:34:41Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 21,
+        "date": "2010-11-15T08:38:18Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 22,
+        "date": "2010-11-15T08:42:58Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 23,
+        "date": "2011-02-03T19:08:09Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 24,
+        "date": "2011-04-13T13:04:40Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 25,
+        "date": "2011-04-13T13:06:43Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 26,
+        "date": "2011-08-23T05:31:29Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 27,
+        "date": "2011-08-23T05:35:08Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 28,
+        "date": "2011-11-03T07:42:01Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 29,
+        "date": "2011-12-14T10:44:13Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 30,
+        "date": "2012-01-13T10:29:47Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 31,
+        "date": "2012-01-13T11:07:50Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 32,
+        "date": "2012-01-16T12:32:11Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 33,
+        "date": "2012-01-19T07:25:11Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 34,
+        "date": "2012-02-28T13:31:13Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 35,
+        "date": "2012-03-01T12:56:34Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 36,
+        "date": "2012-06-25T07:59:12Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 37,
+        "date": "2012-06-29T08:49:43Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 38,
+        "date": "2012-09-24T11:39:11Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 39,
+        "date": "2012-09-24T11:41:58Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 40,
+        "date": "2012-10-15T11:27:19Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 41,
+        "date": "2012-10-19T15:08:15Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 42,
+        "date": "2013-05-15T07:55:14Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 43,
+        "date": "2013-05-15T09:15:42Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 44,
+        "date": "2013-11-28T11:06:37Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 45,
+        "date": "2015-03-27T10:38:42Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 46,
+        "date": "2015-03-27T11:27:05Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 47,
+        "date": "2015-03-27T11:27:05Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 48,
+        "date": "2016-08-06T14:14:15Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 49,
+        "date": "2017-03-27T07:33:23Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 50,
+        "date": "2017-03-27T07:35:31Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 51,
+        "date": "2017-03-27T07:41:23Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 52,
+        "date": "2017-10-30T14:40:39Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 53,
+        "date": "2018-07-04T15:26:39Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 54,
+        "date": "2018-07-04T15:27:11Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 55,
+        "date": "2018-07-04T15:27:37Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 56,
+        "date": "2020-04-16T13:53:14Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 57,
+        "date": "2020-12-16T12:52:32Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 58,
+        "date": "2021-04-12T13:27:36Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 59,
+        "date": "2023-08-07T08:14:17Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 60,
+        "date": "2026-04-29T05:30:39Z",
+        "operation": "ADD/UPD"
+      },
+      {
+        "deleted": null,
+        "revision": 61,
+        "date": "2026-05-13T07:31:12Z",
+        "operation": "ADD/UPD"
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.125",
+    "timestamp": "2026-11-20T10:19:03Z",
+    "commit-id": "1c96e86"
+  }
+}

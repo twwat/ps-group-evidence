@@ -1,0 +1,202 @@
+{
+  "objects": {
+    "object": [
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS48152"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS48152"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS48152"
+            },
+            {
+              "name": "as-name",
+              "value": "DIGITAL-REALTY-DE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-DFG3-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-DFG3-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "- Transit providers"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "name": "import",
+              "value": "from AS1299 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS1299 announce AS-DRT"
+            },
+            {
+              "name": "import",
+              "value": "from AS3257 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS3257 announce AS-DRT"
+            },
+            {
+              "name": "import",
+              "value": "from AS3356 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS3356 announce AS-DRT"
+            },
+            {
+              "name": "import",
+              "value": "from AS6461 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS6461 announce AS-DRT"
+            },
+            {
+              "name": "import",
+              "value": "from AS3491 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS3491 announce AS-DRT"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "- Peers"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "name": "import",
+              "value": "from AS6695 accept AS-DECIX"
+            },
+            {
+              "name": "export",
+              "value": "to AS6695 announce AS-DRT"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "- Downstream networks"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "name": "import",
+              "value": "from AS56739 accept AS56739"
+            },
+            {
+              "name": "export",
+              "value": "to AS56739 announce ANY"
+            },
+            {
+              "name": "remarks",
+              "value": "------------------------------"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/DLRE1-RIPE"
+              },
+              "name": "admin-c",
+              "value": "DLRE1-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/DLRE2-RIPE"
+              },
+              "name": "tech-c",
+              "value": "DLRE2-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-DIGITAL"
+              },
+              "name": "mnt-by",
+              "value": "MNT-DIGITAL",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-10-19T09:38:48Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-11-24T16:53:53Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.125",
+    "timestamp": "2026-11-20T10:19:03Z",
+    "commit-id": "1c96e86"
+  }
+}

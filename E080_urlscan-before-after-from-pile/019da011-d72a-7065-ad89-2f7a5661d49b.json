@@ -1,0 +1,654 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "0795F3E373D810B22EF744F494B0833F",
+          "loaderId": "0795F3E373D810B22EF744F494B0833F",
+          "documentURL": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+          "request": {
+            "url": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"147\", \"Google Chrome\";v=\"147\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 28850636.651249,
+          "wallTime": 1776507017.10467,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "E21941C68B520C8A126E1C4538A73A76",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 391,
+          "dataLength": 141,
+          "requestId": "0795F3E373D810B22EF744F494B0833F",
+          "type": "Document",
+          "response": {
+            "url": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Accept-Ranges": "bytes",
+              "Connection": "keep-alive",
+              "Content-Length": "141",
+              "Content-Type": "application/javascript",
+              "Date": "Sat, 18 Apr 2026 10:10:17 GMT",
+              "ETag": "\"698cc63d-8d\"",
+              "Last-Modified": "Wed, 11 Feb 2026 18:11:09 GMT",
+              "Server": "nginx/1.16.1"
+            },
+            "mimeType": "application/javascript",
+            "charset": "",
+            "remoteIPAddress": "185.107.68.57",
+            "remotePort": 443,
+            "encodedDataLength": 250,
+            "timing": {
+              "requestTime": 28850636.651745,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 8.953,
+              "connectStart": 9.027,
+              "connectEnd": 45.311,
+              "sslStart": 25.45,
+              "sslEnd": 45.305,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 45.392,
+              "sendEnd": 45.445,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 64.069,
+              "receiveHeadersEnd": 65.201
+            },
+            "responseTime": 1776507017169.225,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.2",
+              "keyExchange": "ECDHE_RSA",
+              "keyExchangeGroup": "P-256",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "adsmediabox.com",
+              "sanList": [
+                "adsmediabox.com",
+                "adsmediashare.com"
+              ],
+              "issuer": "R13",
+              "validFrom": 1774087502,
+              "validTo": 1781863501,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1774091013150,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022028195C2B8D3B7C08FB6E9655EB36945D26D56719E4FB1A97C90EAF3D24A7338E0220649AD0AA497390E0065667765F630750B1F49562C6D57EECB3A0CF23970AECD1"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Wyvern2026h1'",
+                  "logId": "6411C46CA412ECA7891CA2022E00BCAB4F2807D41E3527ABEAFED503C97DCDF0",
+                  "timestamp": 1774091014667,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30460221008AC0D1C81A9C03156DB61FA7EBDD01C88689D29CAB177F27DCFB2D728DCDBAE0022100D6264C2F5F90B50121112CE0317D79320A93C5FE59D7686302373C957FD3FEB2"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1537,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "4f21a5d5bfaaca9e80de2623dffbf073ff72b39513a07b7393394ed48adacf1c",
+          "size": 141,
+          "asn": {
+            "ip": "185.107.68.57",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.68.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "37232.2",
+          "loaderId": "0795F3E373D810B22EF744F494B0833F",
+          "documentURL": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+          "request": {
+            "url": "https://adsmediabox.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"147\", \"Google Chrome\";v=\"147\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 28850636.735248,
+          "wallTime": 1776507017.188678,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "E21941C68B520C8A126E1C4538A73A76",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 373,
+          "dataLength": 555,
+          "requestId": "37232.2",
+          "type": "Other",
+          "response": {
+            "url": "https://adsmediabox.com/favicon.ico",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Transfer-Encoding": "chunked",
+              "Content-Encoding": "gzip",
+              "Date": "Sat, 18 Apr 2026 10:10:17 GMT",
+              "Content-Type": "text/html",
+              "Server": "nginx/1.16.1",
+              "Connection": "keep-alive"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "185.107.68.57",
+            "remotePort": 443,
+            "encodedDataLength": 186,
+            "timing": {
+              "requestTime": 28850636.735625,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.203,
+              "sendEnd": 0.248,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 19.967,
+              "receiveHeadersEnd": 21.095
+            },
+            "responseTime": 1776507017209.003,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.2",
+              "keyExchange": "ECDHE_RSA",
+              "keyExchangeGroup": "P-256",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "adsmediabox.com",
+              "sanList": [
+                "adsmediabox.com",
+                "adsmediashare.com"
+              ],
+              "issuer": "R13",
+              "validFrom": 1774087502,
+              "validTo": 1781863501,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1774091013150,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022028195C2B8D3B7C08FB6E9655EB36945D26D56719E4FB1A97C90EAF3D24A7338E0220649AD0AA497390E0065667765F630750B1F49562C6D57EECB3A0CF23970AECD1"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Wyvern2026h1'",
+                  "logId": "6411C46CA412ECA7891CA2022E00BCAB4F2807D41E3527ABEAFED503C97DCDF0",
+                  "timestamp": 1774091014667,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30460221008AC0D1C81A9C03156DB61FA7EBDD01C88689D29CAB177F27DCFB2D728DCDBAE0022100D6264C2F5F90B50121112CE0317D79320A93C5FE59D7686302373C957FD3FEB2"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1537,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "1d86ad203d9f732075a57918233257f12d7689499451b75db4bf8318b54b50d3",
+          "size": 555,
+          "asn": {
+            "ip": "185.107.68.57",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.68.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1776507017210.594,
+          "url": "https://adsmediabox.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-04-18T10:10:17.101Z",
+      "frameStartedLoading": "2026-04-18T10:10:17.104Z",
+      "frameNavigated": "2026-04-18T10:10:17.174Z",
+      "domContentEventFired": "2026-04-18T10:10:17.187Z",
+      "frameStoppedLoading": "2026-04-18T10:10:17.188Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "185.107.68.57"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "asns": [
+      "43350"
+    ],
+    "domains": [
+      "adsmediabox.com"
+    ],
+    "servers": [
+      "nginx/1.16.1"
+    ],
+    "urls": [
+      "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+      "https://adsmediabox.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "adsmediabox.com",
+        "issuer": "R13",
+        "validFrom": 1774087502,
+        "validTo": 1781863501
+      }
+    ],
+    "hashes": [
+      "4f21a5d5bfaaca9e80de2623dffbf073ff72b39513a07b7393394ed48adacf1c",
+      "1d86ad203d9f732075a57918233257f12d7689499451b75db4bf8318b54b50d3"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "adsmediabox.com",
+            "rank": 162707
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "185.107.68.57",
+            "geoip": {
+              "country": "NL",
+              "region": "",
+              "timezone": "Europe/Amsterdam",
+              "city": "",
+              "ll": [
+                52.3824,
+                4.8995
+              ],
+              "country_name": "Netherlands",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "185.107.68.57",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.68.0/22"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS43350",
+    "asnname": "NFORCE NForce Entertainment B.V., NL",
+    "city": "",
+    "country": "NL",
+    "domain": "adsmediabox.com",
+    "ip": "185.107.68.57",
+    "server": "nginx/1.16.1",
+    "url": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+    "apexDomainAgeDays": 2978,
+    "language": "en",
+    "mimeType": "application/javascript",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 28,
+    "domainAgeDays": 2978,
+    "tlsValidFrom": "2026-03-21T10:05:02.000Z",
+    "umbrellaRank": 162707,
+    "apexDomain": "adsmediabox.com",
+    "tlsIssuer": "R13",
+    "status": "200"
+  },
+  "scanner": {
+    "country": "nl"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "185.107.68.57"
+        ],
+        "domain": "adsmediabox.com",
+        "size": 696,
+        "encodedSize": 764,
+        "countries": [
+          "NL"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "adsmediabox.com"
+        ],
+        "ip": "185.107.68.57",
+        "asn": {
+          "ip": "185.107.68.57",
+          "asn": "43350",
+          "country": "NL",
+          "description": "NFORCE NForce Entertainment B.V., NL",
+          "name": "NFORCE NForce Entertainment B.V.",
+          "route": "185.107.68.0/22"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "NL",
+          "region": "",
+          "timezone": "Europe/Amsterdam",
+          "city": "",
+          "ll": [
+            52.3824,
+            4.8995
+          ],
+          "country_name": "Netherlands",
+          "metro": 0
+        },
+        "size": 696,
+        "encodedSize": 764,
+        "countries": [
+          "NL"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 696,
+        "encodedSize": 764,
+        "ips": [
+          "185.107.68.57"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "185.107.68.57"
+        ],
+        "regDomain": "adsmediabox.com",
+        "size": 696,
+        "encodedSize": 764,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": "NL"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 555,
+        "encodedSize": 373,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.68.57"
+        ],
+        "type": "Other",
+        "compression": "1.5",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 141,
+        "encodedSize": 391,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.68.57"
+        ],
+        "type": "Document",
+        "compression": "0.4",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 696,
+        "encodedSize": 764,
+        "ips": [
+          "185.107.68.57"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "server": "nginx/1.16.1"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 696,
+        "encodedSize": 764,
+        "ips": [
+          "185.107.68.57"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "protocols": {
+          "TLS 1.2 / ECDHE_RSA / AES_128_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "AE"
+  },
+  "task": {
+    "method": "api",
+    "source": "379827bc",
+    "tags": [],
+    "time": "2026-04-18T10:10:23.619Z",
+    "url": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+    "uuid": "019da011-d72a-7065-ad89-2f7a5661d49b",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019da011-d72a-7065-ad89-2f7a5661d49b/",
+    "screenshotURL": "https://urlscan.io/screenshots/019da011-d72a-7065-ad89-2f7a5661d49b.png",
+    "domURL": "https://urlscan.io/dom/019da011-d72a-7065-ad89-2f7a5661d49b/",
+    "domain": "adsmediabox.com",
+    "apexDomain": "adsmediabox.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -50,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

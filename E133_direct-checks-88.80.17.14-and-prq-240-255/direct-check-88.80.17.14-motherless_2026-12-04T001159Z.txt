@@ -1,0 +1,71 @@
+Direct requests to 88.80.17.14, 2026-12-04T001159Z (curl --resolve; -k so a mismatched certificate is still shown)
+
+=== https://cdn5-static.motherlessmedia.com/images/no_image.jpg
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=crazyshit.com
+X509v3 Subject Alternative Name: 
+    DNS:*.crazyshit.com, DNS:crazyshit.com
+notBefore=Sep 13 18:10:13 2026 GMT
+notAfter=Dec 12 18:10:12 2026 GMT
+
+=== https://cdn5-static.motherlessmedia.com/scripts/site_ads.js
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=crazyshit.com
+X509v3 Subject Alternative Name: 
+    DNS:*.crazyshit.com, DNS:crazyshit.com
+notBefore=Sep 13 18:10:13 2026 GMT
+notAfter=Dec 12 18:10:12 2026 GMT
+
+=== https://cdn5-thumbs.motherlessmedia.com/
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=crazyshit.com
+X509v3 Subject Alternative Name: 
+    DNS:*.crazyshit.com, DNS:crazyshit.com
+notBefore=Sep 13 18:10:13 2026 GMT
+notAfter=Dec 12 18:10:12 2026 GMT
+
+=== https://cdn5-videos.motherlessmedia.com/
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=crazyshit.com
+X509v3 Subject Alternative Name: 
+    DNS:*.crazyshit.com, DNS:crazyshit.com
+notBefore=Sep 13 18:10:13 2026 GMT
+notAfter=Dec 12 18:10:12 2026 GMT
+
+=== https://cdn-nf.motherlessmedia.com/
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=crazyshit.com
+X509v3 Subject Alternative Name: 
+    DNS:*.crazyshit.com, DNS:crazyshit.com
+notBefore=Sep 13 18:10:13 2026 GMT
+notAfter=Dec 12 18:10:12 2026 GMT
+
+=== https://thumbs2.sendvid.com/
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=sendvid.com
+X509v3 Subject Alternative Name: 
+    DNS:*.sendvid.com, DNS:sendvid.com
+notBefore=Sep 23 11:46:41 2026 GMT
+notAfter=Dec 22 11:46:40 2026 GMT
+
+=== https://zz-made-up-name-7f3a.example/
+http=000 bytes=0 ip=88.80.17.14
+certificate:
+Warning: Reading certificate from stdin since no -in or -new option is given
+subject=CN=crazyshit.com
+X509v3 Subject Alternative Name: 
+    DNS:*.crazyshit.com, DNS:crazyshit.com
+notBefore=Sep 13 18:10:13 2026 GMT
+notAfter=Dec 12 18:10:12 2026 GMT

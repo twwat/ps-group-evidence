@@ -1,0 +1,36 @@
+Transcription of a screenshot of https://www.virustotal.com/gui/domain/motherless.com/relations (2026-12-04 01:26 UTC);
+the screenshot is in E185. Passive DNS section identical to E096.
+Subdomains (127), as shown; "..." = more addresses not shown by VirusTotal. Transcribed by Claude, 2026-12-04.
+VirusTotal shows no dates in this section.
+
+A. On motherless.com's own web addresses only (185.107.81.233/.234, 2021 to the raid; 46.166.188.35 to .38, 2019 to 2021):
+ko, av, cdn5-videos, coms, lm2, dev, emv3-hr, 43b92-bocaigongsi10qiangpaiming, clients, web-stg,
+zaixianbaijialejiemi, acceptatiebaijialehaowanma, doc, gaoxiaozuqiujiashuai-book, abricot, 94045dc, nstatus,
+234-202, t3a7r7o7198g951158203, k8s-dev, abel-us, netmail-cache, lax1, cdn5-images-agenda, rpmrepo, 210-159,
+163-158, 134-207, liuhecaicaitemaziliaoerxiao, cdn5-static, putianqipaiyouxidubowangluo, doll-tv, 152-243,
+wwe (+46.166.188.35), pop3, ftp, cdn5-images, cnd5-images | all 185.107.81.233, 185.107.81.234
+smtp, 222, 4, 5, 6, ajonline, analspass, beergulper, boats, brockilla, bugmenot20, cache, damnright, daravin,
+doll, duftliebhaber, eee, funamanda, gerfster, gumbo, htmlmail1, htmlns0, htmlns2, http, https, hubbycuckold,
+irc, lacklatexfan, latentsexual, ledbetter, leipziger, lilacidlacedkunt, lucky0u13, marie007, maximumbuzz,
+motheless, mrbuzz, mtherless, old, olivia69princes, outlaw, play, root, s1, s2, s3, s4, s6, s_h_a_z_a_m,
+sannsa, sarahp_1993, server, statsbot, thumbs, ukwww, w, wannaknow, weetony1, ww, ww1, ww2, ww35, ww38, ww4,
+ww7, www1, www2, zonnitte | all 46.166.188.35 to .38 (some show one or three of them, then "...")
+download, motherless.motherless.com, s5, wwww, members | 185.107.81.233, .234 and 46.166.188.x
+child | 185.107.81.234, 185.107.81.233, 172.67.129.190, ...
+
+B. Elsewhere:
+headz.motherless.com | 185.107.81.233, 185.107.81.234, 198.72.6.51
+commail.motherless.com | 185.107.81.234, 185.107.81.233, 198.72.6.51
+m.motherless.com | 198.72.6.50
+chat2.motherless.com | 185.107.68.43
+chat.motherless.com | 185.107.68.43, 46.166.188.39, 4.34.200.216, ...
+im.motherless.com | 185.107.68.43, 46.166.188.34
+mail.motherless.com | 185.107.68.52, 46.166.188.39, 4.34.200.194
+admin.motherless.com | 4.34.200.197
+ns0.motherless.com | 208.94.148.2
+ns1.motherless.com | 208.80.124.2
+webjet.motherless.com | 104.21.2.221, 172.67.129.190
+im1.motherless.com | 185.107.81.233, 185.107.81.234, 104.21.2.221, ...
+lm1.motherless.com | 172.64.163.10, 172.64.198.4, 172.64.199.4, ...
+motherless.com | 172.64.80.1, 202.83.24.75, 172.64.104.21, ...
+www.motherless.com | 172.64.139.29, 172.64.138.29, 172.67.129.190, ...

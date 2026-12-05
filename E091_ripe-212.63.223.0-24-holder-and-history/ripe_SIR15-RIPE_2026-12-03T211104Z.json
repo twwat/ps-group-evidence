@@ -1,0 +1,133 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {},
+    "type-filters": {},
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        },
+        {
+          "value": "no-filtering"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "SIR15-RIPE"
+        }
+      ]
+    },
+    "sources": {}
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "role",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/role/SIR15-RIPE"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "nic-hdl",
+              "value": "SIR15-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "role",
+              "value": "SpaceDump IT Registry"
+            },
+            {
+              "name": "remarks",
+              "value": "$Id: SIR15-RIPE,v 1.4 2012/06/03 10:09:34 anders Exp $"
+            },
+            {
+              "name": "address",
+              "value": "SpaceDump IT AB"
+            },
+            {
+              "name": "address",
+              "value": "Ramstorpsvagen 72"
+            },
+            {
+              "name": "address",
+              "value": "52232 Tidaholm"
+            },
+            {
+              "name": "phone",
+              "value": "+46765820000"
+            },
+            {
+              "name": "e-mail",
+              "value": "registry@spacedump.net"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/SIR15-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SIR15-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/SIR15-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SIR15-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "SIR15-RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SPACEDUMP"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SPACEDUMP",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2010-09-23T20:54:03Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2012-06-03T10:09:58Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

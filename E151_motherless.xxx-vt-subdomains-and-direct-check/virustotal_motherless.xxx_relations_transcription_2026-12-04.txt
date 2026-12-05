@@ -1,0 +1,32 @@
+Transcription of a screenshot of https://www.virustotal.com/gui/domain/motherless.xxx/relations (2026-12-04 01:28 UTC);
+the screenshot is in E185. Transcribed by Claude, 2026-12-04.
+
+Header: motherless.xxx | tags porn, adult content, sexually explicit, top-1M | 0/92
+
+Passive DNS Replication (2)
+2026-07-25 | 0/92 | VirusTotal | 88.80.24.250
+2026-06-19 | 0/92 | VirusTotal | 185.107.81.233
+
+Subdomains (7) (VirusTotal shows no dates here)
+lm1.motherless.xxx | 88.80.24.250
+mail.motherless.xxx | 185.107.68.52
+www.motherless.xxx | 88.80.24.250, 185.107.81.233
+chat2.motherless.xxx | 185.107.68.43
+chat.motherless.xxx | 88.80.24.250, 185.107.68.43
+motherless.xxx | 88.80.24.250, 185.107.81.233
+av.motherless.xxx | 185.107.81.233
+
+Files Referring (25), first ten: 2026-07-28, 07-21, 07-21 (0/57), 07-19, 07-05 motherless.py (Python);
+2026-07-21 cyberdrop_dl_patched-10.2.1.dev0-py3-no... (ZIP); 2026-07-03 four MP4 files (video titles).
+
+Historical Whois Lookups (4), all registrar Gransy, s.r.o., creation date 2016-03-22T10:57:32Z, registrant fields
+privacy hashes (1f8f4166599d23ee etc., country CZ), registrar abuse info@subreg.cz, IANA 1505:
+2026-07-29 | status inactive | no name servers
+2026-07-29 | status ok | pns71.cloudns.net, pns72.cloudns.com, pns73.cloudns.net, pns74.cloudns.uk
+2026-06-19 | status ok | pns71-74 cloudns (as above)
+2025-05-25 | status serverHold | ns1/ns2/ns3.domaindiscount24.net | admin fields REDACTED FOR PRIVACY
+
+Historical SSL Certificates (3), all CN=motherless.xxx, Let's Encrypt:
+2026-07-25 | YE2 | serial 5121d7ea4724217cc838850151eef6e08b4 | thumbprint ca13a0b0bf0f639568d085f5f574be68db48a0aa | 2026-07-25 11:24:41 to 2026-10-23
+2026-07-12 | YR2 | serial 5ce6db687dfbea323ca1c5ac2cc9a305bcd | thumbprint e216ee4959c3fa0cb7baaa9f5df1570cdf29df52 | 2026-07-12 16:54:34 to 2026-10-10
+2026-06-19 | YR1 | serial 57bd99529df9a9b632a02afc615664a2074 | thumbprint ba1029fcc14983216664df444318950b2fb0795a | 2026-06-19 06:22:46 to 2026-09-17

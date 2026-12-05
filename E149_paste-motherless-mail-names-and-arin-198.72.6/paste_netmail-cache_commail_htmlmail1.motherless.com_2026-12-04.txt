@@ -1,0 +1,15 @@
+Pasted text, 2026-12-04 (source not stated; undated; names taken as subdomains of motherless.com). Addresses:
+
+netmail-cache
+185.107.81.234
+185.107.81.233
+
+commail
+185.107.81.234
+185.107.81.233
+198.72.6.51
+
+htmlmail1
+46.166.188.36
+46.166.188.35
+46.166.188.37

@@ -1,0 +1,25 @@
+Google DNS-over-HTTPS, NS records, 2026-12-03
+loonervideo.com: justin.ns.cloudflare.com., piper.ns.cloudflare.com.
+kaotic.com: aragorn.ns.cloudflare.com., isabel.ns.cloudflare.com.
+crazyshit.com: magnolia.ns.cloudflare.com., titan.ns.cloudflare.com.
+adsmediabox.com: memphis.ns.cloudflare.com., nova.ns.cloudflare.com.
+sponsoredhosting.com: memphis.ns.cloudflare.com., nova.ns.cloudflare.com.
+adultrental.com: abdullah.ns.cloudflare.com., iris.ns.cloudflare.com.
+motherless.com: (none)
+motherless.xxx: (none)
+motherlessmedia.com: (none)
+sendvid.com: pns71.cloudns.net., pns72.cloudns.com., pns73.cloudns.net., pns74.cloudns.uk.
+yuvutu.com: augustus.ns.cloudflare.com., fish.ns.cloudflare.com.
+collectionofbestporn.com: arushi.ns.cloudflare.com., jerome.ns.cloudflare.com.
+imgbox.com: gigi.ns.cloudflare.com., oswald.ns.cloudflare.com.
+imagebam.com: pns71.cloudns.net., pns72.cloudns.com., pns73.cloudns.net., pns74.cloudns.uk.
+imagevenue.com: pns71.cloudns.net., pns72.cloudns.com., pns73.cloudns.net., pns74.cloudns.uk.
+planetsuzy.org: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+vintage-erotica-forum.com: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+fritchy.com: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+nudecelebforum.com: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+topboard.org: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+babeforums.org: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+gayheaven.org: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+doolls.org: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.
+vamateur.com: fattouche.ns.cloudflare.com., isla.ns.cloudflare.com.

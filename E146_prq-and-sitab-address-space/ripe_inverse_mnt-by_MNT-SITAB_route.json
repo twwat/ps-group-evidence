@@ -1,0 +1,388 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {
+      "inverse-attribute": [
+        {
+          "value": "mnt-by"
+        }
+      ]
+    },
+    "type-filters": {
+      "type-filter": [
+        {
+          "id": "route"
+        }
+      ]
+    },
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "MNT-SITAB"
+        }
+      ]
+    },
+    "sources": {}
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/167.150.200.0/24AS205966"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "167.150.200.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS205966"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "167.150.200.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS205966"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/CLEARMINDS-MNT"
+              },
+              "name": "mnt-by",
+              "value": "CLEARMINDS-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-09-18T14:28:53Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-09-19T02:34:01Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.173.220.0/22AS48116"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.173.220.0/22"
+            },
+            {
+              "name": "origin",
+              "value": "AS48116"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.173.220.0/22"
+            },
+            {
+              "name": "origin",
+              "value": "AS48116"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2026-04-18T16:33:45Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-04-18T16:33:45Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/193.104.214.0/24AS39889"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "193.104.214.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS39889"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "193.104.214.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS39889"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2026-04-18T17:10:33Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-04-18T17:10:33Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/193.104.214.0/24AS50989"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "193.104.214.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS50989"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "193.104.214.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS50989"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2024-02-22T17:33:05Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2024-02-22T17:33:05Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/193.234.15.0/24AS50989"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "193.234.15.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS50989"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "193.234.15.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS50989"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2018-05-17T16:39:45Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2018-05-17T16:39:45Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.189.182.0/23AS50989"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.189.182.0/23"
+            },
+            {
+              "name": "origin",
+              "value": "AS50989"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.189.182.0/23"
+            },
+            {
+              "name": "origin",
+              "value": "AS50989"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2024-09-18T13:41:18Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2024-09-18T13:41:18Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

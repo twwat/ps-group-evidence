@@ -1,0 +1,186 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "6182A5DDB8D996B3A928482E635DD951",
+          "loaderId": "6182A5DDB8D996B3A928482E635DD951",
+          "documentURL": "https://porntrex.com/",
+          "request": {
+            "url": "https://porntrex.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"151\", \"Google Chrome\";v=\"151\", \"Not=A?Brand\";v=\"99\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 16160704.37688,
+          "wallTime": 1785769441.229351,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "47D2184AC7504A463C4905072D3BC4B0",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-08-03T15:04:01.213Z",
+      "frameStartedLoading": "2026-08-03T15:04:01.254Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [],
+    "countries": [],
+    "asns": [],
+    "domains": [
+      "porntrex.com"
+    ],
+    "servers": [],
+    "urls": [
+      "https://porntrex.com/"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": []
+  },
+  "meta": {
+    "processors": {}
+  },
+  "page": {
+    "domain": "porntrex.com",
+    "url": "https://porntrex.com/",
+    "domainAgeDays": 4019,
+    "apexDomainAgeDays": 4019,
+    "apexDomain": "porntrex.com"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "porntrex.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "initiators": []
+      }
+    ],
+    "ipStats": [],
+    "malicious": 0,
+    "protocolStats": [],
+    "regDomainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "porntrex.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [],
+    "tlsStats": [],
+    "totalLinks": 0,
+    "uniqCountries": 0
+  },
+  "submitter": {
+    "country": "TR"
+  },
+  "task": {
+    "method": "api",
+    "source": "2a412962",
+    "tags": [],
+    "time": "2026-08-03T15:04:31.214Z",
+    "url": "https://porntrex.com/",
+    "uuid": "019fc827-356b-7154-a2d3-1c865f4b2dc0",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019fc827-356b-7154-a2d3-1c865f4b2dc0/",
+    "screenshotURL": "https://urlscan.io/screenshots/019fc827-356b-7154-a2d3-1c865f4b2dc0.png",
+    "domURL": "https://urlscan.io/dom/019fc827-356b-7154-a2d3-1c865f4b2dc0/",
+    "domain": "porntrex.com",
+    "apexDomain": "porntrex.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -43,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

@@ -1,0 +1,33 @@
+curl runs from a second computer (Windows curl, schannel), 2026-12-03 ~22:20 UTC.
+Prompt lines removed; output otherwise as captured.
+
+== curl -vk -m 15 --resolve planetsuzy.org:443:185.107.58.1 https://planetsuzy.org/ -o NUL
+* Added planetsuzy.org:443:185.107.58.1 to DNS cache
+* Hostname planetsuzy.org was found in DNS cache
+*   Trying 185.107.58.1:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* schannel: failed to receive handshake, SSL/TLS connection failed   (at 0:00:11)
+* closing connection #0
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+== curl -vk -m 15 --resolve motherless.com:443:185.107.81.233 https://motherless.com/ -o NUL
+* Added motherless.com:443:185.107.81.233 to DNS cache
+* Hostname motherless.com was found in DNS cache
+*   Trying 185.107.81.233:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* schannel: failed to receive handshake, SSL/TLS connection failed   (at 0:00:11)
+* closing connection #0
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed
+
+== control, an unused address in the forums' block:
+== curl -vk -m 15 --resolve x.test:443:185.107.58.20 https://x.test/ -o NUL
+* Added x.test:443:185.107.58.20 to DNS cache
+* Hostname x.test was found in DNS cache
+*   Trying 185.107.58.20:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* schannel: failed to receive handshake, SSL/TLS connection failed   (at 0:00:11)
+* closing connection #0
+curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed

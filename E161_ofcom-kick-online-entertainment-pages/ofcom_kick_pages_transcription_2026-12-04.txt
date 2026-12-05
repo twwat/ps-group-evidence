@@ -1,0 +1,40 @@
+Transcription (key passages, verbatim) of four screenshots of Ofcom pages (2026-12-04 01:55-01:56 UTC);
+the screenshots are in E193. Transcribed by Claude, 2026-12-04.
+
+1. "Investigation into Kick Online Entertainment S.A's compliance with the duty to prevent children from encountering
+   pornographic content through the use of age assurance"
+   https://www.ofcom.org.uk/online-safety/protecting-children/investigation-into-kick-online-entertainment-s.as-compliance-with-the-duty-to-prevent-children-from-encountering-pornographic-content-through-the-use-of-age-assurance
+   Published: 31 July 2025. Last updated: 31 March 2026. Status: Closed. Investigation into: Kick Online Entertainment S.A.
+   Case opened 30 July 2025. Case closed 31 March 2026. Relevant legal provisions: Sections 12 and 102(8) of the Online Safety Act 2023.
+   Case reference CW/01315/07/25.
+   Update - 31 March 2026: "Ofcom has today published a non-confidential version of the Confirmation Decision that we issued to
+   Kick Online Entertainment S.A. on 11 February 2026 under the Online Safety Act 2023 ('the Act')." "The Decision concerns our
+   investigation into Kick Online Entertainment S.A.'s compliance with its duties to prevent children from encountering
+   pornographic content on its websites through the use of highly effective age assurance, and to respond to a request for information."
+   Update - 12 February 2026: "From 25 July until 29 December 2025, Kick Online failed to implement highly effective age assurance
+   on its service, motherless.com. After Ofcom issued a Provisional Decision to Kick Online, it implemented a method of age
+   assurance that is capable of being highly effective." "We are imposing a penalty on Kick Online of £800,000 in respect of its
+   contravention of section 12." "Ofcom has determined that Kick Online has failed to comply with section 102(8) of the Act by
+   failing to respond to a statutory request for information within the specified timeframe issued as part of the investigation.
+   We are imposing a penalty on Kick Online of £30,000 in respect of the contravention of section 102(8)."
+   "In addition, Kick Online is now required to take immediate steps to provide Ofcom with a complete list of all pornographic
+   sites that it operates." "Should Kick Online fail to comply with this requirement, a daily rate penalty of £200 will be imposed
+   starting from 12 February 2026 until the section 102(8) duty is complied with or 13 April 2026, whichever is sooner."
+   Update - 20 November 2025: provisional notice of contravention issued 19 November 2025 under section 130.
+   Scope update - 28 August 2025: formal information notice issued 30 July 2025 under section 100; no response received;
+   investigation expanded to the duty to respond accurately.
+   Opening text - 31 July 2025: "On 30 July 2025, under this expanded enforcement programme, we have opened an investigation into
+   Kick Online Entertainment S.A. in relation to the adult site www.motherless.com."
+
+2. "Investigation into Kick Online Entertainment S.A's compliance with a statutory information request" (closing text 3 July 2025):
+   Kick provided the written record of its illegal content risk assessment for Motherless.com; closed without findings.
+   Opening text 14 May 2025: information notice issued 10 March 2025 under section 100, due 31 March 2025; no response; letter
+   1 April 2025 with deadline 16 April 2025 11:00 GMT; "As of today, Kick has not provided a response to the Notice."
+
+3. "Investigation into Kick Online Entertainment S.A's compliance with illegal content risk assessment duties" (closing text
+   3 July 2025): closed without findings; "Kick was one of those providers, in respect of the U2U service Motherless.com ('Motherless')."
+
+4. "Enforcing the Online Safety Act: Ofcom investigates Kick Online Entertainment", published 14 May 2025:
+   "we issued an information request to Kick Online Entertainment S.A, which is responsible for providing the pornography website
+   Motherless.com." "We have received complaints about the potential for illegal content and activity on this site, including child
+   sexual abuse material and extreme pornography."

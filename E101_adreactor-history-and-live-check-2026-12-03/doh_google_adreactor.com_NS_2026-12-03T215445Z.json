@@ -1,0 +1,40 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "adreactor.com.",
+      "type": 2
+    }
+  ],
+  "Answer": [
+    {
+      "name": "adreactor.com.",
+      "type": 2,
+      "TTL": 93,
+      "data": "ns44.godns.com."
+    },
+    {
+      "name": "adreactor.com.",
+      "type": 2,
+      "TTL": 93,
+      "data": "ns22.godns.com."
+    },
+    {
+      "name": "adreactor.com.",
+      "type": 2,
+      "TTL": 93,
+      "data": "ns33.godns.com."
+    },
+    {
+      "name": "adreactor.com.",
+      "type": 2,
+      "TTL": 93,
+      "data": "ns11.godns.com."
+    }
+  ]
+}

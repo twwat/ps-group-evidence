@@ -1,0 +1,90 @@
+{
+  "objects": {
+    "object": [
+      {
+        "type": "mntner",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "mntner",
+              "value": "il-nayax-1-mnt"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "mntner",
+              "value": "il-nayax-1-mnt"
+            },
+            {
+              "name": "descr",
+              "value": "Startup maintainer"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "auth",
+              "value": "SSO",
+              "comment": "Filtered"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.125",
+    "timestamp": "2026-11-20T10:19:03Z",
+    "commit-id": "1c96e86"
+  }
+}

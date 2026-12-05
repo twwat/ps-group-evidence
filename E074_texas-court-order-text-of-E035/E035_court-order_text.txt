@@ -1,0 +1,44 @@
+# Text of the Texas court order (evidence E035, "State of Texas vs Kick Online Entertainmkent DBA motherless.com - dldGGGaOoKrA.pdf").
+# The PDF has no text layer. This text was read from images of its two pages (rendered at 110 dpi with PyMuPDF)
+# by Claude on 2026-12-03, line by line. Handwriting and stamps are described in [brackets].
+
+[page 1]
+[top right, typed stamp:] 06/08/2026 09:48:39 AM
+D-1-GN-24-002140
+Velva L. Price
+District Clerk
+Travis County
+
+CAUSE NO. D-1-GN-24-002140
+
+STATE OF TEXAS, Plaintiff,  §  IN THE DISTRICT COURT OF
+v.  §  TRAVIS COUNTY, TEXAS
+KICK ONLINE ENTERTAINMENT, S.A. D/B/A MOTHERLESS.COM, Defendant.  §  53rd JUDICIAL DISTRICT
+
+ORDER ON PLAINTIFF'S APPLICATION FOR WRIT OF ATTACHMENT
+
+On this day, the court heard the application of the State of Texas for a Writ of Attachment, and the court reviewed the application and affidavits on file in this matter. After considering the pleadings and other papers on file with the court, the grounds presented, and the argument of counsel, the court finds and concludes that the State is entitled to a Writ of Attachment. The court finds that the following domain name is owned by Defendant and maintained by nonparty Verisign Inc.: the pornographic website "motherless.com."
+
+The court finds and concludes that the issuance of this writ is appropriate and justified in these circumstances because Defendant:
+- is justly indebted to the State;
+- the writ is not sought to injure or harass Defendant, but is in the public's interest;
+- without the writ, the State will probably never receive the ordered civil
+[seal: District Court of Travis County, Texas]
+
+[page 2]
+penalty, or obtain compliance with the state's age verification laws; and
+- Defendant is not a resident of this state and is a foreign corporation.
+
+It is therefore, ORDERED, ADJUDGED, AND DECREED that the State of Texas' Application for Writ of Attachment is hereby granted and that the writ issue to Verisign Inc., to place the domain name "motherless.com" on a registry lock, hold, or similar status until replevied by Defendant.
+
+It is further ORDERED, ADJUDGED AND DECREED that in the event Defendant should elect to replevy the domain name "motherless.com" Defendant shall first file with this Court a bond in the amount of $9,140,000 conditioned on Defendant's implementation of age verification that conforms with Texas Civil Practice and Remedies code chapter 129B, and on an affirmation from Defendant that it will satisfy the civil penalties rendered against Defendant in this action on September 30, 2024.
+
+It is further ORDERED that the State of Texas is not required to post a bond prior to the issuance of the Writ of Attachment.
+
+It is further ORDERED that as many writs as the State deems necessary shall issue.
+
+SIGNED AND ENTERED this the [handwritten:] 4 day of [handwritten:] June, 2026.
+[signature] PRESIDING JUDGE
+[stamp:] MAYA GUERRA GAMBLE 459th DISTRICT COURT
+
+[clerk's certification stamp, bottom left:] I, VELVA L. PRICE, District Clerk, Travis County, Texas, do hereby certify that this is a true and correct copy as same appears of record in my office. Witness my hand and seal of office On 06/16/2026 02:30:28 [signature] VELVA L. PRICE DISTRICT CLERK By Deputy: [initials]

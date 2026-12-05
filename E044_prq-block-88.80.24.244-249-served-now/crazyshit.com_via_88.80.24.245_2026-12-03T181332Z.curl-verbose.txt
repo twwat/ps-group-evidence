@@ -1,0 +1,174 @@
+* Added crazyshit.com:443:88.80.24.245 to DNS cache
+* Hostname crazyshit.com was found in DNS cache
+*   Trying 88.80.24.245:443...
+* Connected to crazyshit.com (88.80.24.245) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: crazyshit.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: failed to decrypt data, need more data
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Thu, 03 Dec 2026 18:13:32 GMT
+< Content-Type: text/html; charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Set-Cookie: PHPSESSID=s7amfioeo8b0d47oc045qd03eb; path=/
+< Expires: Thu, 19 Nov 1981 08:52:00 GMT
+< Cache-Control: no-store, no-cache, must-revalidate
+< Pragma: no-cache
+< Set-Cookie: client_id=223957d9-62ee-494b-b10c-0037ece58b04; expires=Sat, 02-Jan-2027 18:13:32 GMT; Max-Age=2592000; path=/; domain=crazyshit.com
+< Vary: Accept-Encoding
+< 
+{ [3604 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [522 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4097 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4132 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4097 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4129 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4097 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4168 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4097 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [12280 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [340 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [8199 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [12294 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [8199 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [16407 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [8208 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* Connection #0 to host crazyshit.com left intact

@@ -1,0 +1,58 @@
+{
+  "messages": [],
+  "see_also": [],
+  "version": "1.3",
+  "data_call_name": "address-space-hierarchy",
+  "data_call_status": "supported",
+  "cached": false,
+  "query_id": "20261201013237-5203ebde-bae2-4870-b952-a879f49b30b3",
+  "process_time": 61,
+  "server_id": "app180",
+  "build_version": "v0.12.4-2026.11.30",
+  "pipeline": "1544421",
+  "status": "ok",
+  "status_code": 200,
+  "time": "2026-12-01T01:32:37.350266",
+  "data": {
+    "rir": "ripe",
+    "resource": "212.63.223.0/24",
+    "exact": [
+      {
+        "inetnum": "212.63.223.0 - 212.63.223.255",
+        "netname": "LIP-NET",
+        "country": "SE",
+        "admin-c": "SIR15-RIPE",
+        "tech-c": "SIR15-RIPE",
+        "status": "SUB-ALLOCATED PA",
+        "mnt-by": "MNT-SPACEDUMP",
+        "created": "2022-10-16T16:04:13Z",
+        "last-modified": "2022-10-16T16:06:40Z",
+        "source": "RIPE",
+        "remarks": "For abuse/complaints please contact dmca@imagebam.com, dmca@imgbox.com or dmca@imagevenue.com"
+      }
+    ],
+    "less_specific": [
+      {
+        "inetnum": "212.63.192.0 - 212.63.223.255",
+        "netname": "SE-SPACEDUMP-20070124",
+        "country": "se",
+        "org": "ORG-SN138-RIPE",
+        "admin-c": "SIR15-RIPE",
+        "tech-c": "SIR15-RIPE",
+        "status": "ALLOCATED PA",
+        "mnt-by": "RIPE-NCC-HM-MNT, MNT-SPACEDUMP",
+        "mnt-routes": "MNT-SPACEDUMP",
+        "mnt-domains": "MNT-SPACEDUMP",
+        "created": "2007-01-24T09:43:12Z",
+        "last-modified": "2016-10-31T15:16:14Z",
+        "source": "RIPE"
+      }
+    ],
+    "more_specific": [],
+    "query_time": "2026-12-01T01:32:37",
+    "parameters": {
+      "resource": "212.63.223.0/24",
+      "cache": null
+    }
+  }
+}

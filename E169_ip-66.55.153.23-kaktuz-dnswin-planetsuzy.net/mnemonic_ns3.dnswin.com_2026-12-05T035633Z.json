@@ -1,0 +1,27 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 1,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1483115248016,
+      "lastUpdatedTimestamp": 1698494307087,
+      "times": 476,
+      "tlp": "white",
+      "query": "ns3.dnswin.com",
+      "answer": "66.55.153.23",
+      "minTtl": 300,
+      "maxTtl": 3600,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1698450537838,
+      "firstSeenTimestamp": 1338395121000,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 1
+}

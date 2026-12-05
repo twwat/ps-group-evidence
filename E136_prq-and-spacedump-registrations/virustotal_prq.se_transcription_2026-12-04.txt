@@ -1,0 +1,8 @@
+Transcription of a screenshot of VirusTotal's relations page for prq.se (2026-12-04 00:38 UTC); the screenshot is in E185.
+Transcribed by Claude, 2026-12-04, from full-resolution crops; only the rows below.
+Public source: https://www.virustotal.com/gui/domain/prq.se/relations
+
+Header: Registrar SpaceDump IT AB
+Passive DNS: 2025-06-21 88.80.31.228 | 2019-11-29 88.80.30.60 | 2014-02-25 88.80.30.61
+Subdomains (selected): customer.prq.se 193.104.214.157 | ns1.prq.se 193.104.214.31 | ns.prq.se 193.104.214.194 | ns2.prq.se 88.80.30.194 | ns424.prq.se 178.16.223.226 | kundcenter.prq.se 88.80.30.201, 88.80.0.151, 178.16.223.111 | tor-exit-001/002/003.prq.se 88.80.26.3/.2/.4 | panel.prq.se 88.80.30.32 | admin.prq.se 88.80.0.150 | paygw.prq.se 88.80.0.160 | notpaid.prq.se 127.0.0.1
+Historical Whois (Last Updated | Registrar): 2025-10-24 SpaceDump IT AB | 2025-04-13 SpaceDump IT AB | 2025-02-25 SpaceDump IT AB | 2024-02-17 EgenSajt.se | 2023-08-13 EgenSajt.se | 2022-12-11 EgenSajt.se | 2021-05-25 EgenSajt.se | 2020-03-28 EgenSajt.se | 2019-09-30 EgenSajt.se

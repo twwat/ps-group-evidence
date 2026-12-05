@@ -1,0 +1,18 @@
+GET https://wekan.securest.org/ via 77.247.177.78
+status: 302
+Date: Thu, 03 Dec 2026 22:23:17 GMT
+Server: Apache/2.4.38 (Univention)
+Location: https://wekan.securest.org/univention/
+Content-Length: 311
+Content-Type: text/html; charset=iso-8859-1
+
+
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<html><head>
+<title>302 Found</title>
+</head><body>
+<h1>Found</h1>
+<p>The document has moved <a href="https://wekan.securest.org/univention/">here</a>.</p>
+<hr>
+<address>Apache/2.4.38 (Univention) Server at wekan.securest.org Port 443</address>
+</body></html>

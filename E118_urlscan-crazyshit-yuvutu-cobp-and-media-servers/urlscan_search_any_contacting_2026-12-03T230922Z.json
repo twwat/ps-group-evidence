@@ -1,0 +1,1006 @@
+{
+  "query": "domain:(crazyshit.com OR yuvutu.com OR collectionofbestporn.com)",
+  "response": {
+    "results": [
+      {
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com/login"
+          },
+          "page": {
+            "url": "crazyshit.com/login"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "www.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-11-22T19:13:13.363Z",
+          "uuid": "01a204ad-2ae0-7460-98aa-0913d2d58b3c",
+          "url": "https://www.crazyshit.com/login/"
+        },
+        "stats": {
+          "uniqIPs": 5,
+          "uniqCountries": 3,
+          "dataLength": 483012,
+          "encodedDataLength": 195710,
+          "requests": 13
+        },
+        "page": {
+          "server": "cloudflare",
+          "redirected": "sub-domain",
+          "ip": "172.67.222.130",
+          "apexDomainAgeDays": 4047,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Crazy Videos, Video Clips, Funny Videos, Crazy Clips - Crazy Shit!",
+          "url": "https://crazyshit.com/login/",
+          "tlsValidDays": 90,
+          "tlsAgeDays": 57,
+          "domainAgeDays": 4047,
+          "tlsValidFrom": "2026-09-26T16:15:34.000Z",
+          "domain": "crazyshit.com",
+          "umbrellaRank": 886262,
+          "apexDomain": "crazyshit.com",
+          "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "asn": "AS13335",
+          "tlsIssuer": "WE1",
+          "status": "200"
+        },
+        "labels": [],
+        "_id": "01a204ad-2ae0-7460-98aa-0913d2d58b3c",
+        "_score": null,
+        "sort": [
+          1795374793363,
+          "01a204ad-2ae0-7460-98aa-0913d2d58b3c"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a204ad-2ae0-7460-98aa-0913d2d58b3c/",
+        "screenshot": "https://urlscan.io/screenshots/01a204ad-2ae0-7460-98aa-0913d2d58b3c.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "collectionofbestporn.com"
+          },
+          "page": {
+            "url": "collectionofbestporn.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "time": "2026-11-18T04:58:01.946Z",
+          "uuid": "01a1ed04-c9a5-7445-a8f9-c7b2c8c42a9a",
+          "url": "http://collectionofbestporn.com/",
+          "tags": [
+            "tranco_l76g4"
+          ]
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1694,
+          "encodedDataLength": 1679,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "redirected": "https-only",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 4710,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Technical Difficulties",
+          "url": "https://collectionofbestporn.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 53,
+          "domainAgeDays": 4710,
+          "tlsValidFrom": "2026-09-25T21:38:14.000Z",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "tlsIssuer": "YE2",
+          "status": "502"
+        },
+        "labels": [],
+        "_id": "01a1ed04-c9a5-7445-a8f9-c7b2c8c42a9a",
+        "_score": null,
+        "sort": [
+          1794977881946,
+          "01a1ed04-c9a5-7445-a8f9-c7b2c8c42a9a"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a1ed04-c9a5-7445-a8f9-c7b2c8c42a9a/",
+        "screenshot": "https://urlscan.io/screenshots/01a1ed04-c9a5-7445-a8f9-c7b2c8c42a9a.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "collectionofbestporn.com"
+          },
+          "page": {
+            "url": "collectionofbestporn.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "time": "2026-10-26T07:18:27.122Z",
+          "uuid": "01a17713-13a6-77cb-88be-6c4e6cffa19e",
+          "url": "http://collectionofbestporn.com/",
+          "tags": [
+            "tranco_l76g4"
+          ]
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1694,
+          "encodedDataLength": 1679,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "redirected": "https-only",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 4687,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Technical Difficulties",
+          "url": "https://collectionofbestporn.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 30,
+          "domainAgeDays": 4687,
+          "tlsValidFrom": "2026-09-25T21:38:14.000Z",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "tlsIssuer": "YE2",
+          "status": "502"
+        },
+        "labels": [],
+        "_id": "01a17713-13a6-77cb-88be-6c4e6cffa19e",
+        "_score": null,
+        "sort": [
+          1792999107122,
+          "01a17713-13a6-77cb-88be-6c4e6cffa19e"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a17713-13a6-77cb-88be-6c4e6cffa19e/",
+        "screenshot": "https://urlscan.io/screenshots/01a17713-13a6-77cb-88be-6c4e6cffa19e.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "collectionofbestporn.com"
+          },
+          "page": {
+            "url": "collectionofbestporn.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "time": "2026-10-03T23:05:09.225Z",
+          "uuid": "01a10403-8730-73f3-be0d-9f21e22f9299",
+          "url": "http://collectionofbestporn.com/",
+          "tags": [
+            "tranco_l76g4"
+          ]
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1694,
+          "encodedDataLength": 1679,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "redirected": "https-only",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 4665,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Technical Difficulties",
+          "url": "https://collectionofbestporn.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 8,
+          "domainAgeDays": 4665,
+          "tlsValidFrom": "2026-09-25T21:38:14.000Z",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "tlsIssuer": "YE2",
+          "status": "502"
+        },
+        "labels": [],
+        "_id": "01a10403-8730-73f3-be0d-9f21e22f9299",
+        "_score": null,
+        "sort": [
+          1791068709225,
+          "01a10403-8730-73f3-be0d-9f21e22f9299"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a10403-8730-73f3-be0d-9f21e22f9299/",
+        "screenshot": "https://urlscan.io/screenshots/01a10403-8730-73f3-be0d-9f21e22f9299.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com"
+          },
+          "page": {
+            "url": "crazyshit.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-09-23T00:31:41.853Z",
+          "uuid": "01a0cbac-d67d-7680-a89c-aab47034f99c",
+          "url": "http://crazyshit.com/",
+          "tags": [
+            "tranco_l76g4"
+          ]
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 0,
+          "dataLength": 383897,
+          "encodedDataLength": 368067,
+          "requests": 2
+        },
+        "page": {
+          "domainAgeDays": 3986,
+          "domain": "crazyshit.com",
+          "umbrellaRank": 631851,
+          "apexDomainAgeDays": 3986,
+          "apexDomain": "crazyshit.com",
+          "title": "crazyshit.com",
+          "url": "http://crazyshit.com/"
+        },
+        "labels": [],
+        "_id": "01a0cbac-d67d-7680-a89c-aab47034f99c",
+        "_score": null,
+        "sort": [
+          1790123501853,
+          "01a0cbac-d67d-7680-a89c-aab47034f99c"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a0cbac-d67d-7680-a89c-aab47034f99c/",
+        "screenshot": "https://urlscan.io/screenshots/01a0cbac-d67d-7680-a89c-aab47034f99c.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "collectionofbestporn.com"
+          },
+          "page": {
+            "url": "collectionofbestporn.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "time": "2026-09-11T01:24:24.525Z",
+          "uuid": "01a08e10-c183-7178-b8f0-0ba723470a2b",
+          "url": "http://collectionofbestporn.com/",
+          "tags": [
+            "tranco_l76g4"
+          ]
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1694,
+          "encodedDataLength": 1679,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "redirected": "https-only",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 4642,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Technical Difficulties",
+          "url": "https://collectionofbestporn.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 45,
+          "domainAgeDays": 4642,
+          "tlsValidFrom": "2026-07-27T09:44:09.000Z",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "tlsIssuer": "YE2",
+          "status": "502"
+        },
+        "labels": [],
+        "_id": "01a08e10-c183-7178-b8f0-0ba723470a2b",
+        "_score": null,
+        "sort": [
+          1789089864525,
+          "01a08e10-c183-7178-b8f0-0ba723470a2b"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a08e10-c183-7178-b8f0-0ba723470a2b/",
+        "screenshot": "https://urlscan.io/screenshots/01a08e10-c183-7178-b8f0-0ba723470a2b.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "collectionofbestporn.com"
+          },
+          "page": {
+            "url": "collectionofbestporn.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "time": "2026-09-02T23:38:20.142Z",
+          "uuid": "01a0647c-c454-722c-bd9e-970c1d6b1302",
+          "url": "https://collectionofbestporn.com/"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1694,
+          "encodedDataLength": 1679,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 4634,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Technical Difficulties",
+          "url": "https://collectionofbestporn.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 37,
+          "domainAgeDays": 4634,
+          "tlsValidFrom": "2026-07-27T09:44:09.000Z",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "tlsIssuer": "YE2",
+          "status": "502"
+        },
+        "labels": [],
+        "_id": "01a0647c-c454-722c-bd9e-970c1d6b1302",
+        "_score": null,
+        "sort": [
+          1788392300142,
+          "01a0647c-c454-722c-bd9e-970c1d6b1302"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a0647c-c454-722c-bd9e-970c1d6b1302/",
+        "screenshot": "https://urlscan.io/screenshots/01a0647c-c454-722c-bd9e-970c1d6b1302.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "yuvutu.com"
+          },
+          "page": {
+            "url": "yuvutu.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "www.yuvutu.com",
+          "apexDomain": "yuvutu.com",
+          "time": "2026-08-18T14:15:18.031Z",
+          "uuid": "01a01539-ea69-7332-8a32-5b05d3fa054d",
+          "url": "http://www.yuvutu.com/"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1694,
+          "encodedDataLength": 1679,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "redirected": "https-only",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 2887,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Technical Difficulties",
+          "url": "https://www.yuvutu.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 22,
+          "domainAgeDays": 3042,
+          "tlsValidFrom": "2026-07-27T09:44:09.000Z",
+          "domain": "www.yuvutu.com",
+          "apexDomain": "yuvutu.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "tlsIssuer": "YE2",
+          "status": "502"
+        },
+        "labels": [],
+        "_id": "01a01539-ea69-7332-8a32-5b05d3fa054d",
+        "_score": null,
+        "sort": [
+          1787062518031,
+          "01a01539-ea69-7332-8a32-5b05d3fa054d"
+        ],
+        "result": "https://urlscan.io/api/v1/result/01a01539-ea69-7332-8a32-5b05d3fa054d/",
+        "screenshot": "https://urlscan.io/screenshots/01a01539-ea69-7332-8a32-5b05d3fa054d.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "collectionofbestporn.com"
+          },
+          "page": {
+            "url": "collectionofbestporn.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "collectionofbestporn.com",
+          "apexDomain": "collectionofbestporn.com",
+          "time": "2026-07-27T06:08:58.746Z",
+          "uuid": "019fa230-b4ef-72ee-bb7e-cd9ed6541096",
+          "url": "http://collectionofbestporn.com/",
+          "tags": [
+            "tranco_l76g4"
+          ]
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 1096,
+          "encodedDataLength": 720,
+          "requests": 2
+        },
+        "page": {
+          "country": "SE",
+          "server": "nginx",
+          "ip": "88.80.24.247",
+          "apexDomainAgeDays": 4596,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "404 Not Found",
+          "url": "http://collectionofbestporn.com/",
+          "domainAgeDays": 4596,
+          "domain": "collectionofbestporn.com",
+          "umbrellaRank": 776354,
+          "apexDomain": "collectionofbestporn.com",
+          "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+          "asn": "AS33837",
+          "status": "404"
+        },
+        "labels": [],
+        "_id": "019fa230-b4ef-72ee-bb7e-cd9ed6541096",
+        "_score": null,
+        "sort": [
+          1785132538746,
+          "019fa230-b4ef-72ee-bb7e-cd9ed6541096"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019fa230-b4ef-72ee-bb7e-cd9ed6541096/",
+        "screenshot": "https://urlscan.io/screenshots/019fa230-b4ef-72ee-bb7e-cd9ed6541096.png"
+      },
+      {
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com/login"
+          },
+          "page": {
+            "url": "crazyshit.com/login"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "www.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-07-23T12:19:56.275Z",
+          "uuid": "019f8eea-9a47-704e-b5ea-c7fbdf0f104a",
+          "url": "https://www.crazyshit.com/login/"
+        },
+        "stats": {
+          "uniqIPs": 2,
+          "uniqCountries": 1,
+          "dataLength": 20415,
+          "encodedDataLength": 17160,
+          "requests": 8
+        },
+        "page": {
+          "server": "cloudflare",
+          "ip": "104.21.54.19",
+          "apexDomainAgeDays": 3924,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "crazyshit.com | 522: Connection timed out",
+          "url": "https://www.crazyshit.com/login/",
+          "tlsValidDays": 90,
+          "tlsAgeDays": 53,
+          "domainAgeDays": 3421,
+          "tlsValidFrom": "2026-05-30T23:59:43.000Z",
+          "domain": "www.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "asn": "AS13335",
+          "tlsIssuer": "WE1",
+          "status": "522"
+        },
+        "labels": [],
+        "_id": "019f8eea-9a47-704e-b5ea-c7fbdf0f104a",
+        "_score": null,
+        "sort": [
+          1784809196275,
+          "019f8eea-9a47-704e-b5ea-c7fbdf0f104a"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019f8eea-9a47-704e-b5ea-c7fbdf0f104a/",
+        "screenshot": "https://urlscan.io/screenshots/019f8eea-9a47-704e-b5ea-c7fbdf0f104a.png"
+      },
+      {
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com"
+          },
+          "page": {
+            "url": "crazyshit.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-07-23T02:40:21.433Z",
+          "uuid": "019f8cd7-fbdc-74d4-a63b-7966cdf8f3d9",
+          "url": "http://crazyshit.com/"
+        },
+        "stats": {
+          "uniqIPs": 2,
+          "uniqCountries": 1,
+          "dataLength": 20394,
+          "encodedDataLength": 17042,
+          "requests": 8
+        },
+        "page": {
+          "server": "cloudflare",
+          "redirected": "https-only",
+          "ip": "172.67.222.130",
+          "apexDomainAgeDays": 3924,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "crazyshit.com | 522: Connection timed out",
+          "url": "https://crazyshit.com/",
+          "tlsValidDays": 90,
+          "tlsAgeDays": 53,
+          "domainAgeDays": 3924,
+          "tlsValidFrom": "2026-05-30T23:59:43.000Z",
+          "domain": "crazyshit.com",
+          "umbrellaRank": 704344,
+          "apexDomain": "crazyshit.com",
+          "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "asn": "AS13335",
+          "tlsIssuer": "WE1",
+          "status": "522"
+        },
+        "labels": [],
+        "_id": "019f8cd7-fbdc-74d4-a63b-7966cdf8f3d9",
+        "_score": null,
+        "sort": [
+          1784774421433,
+          "019f8cd7-fbdc-74d4-a63b-7966cdf8f3d9"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019f8cd7-fbdc-74d4-a63b-7966cdf8f3d9/",
+        "screenshot": "https://urlscan.io/screenshots/019f8cd7-fbdc-74d4-a63b-7966cdf8f3d9.png"
+      },
+      {
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com/login"
+          },
+          "page": {
+            "url": "crazyshit.com/login"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "www.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-07-20T12:58:57.986Z",
+          "uuid": "019f7f9b-9c44-7044-87fd-c675f51a48dc",
+          "url": "https://www.crazyshit.com/login/"
+        },
+        "stats": {
+          "uniqIPs": 6,
+          "uniqCountries": 2,
+          "dataLength": 483012,
+          "encodedDataLength": 200233,
+          "requests": 13
+        },
+        "page": {
+          "server": "cloudflare",
+          "ip": "104.21.54.19",
+          "apexDomainAgeDays": 3921,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Crazy Videos, Video Clips, Funny Videos, Crazy Clips - Crazy Shit!",
+          "url": "https://www.crazyshit.com/login/",
+          "tlsValidDays": 90,
+          "tlsAgeDays": 50,
+          "domainAgeDays": 3418,
+          "tlsValidFrom": "2026-05-30T23:59:43.000Z",
+          "domain": "www.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "asn": "AS13335",
+          "tlsIssuer": "WE1",
+          "status": "200"
+        },
+        "labels": [],
+        "_id": "019f7f9b-9c44-7044-87fd-c675f51a48dc",
+        "_score": null,
+        "sort": [
+          1784552337986,
+          "019f7f9b-9c44-7044-87fd-c675f51a48dc"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019f7f9b-9c44-7044-87fd-c675f51a48dc/",
+        "screenshot": "https://urlscan.io/screenshots/019f7f9b-9c44-7044-87fd-c675f51a48dc.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com"
+          },
+          "page": {
+            "url": "crazyshit.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-07-05T01:48:07.747Z",
+          "uuid": "019f2ff5-ab9d-72f9-ab51-11a06af79eb6",
+          "url": "http://crazyshit.com/"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 0,
+          "dataLength": 0,
+          "encodedDataLength": 0,
+          "requests": 1
+        },
+        "page": {
+          "domainAgeDays": 3906,
+          "domain": "crazyshit.com",
+          "apexDomainAgeDays": 3906,
+          "apexDomain": "crazyshit.com",
+          "url": "http://crazyshit.com/"
+        },
+        "labels": [],
+        "_id": "019f2ff5-ab9d-72f9-ab51-11a06af79eb6",
+        "_score": null,
+        "sort": [
+          1783216087747,
+          "019f2ff5-ab9d-72f9-ab51-11a06af79eb6"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019f2ff5-ab9d-72f9-ab51-11a06af79eb6/",
+        "screenshot": "https://urlscan.io/screenshots/019f2ff5-ab9d-72f9-ab51-11a06af79eb6.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4"
+          },
+          "page": {
+            "url": "mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "mediav.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-04-14T18:27:48.677Z",
+          "uuid": "019d8d3f-bb13-77fc-a118-e48ed5ca1196",
+          "url": "https://mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 35,
+          "encodedDataLength": 224,
+          "requests": 2
+        },
+        "page": {
+          "country": "NL",
+          "server": "nginx/1.20.1",
+          "ip": "88.208.31.2",
+          "apexDomainAgeDays": 3825,
+          "language": "en",
+          "mimeType": "text/plain",
+          "url": "https://mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 8,
+          "domainAgeDays": 2328,
+          "tlsValidFrom": "2026-04-06T02:33:44.000Z",
+          "domain": "mediav.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+          "asn": "AS39572",
+          "tlsIssuer": "R12",
+          "status": "403"
+        },
+        "labels": [],
+        "_id": "019d8d3f-bb13-77fc-a118-e48ed5ca1196",
+        "_score": null,
+        "sort": [
+          1776191268677,
+          "019d8d3f-bb13-77fc-a118-e48ed5ca1196"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019d8d3f-bb13-77fc-a118-e48ed5ca1196/",
+        "screenshot": "https://urlscan.io/screenshots/019d8d3f-bb13-77fc-a118-e48ed5ca1196.png"
+      },
+      {
+        "canonical": {
+          "task": {
+            "url": "mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4"
+          },
+          "page": {
+            "url": "mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "mediav.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-04-13T17:19:31.248Z",
+          "uuid": "019d87da-ebc1-71f9-b7e5-fb72c6bc9501",
+          "url": "https://mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 35,
+          "encodedDataLength": 224,
+          "requests": 2
+        },
+        "page": {
+          "country": "NL",
+          "server": "nginx/1.20.1",
+          "ip": "88.208.31.2",
+          "apexDomainAgeDays": 3824,
+          "language": "en",
+          "mimeType": "text/plain",
+          "url": "https://mediav.crazyshit.com/key=CBPERxrOdvnykfm2lg6-7w,end=1725773885/speed=1.3/buffer=7.0/content/2024/09/8b237d65.mp4",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 7,
+          "domainAgeDays": 2327,
+          "tlsValidFrom": "2026-04-06T02:33:44.000Z",
+          "domain": "mediav.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+          "asn": "AS39572",
+          "tlsIssuer": "R12",
+          "status": "403"
+        },
+        "labels": [],
+        "_id": "019d87da-ebc1-71f9-b7e5-fb72c6bc9501",
+        "_score": null,
+        "sort": [
+          1776100771248,
+          "019d87da-ebc1-71f9-b7e5-fb72c6bc9501"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019d87da-ebc1-71f9-b7e5-fb72c6bc9501/",
+        "screenshot": "https://urlscan.io/screenshots/019d87da-ebc1-71f9-b7e5-fb72c6bc9501.png"
+      },
+      {
+        "submitter": {},
+        "canonical": {
+          "task": {
+            "url": "crazyshit.com"
+          },
+          "page": {
+            "url": "crazyshit.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "api",
+          "domain": "crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-04-01T16:17:01.799Z",
+          "uuid": "019d49d4-b161-74dd-9248-590c928d3061",
+          "url": "https://crazyshit.com/"
+        },
+        "stats": {
+          "uniqIPs": 3,
+          "uniqCountries": 1,
+          "dataLength": 324854,
+          "encodedDataLength": 61216,
+          "requests": 55
+        },
+        "page": {
+          "server": "cloudflare",
+          "ip": "172.67.222.130",
+          "apexDomainAgeDays": 3811,
+          "mimeType": "text/html",
+          "title": "Making Memes Extreme - Crazy Shit",
+          "url": "https://crazyshit.com/",
+          "tlsValidDays": 90,
+          "tlsAgeDays": 59,
+          "domainAgeDays": 3811,
+          "tlsValidFrom": "2026-02-01T15:34:11.000Z",
+          "domain": "crazyshit.com",
+          "umbrellaRank": 519044,
+          "apexDomain": "crazyshit.com",
+          "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "asn": "AS13335",
+          "tlsIssuer": "WE1",
+          "status": "200"
+        },
+        "labels": [],
+        "_id": "019d49d4-b161-74dd-9248-590c928d3061",
+        "_score": null,
+        "sort": [
+          1775060221799,
+          "019d49d4-b161-74dd-9248-590c928d3061"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019d49d4-b161-74dd-9248-590c928d3061/",
+        "screenshot": "https://urlscan.io/screenshots/019d49d4-b161-74dd-9248-590c928d3061.png"
+      },
+      {
+        "canonical": {
+          "task": {
+            "url": "mediav.crazyshit.com"
+          },
+          "page": {
+            "url": "mediav.crazyshit.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "mediav.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2026-03-19T14:59:38.862Z",
+          "uuid": "019d069b-e0d5-71f3-8c81-d6e51556a652",
+          "url": "https://mediav.crazyshit.com/"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 42,
+          "encodedDataLength": 235,
+          "requests": 2
+        },
+        "page": {
+          "country": "NL",
+          "server": "nginx/1.20.1",
+          "ip": "88.208.31.2",
+          "apexDomainAgeDays": 3798,
+          "language": "en",
+          "mimeType": "text/plain",
+          "url": "https://mediav.crazyshit.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 42,
+          "domainAgeDays": 2302,
+          "tlsValidFrom": "2026-02-05T02:34:19.000Z",
+          "domain": "mediav.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+          "asn": "AS39572",
+          "tlsIssuer": "R13",
+          "status": "403"
+        },
+        "labels": [],
+        "_id": "019d069b-e0d5-71f3-8c81-d6e51556a652",
+        "_score": null,
+        "sort": [
+          1773932378862,
+          "019d069b-e0d5-71f3-8c81-d6e51556a652"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019d069b-e0d5-71f3-8c81-d6e51556a652/",
+        "screenshot": "https://urlscan.io/screenshots/019d069b-e0d5-71f3-8c81-d6e51556a652.png"
+      },
+      {
+        "canonical": {
+          "task": {
+            "url": "media.crazyshit.com"
+          },
+          "page": {
+            "url": "media.crazyshit.com"
+          }
+        },
+        "task": {
+          "visibility": "public",
+          "method": "manual",
+          "domain": "media.crazyshit.com",
+          "apexDomain": "crazyshit.com",
+          "time": "2025-12-26T12:00:09.190Z",
+          "uuid": "019b5a87-bcb7-74a0-979f-d75fd1093475",
+          "url": "http://media.crazyshit.com/"
+        },
+        "stats": {
+          "uniqIPs": 1,
+          "uniqCountries": 1,
+          "dataLength": 751,
+          "encodedDataLength": 1737,
+          "requests": 2
+        },
+        "page": {
+          "country": "US",
+          "server": "nginx/1.26.0",
+          "redirected": "https-only",
+          "ip": "45.133.44.3",
+          "apexDomainAgeDays": 3715,
+          "language": "en",
+          "mimeType": "text/html",
+          "title": "Listing of /v1/AUTH_37f24f771e934fca952905635695757b/cs/",
+          "url": "https://media.crazyshit.com/",
+          "tlsValidDays": 89,
+          "tlsAgeDays": 30,
+          "domainAgeDays": 2333,
+          "tlsValidFrom": "2025-11-26T02:32:30.000Z",
+          "domain": "media.crazyshit.com",
+          "umbrellaRank": 976285,
+          "apexDomain": "crazyshit.com",
+          "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+          "asn": "AS39572",
+          "tlsIssuer": "R13",
+          "status": "404"
+        },
+        "labels": [],
+        "_id": "019b5a87-bcb7-74a0-979f-d75fd1093475",
+        "_score": null,
+        "sort": [
+          1766750409190,
+          "019b5a87-bcb7-74a0-979f-d75fd1093475"
+        ],
+        "result": "https://urlscan.io/api/v1/result/019b5a87-bcb7-74a0-979f-d75fd1093475/",
+        "screenshot": "https://urlscan.io/screenshots/019b5a87-bcb7-74a0-979f-d75fd1093475.png"
+      }
+    ],
+    "total": 18,
+    "took": 37,
+    "has_more": false,
+    "search_date_limit_days": 365
+  }
+}

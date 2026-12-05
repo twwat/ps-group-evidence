@@ -1,0 +1,3271 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "C8795A37AB508616752E97E154B2E1CE",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 32890577.017616,
+          "wallTime": 1765758399.870532,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 10657,
+          "dataLength": 10174,
+          "requestId": "C8795A37AB508616752E97E154B2E1CE",
+          "type": "Document",
+          "response": {
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "accept-ranges": "bytes",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cf-cache-status": "DYNAMIC",
+              "cf-ray": "9ae1cf8f6b30dbf0-FRA",
+              "content-length": "10174",
+              "date": "Mon, 15 Dec 2025 00:26:40 GMT",
+              "last-modified": "Fri, 12 Dec 2025 07:05:59 GMT",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "priority": "u=0,i",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=g%2BYWOimtWH8Hr9eq5OSX26%2F%2B3s7SDLYE6u%2BWw%2Fg0wzZXVa3cH%2FYt0Jl0Fk0yNQkT2LaCuiSPDK2U6P%2B077ulE1E9eI9dlTVwVbBkuZMjxxhGH7GU\"}]}",
+              "server": "cloudflare",
+              "server-timing": "cfExtPri",
+              "x-turbo-charged-by": "LiteSpeed"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "188.114.97.3",
+            "remotePort": 443,
+            "encodedDataLength": 478,
+            "timing": {
+              "requestTime": 32890577.017939,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 13.764,
+              "connectStart": 13.812,
+              "connectEnd": 25.751,
+              "sslStart": 13.812,
+              "sslEnd": 25.751,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 25.774,
+              "sendEnd": 25.811,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 769.933,
+              "receiveHeadersEnd": 770.129
+            },
+            "responseTime": 1765758400640.8,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "kampoeng-nelayan.xyz",
+              "sanList": [
+                "kampoeng-nelayan.xyz",
+                "*.kampoeng-nelayan.xyz"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1764969208,
+              "validTo": 1772748705,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h1' log",
+                  "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                  "timestamp": 1764972808997,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022079BEAA1240CE456C8401DECD649EDB84193073562A9F5DE1EED9568EFC0B05030220161C40CEE995583738E05A46C227004DD25582D3274BE111A00798FC11F51E4F"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Wyvern2026h1'",
+                  "logId": "6411C46CA412ECA7891CA2022E00BCAB4F2807D41E3527ABEAFED503C97DCDF0",
+                  "timestamp": 1764972808981,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E7BDBDAD4FBA05B30B9EE5431DA7443AEFE196CDC0DB7184F1095BF84451275B0221009B93F1C3D083C255CD79E7DD135656980F9F0F6BA2643D237C5819601CB4CB3F"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            },
+            "isIpProtectionUsed": false
+          },
+          "hasExtraInfo": true,
+          "hash": "1036998a4f6debab5c09a36d709e28a8847026e4edb2a5058384313cd53aba74",
+          "size": 10174,
+          "asn": {
+            "ip": "188.114.97.3",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET, US",
+            "name": "CLOUDFLARENET",
+            "route": "188.114.96.0/22"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.2",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://cdn.ampproject.org/v0.js",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Referer": "https://kampoeng-nelayan.xyz/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isLinkPreload": true,
+            "isSameSite": false
+          },
+          "timestamp": 32890577.794909,
+          "wallTime": 1765758400.647857,
+          "initiator": {
+            "type": "parser",
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "lineNumber": 23,
+            "columnNumber": 78
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 74244,
+          "dataLength": 284545,
+          "requestId": "593241.2",
+          "type": "Script",
+          "response": {
+            "url": "https://cdn.ampproject.org/v0.js",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "br",
+              "etag": "\"b52f38ef99ad402e\"",
+              "report-to": "{\"group\":\"amphtml-china-available\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/amphtml-china-available\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Mon, 15 Dec 2025 00:26:40 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Mon, 15 Dec 2025 00:26:40 GMT",
+              "content-type": "text/javascript; charset=UTF-8",
+              "vary": "Accept-Encoding",
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "content-security-policy": "default-src * blob: data:; script-src blob: https://cdn.ampproject.org/lts/ https://cdn.ampproject.org/rtv/ https://cdn.ampproject.org/sw/ https://cdn.ampproject.org/v0.js https://cdn.ampproject.org/v0.mjs https://cdn.ampproject.org/v0/ https://cdn.ampproject.org/viewer/; object-src 'none'; style-src 'unsafe-inline' https://cdn.ampproject.org/rtv/ https://cdn.materialdesignicons.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://cloud.typography.com https://fast.fonts.net https://fonts.googleapis.com https://maxcdn.bootstrapcdn.com https://p.typekit.net https://pro.fontawesome.com https://use.fontawesome.com https://use.typekit.net; report-uri https://csp.withgoogle.com/csp/amp",
+              "cache-control": "private, max-age=3000, stale-while-revalidate=1206600",
+              "timing-allow-origin": "*",
+              "cross-origin-resource-policy": "cross-origin",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "cross-origin-opener-policy-report-only": "same-origin; report-to=\"amphtml-china-available\"",
+              "content-length": "73132",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "text/javascript",
+            "charset": "utf-8",
+            "remoteIPAddress": "142.251.141.97",
+            "remotePort": 443,
+            "encodedDataLength": 3814,
+            "timing": {
+              "requestTime": 32890577.795219,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.062,
+              "dnsEnd": 20.53,
+              "connectStart": 20.57,
+              "connectEnd": 48.858,
+              "sslStart": 25.952,
+              "sslEnd": 48.852,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 48.947,
+              "sendEnd": 48.995,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 67.454,
+              "receiveHeadersEnd": 67.821
+            },
+            "responseTime": 1765758400715.611,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "misc-sni.google.com",
+              "sanList": [
+                "misc-sni.google.com",
+                "*.aiplatform-notebook.cloud.google.com",
+                "*.aiplatform-training.cloud.google.com",
+                "*.alphanucleo.google",
+                "alphanucleo.google",
+                "*.backupdr.cloud.google.com",
+                "*.backupdr.cloud.google",
+                "*.backupdr-staging.cloud.google.com",
+                "*.backupdr-staging.cloud.google",
+                "*.backupdr-autopush.cloud.google.com",
+                "*.backupdr-autopush.cloud.google",
+                "*.backupdr-dev.cloud.google.com",
+                "*.backupdr-dev.cloud.google",
+                "*.backupdr-sandbox.cloud.google.com",
+                "*.backupdr-sandbox.cloud.google",
+                "*.brocaproject.com",
+                "brocaproject.com",
+                "*.composer.cloud.google.com",
+                "*.composer.cloud.google",
+                "*.composer-staging.cloud.google.com",
+                "*.composer-staging.cloud.google",
+                "*.composer-qa.cloud.google.com",
+                "*.composer-qa.cloud.google",
+                "*.composer-dev.cloud.google.com",
+                "*.composer-dev.cloud.google",
+                "*.datalab.cloud.google.com",
+                "*.datafusion.cloud.google.com",
+                "*.datafusion.cloud.google",
+                "*.datafusion-staging.cloud.google.com",
+                "*.datafusion-staging.cloud.google",
+                "*.datafusion-dev.cloud.google.com",
+                "*.datafusion-dev.cloud.google",
+                "*.datafusion-api.cloud.google.com",
+                "*.datafusion-api.cloud.google",
+                "*.datafusion-api-staging.cloud.google.com",
+                "*.datafusion-api-staging.cloud.google",
+                "*.datafusion-api-dev.cloud.google.com",
+                "*.datafusion-api-dev.cloud.google",
+                "*.dataplex.cloud.google.com",
+                "*.dataplex-staging.cloud.google.com",
+                "*.dataplex-dev.cloud.google.com",
+                "*.dataproc.cloud.google.com",
+                "*.dataproc.cloud.google",
+                "*.dataproc-image-staging.cloud.google.com",
+                "*.dataproc-image-staging.cloud.google",
+                "*.dataproc-staging.cloud.google.com",
+                "*.dataproc-staging.cloud.google",
+                "*.dataproc-test.cloud.google.com",
+                "*.dataproc-test.cloud.google",
+                "*.earthengine.google.co.in",
+                "*.earthengine.google.com",
+                "*.fiber.google.com",
+                "*.gateway.dev",
+                "*.de.gateway.dev",
+                "*.ew.gateway.dev",
+                "*.uc.gateway.dev",
+                "*.global.accountverification.cloud.google",
+                "*.staging-global.accountverification.cloud.google",
+                "*.autopush-global.accountverification.cloud.google",
+                "*.google-syndication.com",
+                "*.dev.google-syndication.com",
+                "*.staging.google-syndication.com",
+                "*.googleacquisitionmigration.com",
+                "*.gvt5.com",
+                "*.healthcare.cloud.google.com",
+                "*.machinelearningtools.cloud.google.com",
+                "*.machinelearningtools-staging.cloud.google.com",
+                "*.machinelearningtools-autopush.cloud.google.com",
+                "*.machinelearningtools-dev.cloud.google.com",
+                "*.mapmaker.google.com",
+                "*.microhost.google.com",
+                "*.notebooks.cloud.google.com",
+                "*.notebooks.cloud.google",
+                "*.picnik.com",
+                "picnik.com",
+                "*.pipelines.cloud.google.com",
+                "*.podcasts.goog",
+                "*.tensorboard.cloud.google.com",
+                "*.tensorboard-autopush.cloud.google.com",
+                "*.tensorboard-dev.cloud.google.com",
+                "*.tensorboard-staging.cloud.google.com",
+                "*.tensorboard-test.cloud.google.com",
+                "abc.xyz",
+                "*.abc.xyz",
+                "adsense.com",
+                "www.adsense.com",
+                "adsensecustomsearchads.com",
+                "*.adsensecustomsearchads.com",
+                "adsenseformobileapps.com",
+                "advertisercommunity.com",
+                "*.advertisercommunity.com",
+                "cloudyoryx.dev",
+                "*.cloudyoryx.dev",
+                "eageroryx.dev",
+                "*.eageroryx.dev",
+                "stage.advertisercommunity.com",
+                "*.stage.advertisercommunity.com",
+                "de.advertisercommunity.com",
+                "*.de.advertisercommunity.com",
+                "en.advertisercommunity.com",
+                "*.en.advertisercommunity.com",
+                "es.advertisercommunity.com",
+                "*.es.advertisercommunity.com",
+                "fr.advertisercommunity.com",
+                "*.fr.advertisercommunity.com",
+                "id.advertisercommunity.com",
+                "*.id.advertisercommunity.com",
+                "it.advertisercommunity.com",
+                "*.it.advertisercommunity.com",
+                "ja.advertisercommunity.com",
+                "*.ja.advertisercommunity.com",
+                "pl.advertisercommunity.com",
+                "*.pl.advertisercommunity.com",
+                "pt.advertisercommunity.com",
+                "*.pt.advertisercommunity.com",
+                "ru.advertisercommunity.com",
+                "*.ru.advertisercommunity.com",
+                "th.advertisercommunity.com",
+                "*.th.advertisercommunity.com",
+                "vi.advertisercommunity.com",
+                "*.vi.advertisercommunity.com",
+                "zh.advertisercommunity.com",
+                "*.zh.advertisercommunity.com",
+                "amie.google",
+                "*.amie.google",
+                "ampcache.com",
+                "*.ampcache.com",
+                "ampproject.com",
+                "*.ampproject.com",
+                "ampproject.net",
+                "*.ampproject.net",
+                "*.recaptcha.ampproject.net",
+                "ampproject.org",
+                "*.ampproject.org",
+                "*.cdn.ampproject.org",
+                "androidify.com",
+                "*.androidify.com",
+                "app.goo.gl",
+                "*.app.goo.gl",
+                "channel-app.google",
+                "console.au.cloud.google",
+                "*.au.cloud.google",
+                "console.ca.cloud.google",
+                "*.ca.cloud.google",
+                "console.eu.cloud.google",
+                "*.eu.cloud.google",
+                "console.eu.cloud.google.com",
+                "console.il.cloud.google",
+                "*.il.cloud.google",
+                "console.in.cloud.google",
+                "*.in.cloud.google",
+                "console.it.cloud.google",
+                "*.it.cloud.google",
+                "console.jp.cloud.google",
+                "*.jp.cloud.google",
+                "console.sa.cloud.google",
+                "*.sa.cloud.google",
+                "console.uk.cloud.google",
+                "*.uk.cloud.google",
+                "console.us.cloud.google",
+                "*.us.cloud.google",
+                "cloud.google",
+                "*.cloud.google",
+                "colab.research.google.com",
+                "code.webrtc.org",
+                "bugs.webrtc.org",
+                "issues.webrtc.org",
+                "*.issues.webrtc.org",
+                "chronicle.security",
+                "*.chronicle.security",
+                "*.backstory.chronicle.security",
+                "*.backstory-staging.chronicle.security",
+                "chronicleforgood.com",
+                "*.chronicleforgood.com",
+                "looker.chronicle.security",
+                "*.looker.chronicle.security",
+                "looker-staging.chronicle.security",
+                "*.looker-staging.chronicle.security",
+                "chroniclesec.com",
+                "*.chroniclesec.com",
+                "*.backstory.chroniclesec.com",
+                "crossmediapanel.com",
+                "*.crossmediapanel.com",
+                "crowdcalling.google",
+                "dataliberation.org",
+                "*.dataliberation.org",
+                "datasetsearch.research.google.com",
+                "dg-meta.video.google.com",
+                "digitalassetlinks.org",
+                "*.digitalassetlinks.org",
+                "discover.google.com",
+                "*.discover.google.com",
+                "domains.google",
+                "*.domains.google",
+                "duetai.google",
+                "*.duetai.google",
+                "earlydays.google",
+                "*.earlydays.google",
+                "ehr-search.health.google.com",
+                "engineering.google",
+                "*.engineering.google",
+                "fastlane.ci",
+                "floonet.goog",
+                "*.floonet.goog",
+                "gapi.waze.com",
+                "gmbads.gle",
+                "*.gmbads.gle",
+                "go-lang.com",
+                "*.go-lang.com",
+                "go-lang.net",
+                "*.go-lang.net",
+                "go-lang.org",
+                "*.go-lang.org",
+                "golang.com",
+                "*.golang.com",
+                "golang.net",
+                "*.golang.net",
+                "golang.org",
+                "*.golang.org",
+                "golang.google.cn",
+                "*.golang.google.cn",
+                "googleblog.com",
+                "*.googleblog.com",
+                "googlecert.net",
+                "*.googlecert.net",
+                "googlestore.com",
+                "www.googlestore.com",
+                "grow.google",
+                "*.grow.google",
+                "g.dev",
+                "*.g.dev",
+                "g.page",
+                "*.g.page",
+                "hey.gle",
+                "*.hey.gle",
+                "ok.gle",
+                "*.ok.gle",
+                "hats.goog",
+                "*.hats.goog",
+                "iamremarkable.org",
+                "www.iamremarkable.org",
+                "identityplatform.google",
+                "*.identityplatform.google",
+                "*.global.identityplatform.google",
+                "*.staging-global.identityplatform.google",
+                "*.staging-qual-global.identityplatform.google",
+                "*.autopush-global.identityplatform.google",
+                "*.autopush-qual-global.identityplatform.google",
+                "lanternal.com",
+                "*.lanternal.com",
+                "lers.google",
+                "nel.goog",
+                "*.nel.goog",
+                "nomulus.foo",
+                "*.nomulus.foo",
+                "notebooklm.google",
+                "codewiki.google",
+                "ordering.page",
+                "*.ordering.page",
+                "macservice.goog",
+                "*.macservice.goog",
+                "makersuite.google",
+                "*.makersuite.google",
+                "pagespeed.web.dev",
+                "payment.goog",
+                "*.payment.goog",
+                "picasaweb.com",
+                "*.picasaweb.com",
+                "picasaweb.net",
+                "*.picasaweb.net",
+                "picasaweb.org",
+                "*.picasaweb.org",
+                "pixate.com",
+                "www.pixate.com",
+                "pki.goog",
+                "*.pki.goog",
+                "play.space",
+                "*.play.space",
+                "privacysandbox.google.com",
+                "*.privacysandbox.google.com",
+                "projectgomie.google",
+                "*.projectgomie.google",
+                "rbm.goog",
+                "*.rbm.goog",
+                "registry-qa.google",
+                "www.registry-qa.google",
+                "registry-sandbox.google",
+                "www.registry-sandbox.google",
+                "registry.google",
+                "www.registry.google",
+                "research.youtube",
+                "*.research.youtube",
+                "savethedate.foo",
+                "*.savethedate.foo",
+                "searchingforsyria.org",
+                "*.searchingforsyria.org",
+                "share.google",
+                "*.share.google",
+                "songwriters.youtube",
+                "*.songwriters.youtube",
+                "source.bazel.build",
+                "*.source.bazel.build",
+                "support.registry-qa.google",
+                "support.registry-sandbox.google",
+                "support.registry.google",
+                "sprayscape.com",
+                "www.sprayscape.com",
+                "tfhub.dev",
+                "*.tfhub.dev",
+                "thegooglestore.com",
+                "www.thegooglestore.com",
+                "tiltbrush.com",
+                "*.tiltbrush.com",
+                "travel.google",
+                "*.travel.google",
+                "webmproject.org",
+                "*.webmproject.org",
+                "issues.webmproject.org",
+                "*.issues.webmproject.org",
+                "webpkgcache.com",
+                "*.webpkgcache.com",
+                "workinxr.dev",
+                "*.workinxr.dev",
+                "xn--ngstr-lra8j.com",
+                "*.xn--ngstr-lra8j.com",
+                "xplr.co",
+                "*.xplr.co",
+                "zynamics.com",
+                "*.zynamics.com",
+                "app-ads-services.com",
+                "*.app-ads-services.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1763973589,
+              "validTo": 1771231188,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1763977206133,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100E05FE710E0B77561DC907D9DF194B6429AA4119F7DD40FB61A2F53D8B885249D022064227D2C2AD2CCD0486D630E7D533F66A4D9F7075C22F61E3898FD06718146EE"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h1'",
+                  "logId": "D16EA9A568077E6635A03F37A5DDBC03A53C411214D48818F5E931B323CB9504",
+                  "timestamp": 1763977206434,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402201EC20EF734CE7A65A7AC4E46C3326006AE7E5E8E6890AF901AF675192881B96202206E3B09C510F44E848FB3F11B3E1F8328968FE49C9BA1FD5F9EFC629B84D72FF9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "isIpProtectionUsed": false,
+            "securityHeaders": [
+              {
+                "name": "Content-Security-Policy",
+                "value": "default-src * blob: data:; script-src blob: https://cdn.ampproject.org/lts/ https://cdn.ampproject.org/rtv/ https://cdn.ampproject.org/sw/ https://cdn.ampproject.org/v0.js https://cdn.ampproject.org/v0.mjs https://cdn.ampproject.org/v0/ https://cdn.ampproject.org/viewer/; object-src 'none'; style-src 'unsafe-inline' https://cdn.ampproject.org/rtv/ https://cdn.materialdesignicons.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://cloud.typography.com https://fast.fonts.net https://fonts.googleapis.com https://maxcdn.bootstrapcdn.com https://p.typekit.net https://pro.fontawesome.com https://use.fontawesome.com https://use.typekit.net; report-uri https://csp.withgoogle.com/csp/amp"
+              },
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=31536000; includeSubDomains; preload"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "977e140b62a9228c0815a6ce26e63df7def2817315581cb3e29c52a9d5959754",
+          "size": 284519,
+          "asn": {
+            "ip": "142.251.141.97",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE, US",
+            "name": "GOOGLE",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.141.97",
+            "ptr": "tzfraa-ai-in-f1.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "host": "kampoeng-nelayan.xyz",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.6",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890577.901904,
+          "wallTime": 1765758400.754838,
+          "initiator": {
+            "type": "parser",
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "lineNumber": 381,
+            "columnNumber": 8
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 84,
+          "requestId": "593241.6",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/svg+xml;charset=utf-8"
+            },
+            "mimeType": "image/svg+xml",
+            "charset": "utf-8",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown",
+            "isIpProtectionUsed": false
+          },
+          "hasExtraInfo": false,
+          "hash": "b46855799136d601096340f8128b7cf3664e43a37fb9570a823e2831d9f4ff96",
+          "size": 112
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.7",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890577.902368,
+          "wallTime": 1765758400.755298,
+          "initiator": {
+            "type": "parser",
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "lineNumber": 381,
+            "columnNumber": 8
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 86,
+          "requestId": "593241.7",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/svg+xml;charset=utf-8"
+            },
+            "mimeType": "image/svg+xml",
+            "charset": "utf-8",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown",
+            "isIpProtectionUsed": false
+          },
+          "hasExtraInfo": false,
+          "hash": "8efe7d7b996e78c4b6fc6a000ab839c70690d2aa8ec2a404cc7a8b68e9d3c907",
+          "size": 116
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.8",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://images2.imgbox.com/ad/ba/off7rJOB_o.gif",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Referer": "https://kampoeng-nelayan.xyz/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890577.91845,
+          "wallTime": 1765758400.771382,
+          "initiator": {
+            "type": "parser",
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "lineNumber": 381,
+            "columnNumber": 8
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 295055,
+          "dataLength": 294781,
+          "requestId": "593241.8",
+          "type": "Image",
+          "response": {
+            "url": "https://images2.imgbox.com/ad/ba/off7rJOB_o.gif",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "etag": "W/\"47f7d-645bbc2b35f00\"",
+              "X-Whom": "srv1535",
+              "Accept-Ranges": "bytes",
+              "X-Cache": "HIT",
+              "Content-Length": "294781",
+              "Date": "Mon, 15 Dec 2025 00:26:40 GMT",
+              "Content-Type": "image/gif",
+              "vary": "x-s-token",
+              "Server": "nginx/1.18.0",
+              "last-modified": "Thu, 11 Dec 2025 19:22:13 GMT"
+            },
+            "mimeType": "image/gif",
+            "charset": "",
+            "remoteIPAddress": "212.63.223.225",
+            "remotePort": 443,
+            "encodedDataLength": 274,
+            "timing": {
+              "requestTime": 32890577.918668,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.088,
+              "dnsEnd": 7.037,
+              "connectStart": 7.144,
+              "connectEnd": 43.812,
+              "sslStart": 12.632,
+              "sslEnd": 43.811,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 43.913,
+              "sendEnd": 43.931,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 79.343,
+              "receiveHeadersEnd": 80.443
+            },
+            "responseTime": 1765758400850.923,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "*.imgbox.com",
+              "sanList": [
+                "*.imgbox.com",
+                "imgbox.com"
+              ],
+              "issuer": "GoGetSSL RSA DV SSL CA 2",
+              "validFrom": 1762128000,
+              "validTo": 1796342399,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1762163985015,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F288B0CB0B132DAC914B4361E6861D9FF4DD793CC6FBC34201FA122AC220086D02207A042334950E441ABD930A66D81835E7102FD311F04B8FC3174BEF6EB1E65C9B"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h2'",
+                  "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+                  "timestamp": 1762163985134,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022029BB1450D10373F26BD06B0635F1AD9934731DA857F714AE1453E366749F698A02210094068E5A46FBD71152107D15C7FE7C4FAC1B33A9CBA546CF51F0B5BD3FE12361"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Oak2026h2'",
+                  "logId": "ACAB30706CEBEC8431F413D2F4915F111E422443B1F2A68C4F3C2B3BA71E02C3",
+                  "timestamp": 1762163984916,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100C19071C4505B402788A7E984735023FECEB728ACF7CD600437B19830CE3A3308022100EF4A07D6137C8DCF761115A7A25D83F849795004F0DFB1F0B6263DD443640DF3"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "isIpProtectionUsed": false
+          },
+          "hasExtraInfo": true,
+          "hash": "f950dd336157ab90aec52e5144111005e65ae8c3ed8bbf29cbc30c885e8735ad",
+          "size": 393044,
+          "asn": {
+            "ip": "212.63.223.225",
+            "asn": "50827",
+            "country": "SE",
+            "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+            "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+            "route": "212.63.223.0/24"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "host": "kampoeng-nelayan.xyz",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.9",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://images2.imgbox.com/b0/15/0oo2dJAF_o.png",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Referer": "https://kampoeng-nelayan.xyz/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890577.918521,
+          "wallTime": 1765758400.771438,
+          "initiator": {
+            "type": "parser",
+            "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+            "lineNumber": 381,
+            "columnNumber": 8
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 3062683,
+          "dataLength": 3062407,
+          "requestId": "593241.9",
+          "type": "Image",
+          "response": {
+            "url": "https://images2.imgbox.com/b0/15/0oo2dJAF_o.png",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "etag": "W/\"2eba87-645bb521b84c0\"",
+              "X-Whom": "srv1535",
+              "Accept-Ranges": "bytes",
+              "X-Cache": "HIT",
+              "Content-Length": "3062407",
+              "Date": "Mon, 15 Dec 2025 00:26:40 GMT",
+              "Content-Type": "image/png",
+              "vary": "x-s-token",
+              "Server": "nginx/1.18.0",
+              "last-modified": "Thu, 11 Dec 2025 18:58:21 GMT"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "remoteIPAddress": "212.63.223.225",
+            "remotePort": 443,
+            "encodedDataLength": 276,
+            "timing": {
+              "requestTime": 32890577.918963,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 6.742,
+              "connectStart": 6.789,
+              "connectEnd": 43.461,
+              "sslStart": 12.092,
+              "sslEnd": 43.454,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 43.573,
+              "sendEnd": 43.607,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 71.957,
+              "receiveHeadersEnd": 73.066
+            },
+            "responseTime": 1765758400843.832,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "*.imgbox.com",
+              "sanList": [
+                "*.imgbox.com",
+                "imgbox.com"
+              ],
+              "issuer": "GoGetSSL RSA DV SSL CA 2",
+              "validFrom": 1762128000,
+              "validTo": 1796342399,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1762163985015,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F288B0CB0B132DAC914B4361E6861D9FF4DD793CC6FBC34201FA122AC220086D02207A042334950E441ABD930A66D81835E7102FD311F04B8FC3174BEF6EB1E65C9B"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h2'",
+                  "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+                  "timestamp": 1762163985134,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022029BB1450D10373F26BD06B0635F1AD9934731DA857F714AE1453E366749F698A02210094068E5A46FBD71152107D15C7FE7C4FAC1B33A9CBA546CF51F0B5BD3FE12361"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Oak2026h2'",
+                  "logId": "ACAB30706CEBEC8431F413D2F4915F111E422443B1F2A68C4F3C2B3BA71E02C3",
+                  "timestamp": 1762163984916,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100C19071C4505B402788A7E984735023FECEB728ACF7CD600437B19830CE3A3308022100EF4A07D6137C8DCF761115A7A25D83F849795004F0DFB1F0B6263DD443640DF3"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "isIpProtectionUsed": false
+          },
+          "hasExtraInfo": true,
+          "hash": "1c98f24007579210923224096fc9ca9a0cd90d57a4d1e39f8081bd58d5ac628e",
+          "size": 4083212,
+          "asn": {
+            "ip": "212.63.223.225",
+            "asn": "50827",
+            "country": "SE",
+            "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+            "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+            "route": "212.63.223.0/24"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "host": "kampoeng-nelayan.xyz",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.10",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://cdn.ampproject.org/rtv/012510081644000/v0/amp-auto-lightbox-0.1.js",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Origin": "https://kampoeng-nelayan.xyz",
+              "Referer": "https://kampoeng-nelayan.xyz/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890577.920829,
+          "wallTime": 1765758400.773792,
+          "initiator": {
+            "type": "script",
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "i.cv",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 263689
+                },
+                {
+                  "functionName": "i.preloadExtension",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 260178
+                },
+                {
+                  "functionName": "i.installExtensionForDoc",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 260417
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 279945
+                }
+              ]
+            }
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 3006,
+          "dataLength": 7812,
+          "requestId": "593241.10",
+          "type": "Script",
+          "response": {
+            "url": "https://cdn.ampproject.org/rtv/012510081644000/v0/amp-auto-lightbox-0.1.js",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "br",
+              "etag": "\"9215b9e0dcad338a\"",
+              "age": "487565",
+              "report-to": "{\"group\":\"amphtml-china-available\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/amphtml-china-available\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Wed, 09 Dec 2026 09:00:35 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Tue, 09 Dec 2025 09:00:35 GMT",
+              "content-type": "text/javascript; charset=UTF-8",
+              "vary": "Accept-Encoding",
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "content-security-policy": "default-src * blob: data:; script-src blob: https://cdn.ampproject.org/lts/ https://cdn.ampproject.org/rtv/ https://cdn.ampproject.org/sw/ https://cdn.ampproject.org/v0.js https://cdn.ampproject.org/v0.mjs https://cdn.ampproject.org/v0/ https://cdn.ampproject.org/viewer/; object-src 'none'; style-src 'unsafe-inline' https://cdn.ampproject.org/rtv/ https://cdn.materialdesignicons.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://cloud.typography.com https://fast.fonts.net https://fonts.googleapis.com https://maxcdn.bootstrapcdn.com https://p.typekit.net https://pro.fontawesome.com https://use.fontawesome.com https://use.typekit.net; report-uri https://csp.withgoogle.com/csp/amp",
+              "cache-control": "public, max-age=31536000",
+              "timing-allow-origin": "*",
+              "cross-origin-resource-policy": "cross-origin",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "cross-origin-opener-policy-report-only": "same-origin; report-to=\"amphtml-china-available\"",
+              "content-length": "2976",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "text/javascript",
+            "charset": "utf-8",
+            "remoteIPAddress": "142.251.141.97",
+            "remotePort": 443,
+            "encodedDataLength": 30,
+            "timing": {
+              "requestTime": 32890577.921029,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.055,
+              "dnsEnd": 0.06,
+              "connectStart": 0.178,
+              "connectEnd": 15.318,
+              "sslStart": 0.178,
+              "sslEnd": 15.318,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 15.414,
+              "sendEnd": 15.483,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 23.415,
+              "receiveHeadersEnd": 23.883
+            },
+            "responseTime": 1765758400797.38,
+            "protocol": "h3",
+            "alternateProtocolUsage": "alternativeJobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "misc-sni.google.com",
+              "sanList": [
+                "misc-sni.google.com",
+                "*.aiplatform-notebook.cloud.google.com",
+                "*.aiplatform-training.cloud.google.com",
+                "*.alphanucleo.google",
+                "alphanucleo.google",
+                "*.backupdr.cloud.google.com",
+                "*.backupdr.cloud.google",
+                "*.backupdr-staging.cloud.google.com",
+                "*.backupdr-staging.cloud.google",
+                "*.backupdr-autopush.cloud.google.com",
+                "*.backupdr-autopush.cloud.google",
+                "*.backupdr-dev.cloud.google.com",
+                "*.backupdr-dev.cloud.google",
+                "*.backupdr-sandbox.cloud.google.com",
+                "*.backupdr-sandbox.cloud.google",
+                "*.brocaproject.com",
+                "brocaproject.com",
+                "*.composer.cloud.google.com",
+                "*.composer.cloud.google",
+                "*.composer-staging.cloud.google.com",
+                "*.composer-staging.cloud.google",
+                "*.composer-qa.cloud.google.com",
+                "*.composer-qa.cloud.google",
+                "*.composer-dev.cloud.google.com",
+                "*.composer-dev.cloud.google",
+                "*.datalab.cloud.google.com",
+                "*.datafusion.cloud.google.com",
+                "*.datafusion.cloud.google",
+                "*.datafusion-staging.cloud.google.com",
+                "*.datafusion-staging.cloud.google",
+                "*.datafusion-dev.cloud.google.com",
+                "*.datafusion-dev.cloud.google",
+                "*.datafusion-api.cloud.google.com",
+                "*.datafusion-api.cloud.google",
+                "*.datafusion-api-staging.cloud.google.com",
+                "*.datafusion-api-staging.cloud.google",
+                "*.datafusion-api-dev.cloud.google.com",
+                "*.datafusion-api-dev.cloud.google",
+                "*.dataplex.cloud.google.com",
+                "*.dataplex-staging.cloud.google.com",
+                "*.dataplex-dev.cloud.google.com",
+                "*.dataproc.cloud.google.com",
+                "*.dataproc.cloud.google",
+                "*.dataproc-image-staging.cloud.google.com",
+                "*.dataproc-image-staging.cloud.google",
+                "*.dataproc-staging.cloud.google.com",
+                "*.dataproc-staging.cloud.google",
+                "*.dataproc-test.cloud.google.com",
+                "*.dataproc-test.cloud.google",
+                "*.earthengine.google.co.in",
+                "*.earthengine.google.com",
+                "*.fiber.google.com",
+                "*.gateway.dev",
+                "*.de.gateway.dev",
+                "*.ew.gateway.dev",
+                "*.uc.gateway.dev",
+                "*.global.accountverification.cloud.google",
+                "*.staging-global.accountverification.cloud.google",
+                "*.autopush-global.accountverification.cloud.google",
+                "*.google-syndication.com",
+                "*.dev.google-syndication.com",
+                "*.staging.google-syndication.com",
+                "*.googleacquisitionmigration.com",
+                "*.gvt5.com",
+                "*.healthcare.cloud.google.com",
+                "*.machinelearningtools.cloud.google.com",
+                "*.machinelearningtools-staging.cloud.google.com",
+                "*.machinelearningtools-autopush.cloud.google.com",
+                "*.machinelearningtools-dev.cloud.google.com",
+                "*.mapmaker.google.com",
+                "*.microhost.google.com",
+                "*.notebooks.cloud.google.com",
+                "*.notebooks.cloud.google",
+                "*.picnik.com",
+                "picnik.com",
+                "*.pipelines.cloud.google.com",
+                "*.podcasts.goog",
+                "*.tensorboard.cloud.google.com",
+                "*.tensorboard-autopush.cloud.google.com",
+                "*.tensorboard-dev.cloud.google.com",
+                "*.tensorboard-staging.cloud.google.com",
+                "*.tensorboard-test.cloud.google.com",
+                "abc.xyz",
+                "*.abc.xyz",
+                "adsense.com",
+                "www.adsense.com",
+                "adsensecustomsearchads.com",
+                "*.adsensecustomsearchads.com",
+                "adsenseformobileapps.com",
+                "advertisercommunity.com",
+                "*.advertisercommunity.com",
+                "cloudyoryx.dev",
+                "*.cloudyoryx.dev",
+                "eageroryx.dev",
+                "*.eageroryx.dev",
+                "stage.advertisercommunity.com",
+                "*.stage.advertisercommunity.com",
+                "de.advertisercommunity.com",
+                "*.de.advertisercommunity.com",
+                "en.advertisercommunity.com",
+                "*.en.advertisercommunity.com",
+                "es.advertisercommunity.com",
+                "*.es.advertisercommunity.com",
+                "fr.advertisercommunity.com",
+                "*.fr.advertisercommunity.com",
+                "id.advertisercommunity.com",
+                "*.id.advertisercommunity.com",
+                "it.advertisercommunity.com",
+                "*.it.advertisercommunity.com",
+                "ja.advertisercommunity.com",
+                "*.ja.advertisercommunity.com",
+                "pl.advertisercommunity.com",
+                "*.pl.advertisercommunity.com",
+                "pt.advertisercommunity.com",
+                "*.pt.advertisercommunity.com",
+                "ru.advertisercommunity.com",
+                "*.ru.advertisercommunity.com",
+                "th.advertisercommunity.com",
+                "*.th.advertisercommunity.com",
+                "vi.advertisercommunity.com",
+                "*.vi.advertisercommunity.com",
+                "zh.advertisercommunity.com",
+                "*.zh.advertisercommunity.com",
+                "amie.google",
+                "*.amie.google",
+                "ampcache.com",
+                "*.ampcache.com",
+                "ampproject.com",
+                "*.ampproject.com",
+                "ampproject.net",
+                "*.ampproject.net",
+                "*.recaptcha.ampproject.net",
+                "ampproject.org",
+                "*.ampproject.org",
+                "*.cdn.ampproject.org",
+                "androidify.com",
+                "*.androidify.com",
+                "app.goo.gl",
+                "*.app.goo.gl",
+                "channel-app.google",
+                "console.au.cloud.google",
+                "*.au.cloud.google",
+                "console.ca.cloud.google",
+                "*.ca.cloud.google",
+                "console.eu.cloud.google",
+                "*.eu.cloud.google",
+                "console.eu.cloud.google.com",
+                "console.il.cloud.google",
+                "*.il.cloud.google",
+                "console.in.cloud.google",
+                "*.in.cloud.google",
+                "console.it.cloud.google",
+                "*.it.cloud.google",
+                "console.jp.cloud.google",
+                "*.jp.cloud.google",
+                "console.sa.cloud.google",
+                "*.sa.cloud.google",
+                "console.uk.cloud.google",
+                "*.uk.cloud.google",
+                "console.us.cloud.google",
+                "*.us.cloud.google",
+                "cloud.google",
+                "*.cloud.google",
+                "colab.research.google.com",
+                "code.webrtc.org",
+                "bugs.webrtc.org",
+                "issues.webrtc.org",
+                "*.issues.webrtc.org",
+                "chronicle.security",
+                "*.chronicle.security",
+                "*.backstory.chronicle.security",
+                "*.backstory-staging.chronicle.security",
+                "chronicleforgood.com",
+                "*.chronicleforgood.com",
+                "looker.chronicle.security",
+                "*.looker.chronicle.security",
+                "looker-staging.chronicle.security",
+                "*.looker-staging.chronicle.security",
+                "chroniclesec.com",
+                "*.chroniclesec.com",
+                "*.backstory.chroniclesec.com",
+                "crossmediapanel.com",
+                "*.crossmediapanel.com",
+                "crowdcalling.google",
+                "dataliberation.org",
+                "*.dataliberation.org",
+                "datasetsearch.research.google.com",
+                "dg-meta.video.google.com",
+                "digitalassetlinks.org",
+                "*.digitalassetlinks.org",
+                "discover.google.com",
+                "*.discover.google.com",
+                "domains.google",
+                "*.domains.google",
+                "duetai.google",
+                "*.duetai.google",
+                "earlydays.google",
+                "*.earlydays.google",
+                "ehr-search.health.google.com",
+                "engineering.google",
+                "*.engineering.google",
+                "fastlane.ci",
+                "floonet.goog",
+                "*.floonet.goog",
+                "gapi.waze.com",
+                "gmbads.gle",
+                "*.gmbads.gle",
+                "go-lang.com",
+                "*.go-lang.com",
+                "go-lang.net",
+                "*.go-lang.net",
+                "go-lang.org",
+                "*.go-lang.org",
+                "golang.com",
+                "*.golang.com",
+                "golang.net",
+                "*.golang.net",
+                "golang.org",
+                "*.golang.org",
+                "golang.google.cn",
+                "*.golang.google.cn",
+                "googleblog.com",
+                "*.googleblog.com",
+                "googlecert.net",
+                "*.googlecert.net",
+                "googlestore.com",
+                "www.googlestore.com",
+                "grow.google",
+                "*.grow.google",
+                "g.dev",
+                "*.g.dev",
+                "g.page",
+                "*.g.page",
+                "hey.gle",
+                "*.hey.gle",
+                "ok.gle",
+                "*.ok.gle",
+                "hats.goog",
+                "*.hats.goog",
+                "iamremarkable.org",
+                "www.iamremarkable.org",
+                "identityplatform.google",
+                "*.identityplatform.google",
+                "*.global.identityplatform.google",
+                "*.staging-global.identityplatform.google",
+                "*.staging-qual-global.identityplatform.google",
+                "*.autopush-global.identityplatform.google",
+                "*.autopush-qual-global.identityplatform.google",
+                "lanternal.com",
+                "*.lanternal.com",
+                "lers.google",
+                "nel.goog",
+                "*.nel.goog",
+                "nomulus.foo",
+                "*.nomulus.foo",
+                "notebooklm.google",
+                "codewiki.google",
+                "ordering.page",
+                "*.ordering.page",
+                "macservice.goog",
+                "*.macservice.goog",
+                "makersuite.google",
+                "*.makersuite.google",
+                "pagespeed.web.dev",
+                "payment.goog",
+                "*.payment.goog",
+                "picasaweb.com",
+                "*.picasaweb.com",
+                "picasaweb.net",
+                "*.picasaweb.net",
+                "picasaweb.org",
+                "*.picasaweb.org",
+                "pixate.com",
+                "www.pixate.com",
+                "pki.goog",
+                "*.pki.goog",
+                "play.space",
+                "*.play.space",
+                "privacysandbox.google.com",
+                "*.privacysandbox.google.com",
+                "projectgomie.google",
+                "*.projectgomie.google",
+                "rbm.goog",
+                "*.rbm.goog",
+                "registry-qa.google",
+                "www.registry-qa.google",
+                "registry-sandbox.google",
+                "www.registry-sandbox.google",
+                "registry.google",
+                "www.registry.google",
+                "research.youtube",
+                "*.research.youtube",
+                "savethedate.foo",
+                "*.savethedate.foo",
+                "searchingforsyria.org",
+                "*.searchingforsyria.org",
+                "share.google",
+                "*.share.google",
+                "songwriters.youtube",
+                "*.songwriters.youtube",
+                "source.bazel.build",
+                "*.source.bazel.build",
+                "support.registry-qa.google",
+                "support.registry-sandbox.google",
+                "support.registry.google",
+                "sprayscape.com",
+                "www.sprayscape.com",
+                "tfhub.dev",
+                "*.tfhub.dev",
+                "thegooglestore.com",
+                "www.thegooglestore.com",
+                "tiltbrush.com",
+                "*.tiltbrush.com",
+                "travel.google",
+                "*.travel.google",
+                "webmproject.org",
+                "*.webmproject.org",
+                "issues.webmproject.org",
+                "*.issues.webmproject.org",
+                "webpkgcache.com",
+                "*.webpkgcache.com",
+                "workinxr.dev",
+                "*.workinxr.dev",
+                "xn--ngstr-lra8j.com",
+                "*.xn--ngstr-lra8j.com",
+                "xplr.co",
+                "*.xplr.co",
+                "zynamics.com",
+                "*.zynamics.com",
+                "app-ads-services.com",
+                "*.app-ads-services.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1763973589,
+              "validTo": 1771231188,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1763977206133,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100E05FE710E0B77561DC907D9DF194B6429AA4119F7DD40FB61A2F53D8B885249D022064227D2C2AD2CCD0486D630E7D533F66A4D9F7075C22F61E3898FD06718146EE"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h1'",
+                  "logId": "D16EA9A568077E6635A03F37A5DDBC03A53C411214D48818F5E931B323CB9504",
+                  "timestamp": 1763977206434,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402201EC20EF734CE7A65A7AC4E46C3326006AE7E5E8E6890AF901AF675192881B96202206E3B09C510F44E848FB3F11B3E1F8328968FE49C9BA1FD5F9EFC629B84D72FF9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "isIpProtectionUsed": false,
+            "securityHeaders": [
+              {
+                "name": "Content-Security-Policy",
+                "value": "default-src * blob: data:; script-src blob: https://cdn.ampproject.org/lts/ https://cdn.ampproject.org/rtv/ https://cdn.ampproject.org/sw/ https://cdn.ampproject.org/v0.js https://cdn.ampproject.org/v0.mjs https://cdn.ampproject.org/v0/ https://cdn.ampproject.org/viewer/; object-src 'none'; style-src 'unsafe-inline' https://cdn.ampproject.org/rtv/ https://cdn.materialdesignicons.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://cloud.typography.com https://fast.fonts.net https://fonts.googleapis.com https://maxcdn.bootstrapcdn.com https://p.typekit.net https://pro.fontawesome.com https://use.fontawesome.com https://use.typekit.net; report-uri https://csp.withgoogle.com/csp/amp"
+              },
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=31536000; includeSubDomains; preload"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "5b870594007123f179856f463a72e0a31eb2e005acbb719cf9d56c242927547e",
+          "size": 7812,
+          "asn": {
+            "ip": "142.251.141.97",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE, US",
+            "name": "GOOGLE",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.141.97",
+            "ptr": "tzfraa-ai-in-f1.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://cdn.ampproject.org/v0.js",
+          "host": "cdn.ampproject.org",
+          "type": "script"
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.11",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://cdn.ampproject.org/rtv/012510081644000/v0/amp-loader-0.1.js",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Origin": "https://kampoeng-nelayan.xyz",
+              "Referer": "https://kampoeng-nelayan.xyz/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890577.921204,
+          "wallTime": 1765758400.77419,
+          "initiator": {
+            "type": "script",
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "i.cv",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 263689
+                },
+                {
+                  "functionName": "i.preloadExtension",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 260178
+                },
+                {
+                  "functionName": "i.installExtensionForDoc",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 260417
+                },
+                {
+                  "functionName": "vh",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 149802
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 151063
+                },
+                {
+                  "functionName": "i.wu",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 151149
+                },
+                {
+                  "functionName": "i.pu",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 150748
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "240",
+                  "url": "https://cdn.ampproject.org/v0.js",
+                  "lineNumber": 1,
+                  "columnNumber": 150379
+                }
+              ]
+            }
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 3967,
+          "dataLength": 12729,
+          "requestId": "593241.11",
+          "type": "Script",
+          "response": {
+            "url": "https://cdn.ampproject.org/rtv/012510081644000/v0/amp-loader-0.1.js",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "br",
+              "etag": "\"a1ee3895c747c6e2\"",
+              "age": "488132",
+              "report-to": "{\"group\":\"amphtml-china-available\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/amphtml-china-available\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Wed, 09 Dec 2026 08:51:08 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Tue, 09 Dec 2025 08:51:08 GMT",
+              "content-type": "text/javascript; charset=UTF-8",
+              "vary": "Accept-Encoding",
+              "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+              "content-security-policy": "default-src * blob: data:; script-src blob: https://cdn.ampproject.org/lts/ https://cdn.ampproject.org/rtv/ https://cdn.ampproject.org/sw/ https://cdn.ampproject.org/v0.js https://cdn.ampproject.org/v0.mjs https://cdn.ampproject.org/v0/ https://cdn.ampproject.org/viewer/; object-src 'none'; style-src 'unsafe-inline' https://cdn.ampproject.org/rtv/ https://cdn.materialdesignicons.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://cloud.typography.com https://fast.fonts.net https://fonts.googleapis.com https://maxcdn.bootstrapcdn.com https://p.typekit.net https://pro.fontawesome.com https://use.fontawesome.com https://use.typekit.net; report-uri https://csp.withgoogle.com/csp/amp",
+              "cache-control": "public, max-age=31536000",
+              "timing-allow-origin": "*",
+              "cross-origin-resource-policy": "cross-origin",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "cross-origin-opener-policy-report-only": "same-origin; report-to=\"amphtml-china-available\"",
+              "content-length": "3937",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "text/javascript",
+            "charset": "utf-8",
+            "remoteIPAddress": "142.251.141.97",
+            "remotePort": 443,
+            "encodedDataLength": 30,
+            "timing": {
+              "requestTime": 32890577.921577,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 14.955,
+              "sendEnd": 14.995,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 23.252,
+              "receiveHeadersEnd": 23.801
+            },
+            "responseTime": 1765758400797.761,
+            "protocol": "h3",
+            "alternateProtocolUsage": "alternativeJobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "misc-sni.google.com",
+              "sanList": [
+                "misc-sni.google.com",
+                "*.aiplatform-notebook.cloud.google.com",
+                "*.aiplatform-training.cloud.google.com",
+                "*.alphanucleo.google",
+                "alphanucleo.google",
+                "*.backupdr.cloud.google.com",
+                "*.backupdr.cloud.google",
+                "*.backupdr-staging.cloud.google.com",
+                "*.backupdr-staging.cloud.google",
+                "*.backupdr-autopush.cloud.google.com",
+                "*.backupdr-autopush.cloud.google",
+                "*.backupdr-dev.cloud.google.com",
+                "*.backupdr-dev.cloud.google",
+                "*.backupdr-sandbox.cloud.google.com",
+                "*.backupdr-sandbox.cloud.google",
+                "*.brocaproject.com",
+                "brocaproject.com",
+                "*.composer.cloud.google.com",
+                "*.composer.cloud.google",
+                "*.composer-staging.cloud.google.com",
+                "*.composer-staging.cloud.google",
+                "*.composer-qa.cloud.google.com",
+                "*.composer-qa.cloud.google",
+                "*.composer-dev.cloud.google.com",
+                "*.composer-dev.cloud.google",
+                "*.datalab.cloud.google.com",
+                "*.datafusion.cloud.google.com",
+                "*.datafusion.cloud.google",
+                "*.datafusion-staging.cloud.google.com",
+                "*.datafusion-staging.cloud.google",
+                "*.datafusion-dev.cloud.google.com",
+                "*.datafusion-dev.cloud.google",
+                "*.datafusion-api.cloud.google.com",
+                "*.datafusion-api.cloud.google",
+                "*.datafusion-api-staging.cloud.google.com",
+                "*.datafusion-api-staging.cloud.google",
+                "*.datafusion-api-dev.cloud.google.com",
+                "*.datafusion-api-dev.cloud.google",
+                "*.dataplex.cloud.google.com",
+                "*.dataplex-staging.cloud.google.com",
+                "*.dataplex-dev.cloud.google.com",
+                "*.dataproc.cloud.google.com",
+                "*.dataproc.cloud.google",
+                "*.dataproc-image-staging.cloud.google.com",
+                "*.dataproc-image-staging.cloud.google",
+                "*.dataproc-staging.cloud.google.com",
+                "*.dataproc-staging.cloud.google",
+                "*.dataproc-test.cloud.google.com",
+                "*.dataproc-test.cloud.google",
+                "*.earthengine.google.co.in",
+                "*.earthengine.google.com",
+                "*.fiber.google.com",
+                "*.gateway.dev",
+                "*.de.gateway.dev",
+                "*.ew.gateway.dev",
+                "*.uc.gateway.dev",
+                "*.global.accountverification.cloud.google",
+                "*.staging-global.accountverification.cloud.google",
+                "*.autopush-global.accountverification.cloud.google",
+                "*.google-syndication.com",
+                "*.dev.google-syndication.com",
+                "*.staging.google-syndication.com",
+                "*.googleacquisitionmigration.com",
+                "*.gvt5.com",
+                "*.healthcare.cloud.google.com",
+                "*.machinelearningtools.cloud.google.com",
+                "*.machinelearningtools-staging.cloud.google.com",
+                "*.machinelearningtools-autopush.cloud.google.com",
+                "*.machinelearningtools-dev.cloud.google.com",
+                "*.mapmaker.google.com",
+                "*.microhost.google.com",
+                "*.notebooks.cloud.google.com",
+                "*.notebooks.cloud.google",
+                "*.picnik.com",
+                "picnik.com",
+                "*.pipelines.cloud.google.com",
+                "*.podcasts.goog",
+                "*.tensorboard.cloud.google.com",
+                "*.tensorboard-autopush.cloud.google.com",
+                "*.tensorboard-dev.cloud.google.com",
+                "*.tensorboard-staging.cloud.google.com",
+                "*.tensorboard-test.cloud.google.com",
+                "abc.xyz",
+                "*.abc.xyz",
+                "adsense.com",
+                "www.adsense.com",
+                "adsensecustomsearchads.com",
+                "*.adsensecustomsearchads.com",
+                "adsenseformobileapps.com",
+                "advertisercommunity.com",
+                "*.advertisercommunity.com",
+                "cloudyoryx.dev",
+                "*.cloudyoryx.dev",
+                "eageroryx.dev",
+                "*.eageroryx.dev",
+                "stage.advertisercommunity.com",
+                "*.stage.advertisercommunity.com",
+                "de.advertisercommunity.com",
+                "*.de.advertisercommunity.com",
+                "en.advertisercommunity.com",
+                "*.en.advertisercommunity.com",
+                "es.advertisercommunity.com",
+                "*.es.advertisercommunity.com",
+                "fr.advertisercommunity.com",
+                "*.fr.advertisercommunity.com",
+                "id.advertisercommunity.com",
+                "*.id.advertisercommunity.com",
+                "it.advertisercommunity.com",
+                "*.it.advertisercommunity.com",
+                "ja.advertisercommunity.com",
+                "*.ja.advertisercommunity.com",
+                "pl.advertisercommunity.com",
+                "*.pl.advertisercommunity.com",
+                "pt.advertisercommunity.com",
+                "*.pt.advertisercommunity.com",
+                "ru.advertisercommunity.com",
+                "*.ru.advertisercommunity.com",
+                "th.advertisercommunity.com",
+                "*.th.advertisercommunity.com",
+                "vi.advertisercommunity.com",
+                "*.vi.advertisercommunity.com",
+                "zh.advertisercommunity.com",
+                "*.zh.advertisercommunity.com",
+                "amie.google",
+                "*.amie.google",
+                "ampcache.com",
+                "*.ampcache.com",
+                "ampproject.com",
+                "*.ampproject.com",
+                "ampproject.net",
+                "*.ampproject.net",
+                "*.recaptcha.ampproject.net",
+                "ampproject.org",
+                "*.ampproject.org",
+                "*.cdn.ampproject.org",
+                "androidify.com",
+                "*.androidify.com",
+                "app.goo.gl",
+                "*.app.goo.gl",
+                "channel-app.google",
+                "console.au.cloud.google",
+                "*.au.cloud.google",
+                "console.ca.cloud.google",
+                "*.ca.cloud.google",
+                "console.eu.cloud.google",
+                "*.eu.cloud.google",
+                "console.eu.cloud.google.com",
+                "console.il.cloud.google",
+                "*.il.cloud.google",
+                "console.in.cloud.google",
+                "*.in.cloud.google",
+                "console.it.cloud.google",
+                "*.it.cloud.google",
+                "console.jp.cloud.google",
+                "*.jp.cloud.google",
+                "console.sa.cloud.google",
+                "*.sa.cloud.google",
+                "console.uk.cloud.google",
+                "*.uk.cloud.google",
+                "console.us.cloud.google",
+                "*.us.cloud.google",
+                "cloud.google",
+                "*.cloud.google",
+                "colab.research.google.com",
+                "code.webrtc.org",
+                "bugs.webrtc.org",
+                "issues.webrtc.org",
+                "*.issues.webrtc.org",
+                "chronicle.security",
+                "*.chronicle.security",
+                "*.backstory.chronicle.security",
+                "*.backstory-staging.chronicle.security",
+                "chronicleforgood.com",
+                "*.chronicleforgood.com",
+                "looker.chronicle.security",
+                "*.looker.chronicle.security",
+                "looker-staging.chronicle.security",
+                "*.looker-staging.chronicle.security",
+                "chroniclesec.com",
+                "*.chroniclesec.com",
+                "*.backstory.chroniclesec.com",
+                "crossmediapanel.com",
+                "*.crossmediapanel.com",
+                "crowdcalling.google",
+                "dataliberation.org",
+                "*.dataliberation.org",
+                "datasetsearch.research.google.com",
+                "dg-meta.video.google.com",
+                "digitalassetlinks.org",
+                "*.digitalassetlinks.org",
+                "discover.google.com",
+                "*.discover.google.com",
+                "domains.google",
+                "*.domains.google",
+                "duetai.google",
+                "*.duetai.google",
+                "earlydays.google",
+                "*.earlydays.google",
+                "ehr-search.health.google.com",
+                "engineering.google",
+                "*.engineering.google",
+                "fastlane.ci",
+                "floonet.goog",
+                "*.floonet.goog",
+                "gapi.waze.com",
+                "gmbads.gle",
+                "*.gmbads.gle",
+                "go-lang.com",
+                "*.go-lang.com",
+                "go-lang.net",
+                "*.go-lang.net",
+                "go-lang.org",
+                "*.go-lang.org",
+                "golang.com",
+                "*.golang.com",
+                "golang.net",
+                "*.golang.net",
+                "golang.org",
+                "*.golang.org",
+                "golang.google.cn",
+                "*.golang.google.cn",
+                "googleblog.com",
+                "*.googleblog.com",
+                "googlecert.net",
+                "*.googlecert.net",
+                "googlestore.com",
+                "www.googlestore.com",
+                "grow.google",
+                "*.grow.google",
+                "g.dev",
+                "*.g.dev",
+                "g.page",
+                "*.g.page",
+                "hey.gle",
+                "*.hey.gle",
+                "ok.gle",
+                "*.ok.gle",
+                "hats.goog",
+                "*.hats.goog",
+                "iamremarkable.org",
+                "www.iamremarkable.org",
+                "identityplatform.google",
+                "*.identityplatform.google",
+                "*.global.identityplatform.google",
+                "*.staging-global.identityplatform.google",
+                "*.staging-qual-global.identityplatform.google",
+                "*.autopush-global.identityplatform.google",
+                "*.autopush-qual-global.identityplatform.google",
+                "lanternal.com",
+                "*.lanternal.com",
+                "lers.google",
+                "nel.goog",
+                "*.nel.goog",
+                "nomulus.foo",
+                "*.nomulus.foo",
+                "notebooklm.google",
+                "codewiki.google",
+                "ordering.page",
+                "*.ordering.page",
+                "macservice.goog",
+                "*.macservice.goog",
+                "makersuite.google",
+                "*.makersuite.google",
+                "pagespeed.web.dev",
+                "payment.goog",
+                "*.payment.goog",
+                "picasaweb.com",
+                "*.picasaweb.com",
+                "picasaweb.net",
+                "*.picasaweb.net",
+                "picasaweb.org",
+                "*.picasaweb.org",
+                "pixate.com",
+                "www.pixate.com",
+                "pki.goog",
+                "*.pki.goog",
+                "play.space",
+                "*.play.space",
+                "privacysandbox.google.com",
+                "*.privacysandbox.google.com",
+                "projectgomie.google",
+                "*.projectgomie.google",
+                "rbm.goog",
+                "*.rbm.goog",
+                "registry-qa.google",
+                "www.registry-qa.google",
+                "registry-sandbox.google",
+                "www.registry-sandbox.google",
+                "registry.google",
+                "www.registry.google",
+                "research.youtube",
+                "*.research.youtube",
+                "savethedate.foo",
+                "*.savethedate.foo",
+                "searchingforsyria.org",
+                "*.searchingforsyria.org",
+                "share.google",
+                "*.share.google",
+                "songwriters.youtube",
+                "*.songwriters.youtube",
+                "source.bazel.build",
+                "*.source.bazel.build",
+                "support.registry-qa.google",
+                "support.registry-sandbox.google",
+                "support.registry.google",
+                "sprayscape.com",
+                "www.sprayscape.com",
+                "tfhub.dev",
+                "*.tfhub.dev",
+                "thegooglestore.com",
+                "www.thegooglestore.com",
+                "tiltbrush.com",
+                "*.tiltbrush.com",
+                "travel.google",
+                "*.travel.google",
+                "webmproject.org",
+                "*.webmproject.org",
+                "issues.webmproject.org",
+                "*.issues.webmproject.org",
+                "webpkgcache.com",
+                "*.webpkgcache.com",
+                "workinxr.dev",
+                "*.workinxr.dev",
+                "xn--ngstr-lra8j.com",
+                "*.xn--ngstr-lra8j.com",
+                "xplr.co",
+                "*.xplr.co",
+                "zynamics.com",
+                "*.zynamics.com",
+                "app-ads-services.com",
+                "*.app-ads-services.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1763973589,
+              "validTo": 1771231188,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1763977206133,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100E05FE710E0B77561DC907D9DF194B6429AA4119F7DD40FB61A2F53D8B885249D022064227D2C2AD2CCD0486D630E7D533F66A4D9F7075C22F61E3898FD06718146EE"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h1'",
+                  "logId": "D16EA9A568077E6635A03F37A5DDBC03A53C411214D48818F5E931B323CB9504",
+                  "timestamp": 1763977206434,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402201EC20EF734CE7A65A7AC4E46C3326006AE7E5E8E6890AF901AF675192881B96202206E3B09C510F44E848FB3F11B3E1F8328968FE49C9BA1FD5F9EFC629B84D72FF9"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "isIpProtectionUsed": false,
+            "securityHeaders": [
+              {
+                "name": "Content-Security-Policy",
+                "value": "default-src * blob: data:; script-src blob: https://cdn.ampproject.org/lts/ https://cdn.ampproject.org/rtv/ https://cdn.ampproject.org/sw/ https://cdn.ampproject.org/v0.js https://cdn.ampproject.org/v0.mjs https://cdn.ampproject.org/v0/ https://cdn.ampproject.org/viewer/; object-src 'none'; style-src 'unsafe-inline' https://cdn.ampproject.org/rtv/ https://cdn.materialdesignicons.com https://cdnjs.cloudflare.com/ajax/libs/font-awesome/ https://cloud.typography.com https://fast.fonts.net https://fonts.googleapis.com https://maxcdn.bootstrapcdn.com https://p.typekit.net https://pro.fontawesome.com https://use.fontawesome.com https://use.typekit.net; report-uri https://csp.withgoogle.com/csp/amp"
+              },
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=31536000; includeSubDomains; preload"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "f65efecffe50465d1ffa59d289200cb42ae6115fac8232946635cedf4dd241ef",
+          "size": 12729,
+          "asn": {
+            "ip": "142.251.141.97",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE, US",
+            "name": "GOOGLE",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.141.97",
+            "ptr": "tzfraa-ai-in-f1.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://cdn.ampproject.org/v0.js",
+          "host": "cdn.ampproject.org",
+          "type": "script"
+        }
+      },
+      {
+        "request": {
+          "requestId": "593241.12",
+          "loaderId": "C8795A37AB508616752E97E154B2E1CE",
+          "documentURL": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+          "request": {
+            "url": "https://www.ejurnal.stita.ac.id/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+              "Referer": "https://kampoeng-nelayan.xyz/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 32890579.34991,
+          "wallTime": 1765758402.202837,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "38D47CE2935E1BF05270CC72BAA939A3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 646,
+          "dataLength": 1150,
+          "requestId": "593241.12",
+          "type": "Other",
+          "response": {
+            "url": "https://www.ejurnal.stita.ac.id/favicon.ico",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "public, max-age=604800",
+              "content-encoding": "br",
+              "expires": "Mon, 22 Dec 2025 00:26:42 GMT",
+              "accept-ranges": "bytes",
+              "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+              "content-length": "348",
+              "date": "Mon, 15 Dec 2025 00:26:42 GMT",
+              "content-type": "image/x-icon",
+              "last-modified": "Wed, 23 Jun 2021 23:48:30 GMT",
+              "vary": "Accept-Encoding",
+              "server": "LiteSpeed"
+            },
+            "mimeType": "image/x-icon",
+            "charset": "",
+            "remoteIPAddress": "103.247.10.119",
+            "remotePort": 443,
+            "encodedDataLength": 646,
+            "timing": {
+              "requestTime": 32890579.350097,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.07,
+              "dnsEnd": 15.589,
+              "connectStart": 15.641,
+              "connectEnd": 401.858,
+              "sslStart": 21.005,
+              "sslEnd": 401.853,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 401.931,
+              "sendEnd": 401.969,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 815.95,
+              "receiveHeadersEnd": 816.049
+            },
+            "responseTime": 1765758403018.971,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "ejurnal.stita.ac.id",
+              "sanList": [
+                "ejurnal.stita.ac.id",
+                "www.ejurnal.stita.ac.id"
+              ],
+              "issuer": "R12",
+              "validFrom": 1763902700,
+              "validTo": 1771678699,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Oak2026h1'",
+                  "logId": "1986D4C728AA6FFEBA036F782A4D0191AACE2D72310FAECE5D70412D254CC7D4",
+                  "timestamp": 1763906210381,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100E6698C6ED63CE3D0D4C2A89278F6C8A2C192E8B1CF584039022957B69A08513902205EF6B40D53267DABB52848CE7665ADB6A9DB7D82A9A67D2BC591B9F5056FB242"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1763906210359,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100B17A5ECD3DB6FFD032D6123F56E43820CEC5FCCB49660A51EFC3C7BA496151FC022100ABE0483CC91AB4C1C65D0304B1D25587ADB3A14BFD084CFE80937E99037895EC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "isIpProtectionUsed": false
+          },
+          "hasExtraInfo": true,
+          "hash": "62ae6128ca87c961400dd580afff54cc51f467f9e89a1f5280b163c70b118a75",
+          "size": 1536,
+          "asn": {
+            "ip": "103.247.10.119",
+            "asn": "58487",
+            "country": "ID",
+            "description": "CRI-AS-AP CV. Rumahweb Indonesia, ID",
+            "name": "CRI-AS-AP CV. Rumahweb Indonesia",
+            "route": "103.247.8.0/22"
+          },
+          "geoip": {
+            "country": "ID",
+            "region": "",
+            "timezone": "Asia/Jakarta",
+            "city": "",
+            "ll": [
+              -6.175,
+              106.8286
+            ],
+            "country_name": "Indonesia",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "103.247.10.119",
+            "ptr": "klabat.dua.rumahweb.net"
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [
+      {
+        "href": "https://www.ejurnal.stita.ac.id/",
+        "text": "",
+        "frameId": "38D47CE2935E1BF05270CC72BAA939A3"
+      },
+      {
+        "href": "https://preciseurl.org/reff1",
+        "text": "LOGIN",
+        "frameId": "38D47CE2935E1BF05270CC72BAA939A3"
+      },
+      {
+        "href": "https://preciseurl.org/reff2",
+        "text": "DAFTAR",
+        "frameId": "38D47CE2935E1BF05270CC72BAA939A3"
+      }
+    ],
+    "timing": {
+      "beginNavigation": "2025-12-15T00:26:39.868Z",
+      "frameStartedLoading": "2025-12-15T00:26:39.870Z",
+      "frameNavigated": "2025-12-15T00:26:40.646Z",
+      "domContentEventFired": "2025-12-15T00:26:40.661Z",
+      "frameStoppedLoading": "2025-12-15T00:26:42.181Z"
+    },
+    "globals": [
+      {
+        "prop": "AMP_CONFIG",
+        "type": "object"
+      },
+      {
+        "prop": "AMP_EXP",
+        "type": "object"
+      },
+      {
+        "prop": "AMP",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_LOG",
+        "type": "object"
+      },
+      {
+        "prop": "HTMLElementOrig",
+        "type": "function"
+      },
+      {
+        "prop": "__AMP_ERRORS",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_MODE",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_REPORT_ERROR",
+        "type": "function"
+      },
+      {
+        "prop": "__AMP_TOP",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_SERVICES",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP__EXPERIMENT_TOGGLES",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_URL_CACHE",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_TAG",
+        "type": "boolean"
+      },
+      {
+        "prop": "__AMP_EXTENDED_ELEMENTS",
+        "type": "object"
+      },
+      {
+        "prop": "__AMP_BASE_CE_CLASS",
+        "type": "function"
+      }
+    ],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [],
+    "identifiers": [
+      "html-id",
+      "html-id.image"
+    ],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "103.247.10.119",
+      "212.63.223.225",
+      "142.251.141.97",
+      "188.114.97.3"
+    ],
+    "countries": [
+      "ID",
+      "SE",
+      "US"
+    ],
+    "asns": [
+      "58487",
+      "50827",
+      "15169",
+      "13335"
+    ],
+    "domains": [
+      "cdn.ampproject.org",
+      "images2.imgbox.com",
+      "www.ejurnal.stita.ac.id",
+      "kampoeng-nelayan.xyz"
+    ],
+    "servers": [
+      "sffe",
+      "nginx/1.18.0",
+      "LiteSpeed",
+      "cloudflare"
+    ],
+    "urls": [
+      "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+      "https://cdn.ampproject.org/v0.js",
+      "https://images2.imgbox.com/ad/ba/off7rJOB_o.gif",
+      "https://images2.imgbox.com/b0/15/0oo2dJAF_o.png",
+      "https://cdn.ampproject.org/rtv/012510081644000/v0/amp-auto-lightbox-0.1.js",
+      "https://cdn.ampproject.org/rtv/012510081644000/v0/amp-loader-0.1.js",
+      "https://www.ejurnal.stita.ac.id/favicon.ico"
+    ],
+    "linkDomains": [
+      "www.ejurnal.stita.ac.id",
+      "preciseurl.org"
+    ],
+    "certificates": [
+      {
+        "subjectName": "kampoeng-nelayan.xyz",
+        "issuer": "WE1",
+        "validFrom": 1764969208,
+        "validTo": 1772748705
+      },
+      {
+        "subjectName": "misc-sni.google.com",
+        "issuer": "WE2",
+        "validFrom": 1763973589,
+        "validTo": 1771231188
+      },
+      {
+        "subjectName": "*.imgbox.com",
+        "issuer": "GoGetSSL RSA DV SSL CA 2",
+        "validFrom": 1762128000,
+        "validTo": 1796342399
+      },
+      {
+        "subjectName": "ejurnal.stita.ac.id",
+        "issuer": "R12",
+        "validFrom": 1763902700,
+        "validTo": 1771678699
+      }
+    ],
+    "hashes": [
+      "1036998a4f6debab5c09a36d709e28a8847026e4edb2a5058384313cd53aba74",
+      "977e140b62a9228c0815a6ce26e63df7def2817315581cb3e29c52a9d5959754",
+      "b46855799136d601096340f8128b7cf3664e43a37fb9570a823e2831d9f4ff96",
+      "8efe7d7b996e78c4b6fc6a000ab839c70690d2aa8ec2a404cc7a8b68e9d3c907",
+      "f950dd336157ab90aec52e5144111005e65ae8c3ed8bbf29cbc30c885e8735ad",
+      "1c98f24007579210923224096fc9ca9a0cd90d57a4d1e39f8081bd58d5ac628e",
+      "5b870594007123f179856f463a72e0a31eb2e005acbb719cf9d56c242927547e",
+      "f65efecffe50465d1ffa59d289200cb42ae6115fac8232946635cedf4dd241ef",
+      "62ae6128ca87c961400dd580afff54cc51f467f9e89a1f5280b163c70b118a75"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "cdn.ampproject.org",
+            "rank": 593
+          },
+          {
+            "hostname": "images2.imgbox.com",
+            "rank": 65644
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "188.114.97.3",
+            "geoip": {
+              "country": "",
+              "region": "",
+              "timezone": "",
+              "city": "",
+              "ll": [
+                null,
+                null
+              ],
+              "country_name": "Ascension Island"
+            }
+          },
+          {
+            "ip": "142.251.141.97",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "212.63.223.225",
+            "geoip": {
+              "country": "SE",
+              "region": "",
+              "timezone": "Europe/Stockholm",
+              "city": "",
+              "ll": [
+                59.3247,
+                18.056
+              ],
+              "country_name": "Sweden",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "103.247.10.119",
+            "geoip": {
+              "country": "ID",
+              "region": "",
+              "timezone": "Asia/Jakarta",
+              "city": "",
+              "ll": [
+                -6.175,
+                106.8286
+              ],
+              "country_name": "Indonesia",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "188.114.97.3",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET, US",
+            "name": "CLOUDFLARENET",
+            "route": "188.114.96.0/22"
+          },
+          {
+            "ip": "142.251.141.97",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE, US",
+            "name": "GOOGLE",
+            "route": "142.250.0.0/15"
+          },
+          {
+            "ip": "212.63.223.225",
+            "asn": "50827",
+            "country": "SE",
+            "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+            "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+            "route": "212.63.223.0/24"
+          },
+          {
+            "ip": "103.247.10.119",
+            "asn": "58487",
+            "country": "ID",
+            "description": "CRI-AS-AP CV. Rumahweb Indonesia, ID",
+            "name": "CRI-AS-AP CV. Rumahweb Indonesia",
+            "route": "103.247.8.0/22"
+          }
+        ]
+      },
+      "rdns": {
+        "data": [
+          {
+            "ip": "142.251.141.97",
+            "ptr": "tzfraa-ai-in-f1.1e100.net"
+          },
+          {
+            "ip": "103.247.10.119",
+            "ptr": "klabat.dua.rumahweb.net"
+          }
+        ]
+      },
+      "wappa": {
+        "data": [
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "lightbox(?:-plus-jquery)?.{0,32}\\.js"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "Lightbox",
+            "icon": "Lightbox.svg",
+            "website": "https://lokeshdhakar.com/projects/lightbox2/",
+            "categories": [
+              {
+                "groups": [
+                  9
+                ],
+                "name": "JavaScript libraries",
+                "priority": 9
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "page": {
+    "asn": "AS13335",
+    "asnname": "CLOUDFLARENET, US",
+    "city": "",
+    "country": "",
+    "domain": "kampoeng-nelayan.xyz",
+    "ip": "188.114.97.3",
+    "server": "cloudflare",
+    "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+    "apexDomainAgeDays": 127,
+    "language": "id",
+    "mimeType": "text/html",
+    "title": "Toto 4D",
+    "tlsValidDays": 90,
+    "tlsAgeDays": 9,
+    "domainAgeDays": 127,
+    "tlsValidFrom": "2025-12-05T21:13:28.000Z",
+    "apexDomain": "kampoeng-nelayan.xyz",
+    "tlsIssuer": "WE1",
+    "status": "200"
+  },
+  "scanner": {
+    "country": "de"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 3,
+        "ips": [
+          "142.251.141.97"
+        ],
+        "domain": "cdn.ampproject.org",
+        "size": 305086,
+        "encodedSize": 81217,
+        "countries": [
+          "US"
+        ],
+        "index": 1,
+        "initiators": [
+          "kampoeng-nelayan.xyz",
+          "cdn.ampproject.org"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "212.63.223.225"
+        ],
+        "domain": "images2.imgbox.com",
+        "size": 3357188,
+        "encodedSize": 3357738,
+        "countries": [
+          "SE"
+        ],
+        "index": 4,
+        "initiators": [
+          "kampoeng-nelayan.xyz"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "103.247.10.119"
+        ],
+        "domain": "www.ejurnal.stita.ac.id",
+        "size": 1150,
+        "encodedSize": 646,
+        "countries": [
+          "ID"
+        ],
+        "index": 8,
+        "initiators": [],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "188.114.97.3"
+        ],
+        "domain": "kampoeng-nelayan.xyz",
+        "size": 10174,
+        "encodedSize": 10657,
+        "countries": [],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 1,
+        "domains": [
+          "kampoeng-nelayan.xyz"
+        ],
+        "ip": "188.114.97.3",
+        "asn": {
+          "ip": "188.114.97.3",
+          "asn": "13335",
+          "country": "US",
+          "description": "CLOUDFLARENET, US",
+          "name": "CLOUDFLARENET",
+          "route": "188.114.96.0/22"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "",
+          "region": "",
+          "timezone": "",
+          "city": "",
+          "ll": [
+            null,
+            null
+          ],
+          "country_name": "Ascension Island"
+        },
+        "size": 10174,
+        "encodedSize": 10657,
+        "countries": [],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 3,
+        "domains": [
+          "cdn.ampproject.org"
+        ],
+        "ip": "142.251.141.97",
+        "asn": {
+          "ip": "142.251.141.97",
+          "asn": "15169",
+          "country": "US",
+          "description": "GOOGLE, US",
+          "name": "GOOGLE",
+          "route": "142.250.0.0/15"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 305086,
+        "encodedSize": 81217,
+        "countries": [
+          "US"
+        ],
+        "index": 1,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "142.251.141.97",
+          "ptr": "tzfraa-ai-in-f1.1e100.net"
+        }
+      },
+      {
+        "requests": 2,
+        "domains": [
+          "images2.imgbox.com"
+        ],
+        "ip": "212.63.223.225",
+        "asn": {
+          "ip": "212.63.223.225",
+          "asn": "50827",
+          "country": "SE",
+          "description": "SPACEDUMP-SPLIT-AS SpaceDump IT AB, SE",
+          "name": "SPACEDUMP-SPLIT-AS SpaceDump IT AB",
+          "route": "212.63.223.0/24"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "SE",
+          "region": "",
+          "timezone": "Europe/Stockholm",
+          "city": "",
+          "ll": [
+            59.3247,
+            18.056
+          ],
+          "country_name": "Sweden",
+          "metro": 0
+        },
+        "size": 3357188,
+        "encodedSize": 3357738,
+        "countries": [
+          "SE"
+        ],
+        "index": 4,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 1,
+        "domains": [
+          "www.ejurnal.stita.ac.id"
+        ],
+        "ip": "103.247.10.119",
+        "asn": {
+          "ip": "103.247.10.119",
+          "asn": "58487",
+          "country": "ID",
+          "description": "CRI-AS-AP CV. Rumahweb Indonesia, ID",
+          "name": "CRI-AS-AP CV. Rumahweb Indonesia",
+          "route": "103.247.8.0/22"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "ID",
+          "region": "",
+          "timezone": "Asia/Jakarta",
+          "city": "",
+          "ll": [
+            -6.175,
+            106.8286
+          ],
+          "country_name": "Indonesia",
+          "metro": 0
+        },
+        "size": 1150,
+        "encodedSize": 646,
+        "countries": [
+          "ID"
+        ],
+        "index": 8,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "103.247.10.119",
+          "ptr": "klabat.dua.rumahweb.net"
+        }
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 3,
+        "size": 30715,
+        "encodedSize": 17630,
+        "ips": [
+          "188.114.97.3",
+          "142.251.141.97"
+        ],
+        "countries": [
+          "US"
+        ],
+        "securityState": {},
+        "protocol": "h3"
+      },
+      {
+        "count": 2,
+        "size": 3357188,
+        "encodedSize": 3357738,
+        "ips": [
+          "212.63.223.225"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      },
+      {
+        "count": 2,
+        "size": 285695,
+        "encodedSize": 74890,
+        "ips": [
+          "142.251.141.97",
+          "103.247.10.119"
+        ],
+        "countries": [
+          "US",
+          "ID"
+        ],
+        "securityState": {},
+        "protocol": "h2"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 3,
+        "ips": [
+          "142.251.141.97"
+        ],
+        "regDomain": "ampproject.org",
+        "size": 305086,
+        "encodedSize": 81217,
+        "countries": [],
+        "index": 1,
+        "subDomains": [
+          {
+            "domain": "cdn",
+            "country": "US"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "212.63.223.225"
+        ],
+        "regDomain": "imgbox.com",
+        "size": 3357188,
+        "encodedSize": 3357738,
+        "countries": [],
+        "index": 4,
+        "subDomains": [
+          {
+            "domain": "images2",
+            "country": "SE"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "103.247.10.119"
+        ],
+        "regDomain": "stita.ac.id",
+        "size": 1150,
+        "encodedSize": 646,
+        "countries": [],
+        "index": 8,
+        "subDomains": [
+          {
+            "domain": "www.ejurnal",
+            "country": "ID"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "188.114.97.3"
+        ],
+        "regDomain": "kampoeng-nelayan.xyz",
+        "size": 10174,
+        "encodedSize": 10657,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": ""
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 3,
+        "size": 305086,
+        "encodedSize": 81217,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "142.251.141.97"
+        ],
+        "type": "Script",
+        "compression": "3.8",
+        "percentage": 33
+      },
+      {
+        "count": 2,
+        "size": 3357188,
+        "encodedSize": 3357738,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "212.63.223.225"
+        ],
+        "type": "Image",
+        "compression": "1.0",
+        "percentage": 22
+      },
+      {
+        "count": 1,
+        "size": 1150,
+        "encodedSize": 646,
+        "latency": 0,
+        "countries": [
+          "ID"
+        ],
+        "ips": [
+          "103.247.10.119"
+        ],
+        "type": "Other",
+        "compression": "1.8",
+        "percentage": 11
+      },
+      {
+        "count": 1,
+        "size": 10174,
+        "encodedSize": 10657,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "188.114.97.3"
+        ],
+        "type": "Document",
+        "compression": "1.0",
+        "percentage": 11
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 7,
+    "serverStats": [
+      {
+        "count": 3,
+        "size": 305086,
+        "encodedSize": 81217,
+        "ips": [
+          "142.251.141.97"
+        ],
+        "countries": [
+          "US"
+        ],
+        "server": "sffe"
+      },
+      {
+        "count": 2,
+        "size": 3357188,
+        "encodedSize": 3357738,
+        "ips": [
+          "212.63.223.225"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "server": "nginx/1.18.0"
+      },
+      {
+        "count": 1,
+        "size": 1150,
+        "encodedSize": 646,
+        "ips": [
+          "103.247.10.119"
+        ],
+        "countries": [
+          "ID"
+        ],
+        "server": "LiteSpeed"
+      },
+      {
+        "count": 1,
+        "size": 10174,
+        "encodedSize": 10657,
+        "ips": [
+          "188.114.97.3"
+        ],
+        "countries": [],
+        "server": "cloudflare"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 7,
+        "size": 3673598,
+        "encodedSize": 3450258,
+        "ips": [
+          "188.114.97.3",
+          "142.251.141.97",
+          "212.63.223.225",
+          "103.247.10.119"
+        ],
+        "countries": [
+          "US",
+          "SE",
+          "ID"
+        ],
+        "protocols": {
+          "QUIC /  / AES_128_GCM": 3,
+          "TLS 1.3 /  / AES_128_GCM": 2,
+          "TLS 1.3 /  / AES_256_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 3,
+    "uniqCountries": 4
+  },
+  "submitter": {
+    "country": "FI"
+  },
+  "task": {
+    "method": "api",
+    "source": "092a5152",
+    "tags": [
+      "@phish_report"
+    ],
+    "time": "2025-12-15T00:26:45.688Z",
+    "url": "https://kampoeng-nelayan.xyz/amp-ejourstita/amphtml",
+    "uuid": "019b1f66-f552-76ff-b0f8-24cf5200e957",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019b1f66-f552-76ff-b0f8-24cf5200e957/",
+    "screenshotURL": "https://urlscan.io/screenshots/019b1f66-f552-76ff-b0f8-24cf5200e957.png",
+    "domURL": "https://urlscan.io/dom/019b1f66-f552-76ff-b0f8-24cf5200e957/",
+    "domain": "kampoeng-nelayan.xyz",
+    "apexDomain": "kampoeng-nelayan.xyz"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -66,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-0.1.0-1-d9114fd"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  },
+  "visible": {
+    "brandname": "SLOT GACOR"
+  }
+}

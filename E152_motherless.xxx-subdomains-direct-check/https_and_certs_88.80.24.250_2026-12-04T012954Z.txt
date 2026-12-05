@@ -1,0 +1,217 @@
+===== chat.motherless.xxx -> 88.80.24.250:443 (SNI and Host = chat.motherless.xxx)
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Fri, 04 Dec 2026 01:29:56 GMT
+Content-Type: text/html
+Content-Length: 138
+Connection: close
+Location: https://motherless.xxx/
+
+<html>
+<head><title>302 Found</title></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+-- certificate:
+subject=CN=motherless.xxx
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Jul 25 11:24:41 2026 GMT
+notAfter=Oct 23 11:24:40 2026 GMT
+
+===== chat2.motherless.xxx -> 88.80.24.250:443 (SNI and Host = chat2.motherless.xxx)
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Fri, 04 Dec 2026 01:30:00 GMT
+Content-Type: text/html
+Content-Length: 138
+Connection: close
+Location: https://motherless.xxx/
+
+<html>
+<head><title>302 Found</title></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+-- certificate:
+subject=CN=motherless.xxx
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Jul 25 11:24:41 2026 GMT
+notAfter=Oct 23 11:24:40 2026 GMT
+
+===== im.motherless.xxx -> 88.80.24.250:443 (SNI and Host = im.motherless.xxx)
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Fri, 04 Dec 2026 01:30:03 GMT
+Content-Type: text/html
+Content-Length: 138
+Connection: close
+Location: https://motherless.xxx/
+
+<html>
+<head><title>302 Found</title></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+-- certificate:
+subject=CN=motherless.xxx
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Jul 25 11:24:41 2026 GMT
+notAfter=Oct 23 11:24:40 2026 GMT
+
+===== mail.motherless.xxx -> 88.80.24.250:443 (SNI and Host = mail.motherless.xxx)
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Fri, 04 Dec 2026 01:30:06 GMT
+Content-Type: text/html
+Content-Length: 138
+Connection: close
+Location: https://motherless.xxx/
+
+<html>
+<head><title>302 Found</title></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+-- certificate:
+subject=CN=motherless.xxx
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Jul 25 11:24:41 2026 GMT
+notAfter=Oct 23 11:24:40 2026 GMT
+
+===== motherless.xxx -> 88.80.24.250:443 (SNI and Host = motherless.xxx)
+HTTP/1.1 502 Bad Gateway
+Server: nginx
+Date: Fri, 04 Dec 2026 01:30:10 GMT
+Content-Type: text/html
+Content-Length: 2077
+Connection: close
+ETag: "6a647062-81d"
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>MOTHERLESS.XXX - Go Ahead She Isn't Looking!</title>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K4DC1JE98T"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-K4DC1JE98T');
+    </script>
+    <style>
+        html,
+        body {
+            margin: 0;
+            min-height: 100%;
+        }
+
+        body {
+            color: #FFF;
+            background: #231f20 url('images/we_want_you.jpg') center top no-repeat;
+            font-family: arial, courier-new, helvetica;
+            padding: 160px 20px 40px;
+        }
+
+        .message {
+            text-align: center;
+        }
+
+        .message h1 {
+            font-size: 4.3em;
+            color: #C80100;
+            margin: 0;
+            padding: 0;
+            line-height: 1;
+        }
+
+        .message p {
+            font-size: 20px;
+            color: #F1B421;
+            margin: 0;
+            padding: 0;
+            line-height: 1.45;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding-top: 130px;
+                background-size: 340px auto;
+            }
+
+            .message h1 {
+                font-size: 3.2em;
+            }
+
+            .message p {
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding-top: 105px;
+                background-size: 270px auto;
+            }
+
+            .message h1 {
+                font-size: 2.6em;
+            }
+
+            .message p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="message">
+    <h1>Oops...</h1>
+    <p>Sorry, we are experiencing some technical difficulties.</p>
+    <p>We are working hard on resolving the issue.</p>
+</div>
+</body>
+</html>
+
+-- certificate:
+subject=CN=motherless.xxx
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Jul 25 11:24:41 2026 GMT
+notAfter=Oct 23 11:24:40 2026 GMT
+
+===== zz-made-up-name-7f3a.example -> 88.80.24.250:443 (SNI and Host = zz-made-up-name-7f3a.example)
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Fri, 04 Dec 2026 01:30:13 GMT
+Content-Type: text/html
+Content-Length: 138
+Connection: close
+Location: https://motherless.xxx/
+
+<html>
+<head><title>302 Found</title></head>
+<body>
+<center><h1>302 Found</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+
+-- certificate:
+subject=CN=motherless.xxx
+issuer=C=US, O=Let's Encrypt, CN=YE2
+notBefore=Jul 25 11:24:41 2026 GMT
+notAfter=Oct 23 11:24:40 2026 GMT
+

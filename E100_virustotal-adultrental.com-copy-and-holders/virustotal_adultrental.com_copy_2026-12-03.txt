@@ -1,0 +1,50 @@
+Copy (pasted text) of VirusTotal's page for adultrental.com
+(https://www.virustotal.com/gui/domain/adultrental.com/relations), 2026-12-03 ~22:10 UTC. Kept as pasted, malware-file
+lists dropped.
+
+adultrental.com | Registrar Gransy, s.r.o. | Creation Date 26 years ago | top-1M
+
+Passive DNS Replication
+Date resolved | Detections | Resolver | IP
+2025-05-31 | 0/92 | VirusTotal | 185.107.68.36
+2021-01-22 | 0/92 | VirusTotal | 216.18.168.231
+2019-12-11 | 0/92 | VirusTotal | 99.192.139.131
+2018-04-22 | 0/92 | VirusTotal | 99.192.139.130
+2017-05-08 | 0/92 | VirusTotal | 64.59.126.211
+2014-08-04 | 0/92 | VirusTotal | 99.192.139.135
+2013-07-19 | 0/92 | VirusTotal | 207.246.197.235
+
+Subdomains (first ten as shown)
+cdn-thumbs.adultrental.com | 185.107.92.224
+webmail.adultrental.com | 185.107.68.34
+www2.adultrental.com | 216.18.164.209
+ph1217.adultrental.com | 207.246.197.217
+ph1216.adultrental.com | 207.246.197.216
+ph1219.adultrental.com | 207.246.197.219
+api.adultrental.com | 207.246.197.213
+stream.adultrental.com | 99.192.139.132
+admin1.adultrental.com | 207.246.197.57
+jira.adultrental.com | 99.192.139.134
+
+Historical Whois (Last Updated | Registrar | Registrant)
+2026-06-19 | Gransy, s.r.o. | -
+2026-01-07 | Gransy, s.r.o. | -
+2025-08-29 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2024-09-12 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2024-02-13 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | Not Disclosed | d3d1a0ad505087ce | edeae57e15fec50a (CZ | GRANSY S.R.O D/B/A SUBREG.CZ)
+2023-03-16 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2023-02-01 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o. | edeae57e15fec50a (CZ)
+2022-09-01 | NameCheap, Inc. | -
+2022-06-12 | NAMECHEAP INC | NameCheap, Inc. | 37bfbc24cafea5d2 (IS)
+2022-01-13 | NAMECHEAP INC | NameCheap, Inc. | 37bfbc24cafea5d2 (IS)
+
+Historical SSL Certificates (First seen | Subject | Thumbprint)
+2026-04-01 | adultrental.com | 42c99d9ae607adaa257c2eb0c8a401d934a12228
+2026-02-24 | adultrental.com | 92db183eba6aeb22c4f5145a22a44b4384c81ee3
+2025-02-04 | *.adultrental.com | de39ae1e963c14cf9ca870efc727649cd14498c5
+2024-01-27 | *.adultrental.com | 6cb76342830dca65e1984b75f0aef4af40b02cfb
+2023-02-01 | *.adultrental.com | c658a956659839db69616c8b230455260259b11d
+2022-01-17 | *.adultrental.com | 7da4f53cb5348ed43afe6814cb95d8b1b2114518
+2021-02-03 | *.adultrental.com | 99e4ecab643f44506a11317333c114e552b20174
+2020-02-20 | *.adultrental.com | e43c5d30c635b0fff1389a3f13d51a3042d7e1e6
+2019-08-17 | *.adultrental.com | 4e6c7d58a7b992ad2faca4ac48818dbfbbd59fa9

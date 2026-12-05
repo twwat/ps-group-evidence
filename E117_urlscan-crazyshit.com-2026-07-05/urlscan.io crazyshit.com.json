@@ -1,0 +1,359 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+          "loaderId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+          "documentURL": "https://crazyshit.com/",
+          "request": {
+            "url": "https://crazyshit.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 45139684.81986,
+          "wallTime": 1783216060.786705,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://crazyshit.com/",
+            "status": 307,
+            "statusText": "Internal Redirect",
+            "headers": {
+              "Cross-Origin-Resource-Policy": "Cross-Origin",
+              "Location": "https://crazyshit.com/",
+              "Non-Authoritative-Reason": "DNS"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "97BA9812129B44B934B740FBF0535ABC",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "loaderId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "documentURL": "http://crazyshit.com/",
+            "request": {
+              "url": "http://crazyshit.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45139681.788939,
+            "wallTime": 1783216057.755779,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "97BA9812129B44B934B740FBF0535ABC",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "loaderId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "documentURL": "https://crazyshit.com/",
+            "request": {
+              "url": "https://crazyshit.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45139681.807252,
+            "wallTime": 1783216057.7741,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://crazyshit.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://crazyshit.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "97BA9812129B44B934B740FBF0535ABC",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "loaderId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "documentURL": "http://crazyshit.com/",
+            "request": {
+              "url": "http://crazyshit.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45139684.80952,
+            "wallTime": 1783216060.776366,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "https://crazyshit.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "http://crazyshit.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "secure"
+            },
+            "type": "Document",
+            "frameId": "97BA9812129B44B934B740FBF0535ABC",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "loaderId": "0FEE7737A5A5C9BD1BDB70172CF8BC73",
+            "documentURL": "https://crazyshit.com/",
+            "request": {
+              "url": "https://crazyshit.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45139684.81986,
+            "wallTime": 1783216060.786705,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://crazyshit.com/",
+              "status": 307,
+              "statusText": "Internal Redirect",
+              "headers": {
+                "Cross-Origin-Resource-Policy": "Cross-Origin",
+                "Location": "https://crazyshit.com/",
+                "Non-Authoritative-Reason": "DNS"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "unspecifiedReason",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "97BA9812129B44B934B740FBF0535ABC",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-07-05T01:47:37.747Z",
+      "frameStartedLoading": "2026-07-05T01:47:37.755Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [],
+    "countries": [],
+    "asns": [],
+    "domains": [
+      "crazyshit.com"
+    ],
+    "servers": [],
+    "urls": [
+      "https://crazyshit.com/"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": []
+  },
+  "meta": {
+    "processors": {}
+  },
+  "page": {
+    "domain": "crazyshit.com",
+    "url": "http://crazyshit.com/",
+    "domainAgeDays": 3906,
+    "apexDomainAgeDays": 3906,
+    "apexDomain": "crazyshit.com"
+  },
+  "scanner": {
+    "country": "ca"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "crazyshit.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "initiators": []
+      }
+    ],
+    "ipStats": [],
+    "malicious": 0,
+    "protocolStats": [],
+    "regDomainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "crazyshit.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [],
+    "tlsStats": [],
+    "totalLinks": 0,
+    "uniqCountries": 0
+  },
+  "submitter": {
+    "country": "AT"
+  },
+  "task": {
+    "method": "api",
+    "source": "6296b018",
+    "tags": [],
+    "time": "2026-07-05T01:48:07.747Z",
+    "url": "http://crazyshit.com/",
+    "uuid": "019f2ff5-ab9d-72f9-ab51-11a06af79eb6",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019f2ff5-ab9d-72f9-ab51-11a06af79eb6/",
+    "screenshotURL": "https://urlscan.io/screenshots/019f2ff5-ab9d-72f9-ab51-11a06af79eb6.png",
+    "domURL": "https://urlscan.io/dom/019f2ff5-ab9d-72f9-ab51-11a06af79eb6/",
+    "domain": "crazyshit.com",
+    "apexDomain": "crazyshit.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -35,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

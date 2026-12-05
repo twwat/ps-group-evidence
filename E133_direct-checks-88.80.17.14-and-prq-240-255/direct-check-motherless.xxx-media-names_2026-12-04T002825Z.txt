@@ -1,0 +1,22 @@
+2026-12-04T002825Z  Direct HTTPS requests (openssl s_client, SNI + Host = the name) to 88.80.17.14 and 88.80.24.250; certificate subject presented; response status and identifying headers
+88.80.17.14 | videos2.motherless.xxx | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | thumbs2.motherless.xxx | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | cdn.motherless.xxx | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | cdn-nf.motherless.xxx | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | cdn5-videos.motherless.xxx | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | static.motherless.xxx | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | videos2.sendvid.com | subject=CN=sendvid.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.17.14 | zz-made-up-name-7f3a.example | subject=CN=crazyshit.com | HTTP/1.1 404 Not Found server: openresty/1.31.9.1 x-cache-server: cdn02 
+88.80.24.250 | videos2.motherless.xxx | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | thumbs2.motherless.xxx | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | cdn.motherless.xxx | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | cdn-nf.motherless.xxx | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | cdn5-videos.motherless.xxx | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | static.motherless.xxx | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | videos2.sendvid.com | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+88.80.24.250 | zz-made-up-name-7f3a.example | subject=CN=motherless.xxx | HTTP/1.1 302 Moved Temporarily Server: nginx Location: https://motherless.xxx/ 
+
+Public DNS (dns.google) for the same motherless.xxx names:
+videos2.motherless.xxx: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"videos2.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335593 1800 300 604800 1800"}],"Comment":"Response from 156.154.174.82."}
+cdn.motherless.xxx: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335593 1800 300 604800 1800"}],"Comment":"Response from 2610:a1:1075::1:82."}
+cdn-nf.motherless.xxx: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn-nf.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335593 1800 300 604800 1800"}],"Comment":"Response from 156.154.173.82."}

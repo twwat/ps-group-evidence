@@ -1,0 +1,20 @@
+Transcription of a screenshot of VirusTotal's relations page for cdntrex.com (2026-12-04 00:53 UTC); the screenshot is in E185.
+Transcribed by Claude, 2026-12-04, from full-resolution crops; selected rows.
+Public source: https://www.virustotal.com/gui/domain/cdntrex.com/relations
+
+Header: Registrar Gransy, s.r.o.; tags Content Servers, Pornography, content delivery, top-100K
+Subdomains (167). Per-site names: ptx (porntrex.com), jav/jav001-006/javb1-6/jav1-6 (javbangers.com), cwb/cwb1-12/cwb301 (camwhoresbay.com), wh/wh001-002/wh01-06/whstatics (whoreshub.com), pt00101 to pt02102 and cdn-pt-videos-1 to -20 (porntrex), cdn-jav-videos-1 to -3, cdn-cwb-videos-1/-2, cwb-albums, albums/albums1/albums2/album1/album2, origin11 to origin40-direct and origin24-cwb-direct, pornlezz-test, plus server names (ada, alice, aspen, ella, eve, fiona, julia, lily, mara, sofia, venus, ...).
+Selected addresses:
+  albums.cdntrex.com: 88.80.24.7, 45.150.66.9   (porntrex.com's PRQ and previous addresses)
+  albums2.cdntrex.com: 45.150.66.9, 151.139.128.11, 151.139.128.10
+  pt.cdntrex.com: 77.247.178.39   (NFOrce, 77.247.178.0/24 "Serverhosting INFRA-AW", RIPE RDAP 2026-12-04; not one of the Customer 319 blocks we hold)
+  ptx.cdntrex.com: 138.199.24.219, 138.199.46.68, 107.150.176.1, ...
+  wh.cdntrex.com: 107.150.176.1, 38.142.94.218, 37.19.207.37, ...
+  cwb.cdntrex.com: 156.146.56.170, 138.199.46.65, 107.150.176.1, ...
+  jav.cdntrex.com: 107.150.176.1, 38.104.169.186, 143.244.60.193, ...
+  cdn-*-videos-*.cdntrex.com, cwb-albums, pornlezz-test: 151.139.128.10
+  origin*-direct.cdntrex.com, pcdn, speed, volt: 43.250.53.x / 43.250.54.x
+  pt0xxxx.cdntrex.com: mostly 46.165.193.x, 46.165.201.x, 46.165.212.x, 46.165.213.x, 178.162.215.x, 212.95.48-49.x
+Historical Whois (Last Updated | Registrar | Registrant):
+  2025-12-30 Gransy, s.r.o. | -
+  2025-11-26 Internet Domain Service BS Corp | edeae57e15fec50a (BS)  (Internet Domain Service BS since 2019-11-04)

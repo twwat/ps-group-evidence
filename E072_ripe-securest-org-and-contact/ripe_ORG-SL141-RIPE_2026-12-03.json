@@ -1,0 +1,118 @@
+{
+  "objects": {
+    "object": [
+      {
+        "type": "organisation",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/organisation/ORG-SL141-RIPE"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "organisation",
+              "value": "ORG-SL141-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "organisation",
+              "value": "ORG-SL141-RIPE"
+            },
+            {
+              "name": "org-name",
+              "value": "Securest LTD"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/se3315-ripe"
+              },
+              "name": "tech-c",
+              "value": "se3315-ripe",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/se3315-ripe"
+              },
+              "name": "admin-c",
+              "value": "se3315-ripe",
+              "referenced-type": "person"
+            },
+            {
+              "name": "org-type",
+              "value": "OTHER"
+            },
+            {
+              "name": "address",
+              "value": "P.O.B 10"
+            },
+            {
+              "name": "address",
+              "value": "60250, Or Yehuda"
+            },
+            {
+              "name": "address",
+              "value": "Israel"
+            },
+            {
+              "name": "phone",
+              "value": "+972 545688015"
+            },
+            {
+              "name": "fax-no",
+              "value": "+972 (3)6050206"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+              },
+              "name": "mnt-ref",
+              "value": "MNT-NFORCE",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+              },
+              "name": "mnt-by",
+              "value": "MNT-NFORCE",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2007-06-26T14:08:43Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2017-10-30T16:10:33Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

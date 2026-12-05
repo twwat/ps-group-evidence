@@ -1,0 +1,18 @@
+GET https://imgbox.com/ -> 200 https://imgbox.com/
+Server: nginx
+Date: Thu, 03 Dec 2026 20:16:46 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+Status: 200 OK
+Cache-Control: max-age=0, private, must-revalidate
+Access-Control-Max-Age: 3600
+X-Request-Id: 5c466ead-81a6-445e-94fd-4c02bf1df46c
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Cache-Control, Authorization, X-Requested-With
+ETag: "8507fe0bac20c6d8d363b80b6a253822"
+X-Runtime: 0.013472
+Access-Control-Request-Method: GET,POST,OPTIONS
+Set-Cookie: request_method=GET; path=/
+Set-Cookie: _imgbox_session=WW1oOEE1dTNjb1hESjg0WnIyUlA4L1ZGZzJKRHJhVFJBb2xOSU9lQW0zM0RIVXNUaWFEK2d0MGpFVnNpa3ZOUnA4UDhZTDlCbzhTWE5taWdBdjNRQXcxMjVSQ2thTGIyZWF4V1NIMUhXLzdobGZrNWd1RktrQ3VrVnpSSHJ4Vy92SFR1dytVWGlhaEpsQ3JtVU5Idkg3ZnNCUDdYQUFEZm1tUzFjZU1qQ080U3EzWHVJOWF4VUNUQktTNHRST2VYLS1WWFI5K21Sak9CMENMRyt0SitTRDFRPT0%3D--72ac46d285526f50e518e352864a8b220f1357be; path=/; expires=Fri, 03 Dec 2027 20:16:46 -0000; HttpOnly
+X-Powered-By: Phusion Passenger 5.0.30

@@ -1,0 +1,37 @@
+Copy (pasted text) of VirusTotal's page for sponsoredhosting.com
+(https://www.virustotal.com/gui/domain/sponsoredhosting.com/relations), 2026-12-03 ~22:05 UTC. Kept as pasted.
+
+Passive DNS Replication (4)
+Date resolved     Detections     Resolver     IP
+2026-05-21     0 / 92    VirusTotal     104.21.9.10
+2026-05-21     0 / 92    VirusTotal     172.67.140.210
+2022-03-04     0 / 92    VirusTotal     185.107.68.47
+2022-02-28     2 / 92    VirusTotal     127.0.0.1
+Subdomain     Detections     IPs
+ww53.sponsoredhosting.com     0 / 92    23.239.3.104 192.155.84.236 74.207.241.245 ...
+www.sponsoredhosting.com     0 / 92    172.67.140.210 104.21.9.10 185.107.68.47
+
+Historical Whois
+2026-07-29 | Gransy, s.r.o. | -
+Creation Date: 2022-02-24T11:44:04Z
+Name Server: MEMPHIS.NS.CLOUDFLARE.COM | NOVA.NS.CLOUDFLARE.COM
+Registrar: Gransy, s.r.o.
+Updated Date: 2026-05-21T05:18:02Z
+2022-03-04 | GRANSY S.R.O D/B/A SUBREG.CZ
+Admin Organization: Whois protection, this company does not own this domain name s.r.o.
+Updated Date: 2022-03-04T00:00:00Z | 2022-03-04T08:30:07Z
+Name Server: NS.GRANSY.COM | NS2.GRANSY.COM | NS3.GRANSY.COM | NS4.GRANSY.COM | NS5.GRANSY.COM
+Registrant Country: CZ
+2022-02-28 | GRANSY S.R.O D/B/A SUBREG.CZ
+Creation Date: 2022-02-24T00:00:00Z | 2022-02-24T11:44:04Z
+Name Server: NS11.GODNS.COM | NS22.GODNS.COM | NS33.GODNS.COM | NS44.GODNS.COM
+
+Historical SSL Certificates
+First seen | Subject | Thumbprint
+2026-09-16 | sponsoredhosting.com | 10c44d94df8283883eae2dc33a0aaa48a9ec8192
+2026-07-29 | sponsoredhosting.com | ebfe140009ef31f876b47b6830da5ee85f9d1e5b
+2026-05-21 | sponsoredhosting.com | 8c4b295fe18f2d0bd817b60060beff55cfef3652
+2022-09-01 | sponsoredhosting.com | 6ab403216b561299962b92725127d5662eb896b6
+2022-07-02 | sponsoredhosting.com | 23f923d98a22362f349de27b1032b8be80e27dca
+2022-05-03 | sponsoredhosting.com | ef994ccead905a3c4253a61c7db12d2ba2905f04
+2022-03-04 | sponsoredhosting.com | a17a3ba7a2ec1567bd0f886fe2fbd3e1e4868046

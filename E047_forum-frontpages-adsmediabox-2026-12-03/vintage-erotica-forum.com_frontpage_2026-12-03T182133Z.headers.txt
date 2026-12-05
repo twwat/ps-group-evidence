@@ -1,0 +1,18 @@
+GET https://vintage-erotica-forum.com/ at 2026-12-03T182133Z
+final URL: http://vintage-erotica-forum.com/
+status: 200
+
+Server: nginx
+Date: Thu, 03 Dec 2026 18:21:34 GMT
+Content-Type: text/html; charset=ISO-8859-1
+Transfer-Encoding: chunked
+Connection: close
+Set-Cookie: bbasessionhash=716a2312c89fc6a24cf0d0c33fffe601; path=/; domain=.vintage-erotica-forum.com; HttpOnly
+Set-Cookie: bbalastvisit=1796322093; expires=Fri, 03-Dec-2027 18:21:33 GMT; Max-Age=31536000; path=/; domain=.vintage-erotica-forum.com
+Set-Cookie: bbalastactivity=0; expires=Fri, 03-Dec-2027 18:21:33 GMT; Max-Age=31536000; path=/; domain=.vintage-erotica-forum.com
+Cache-Control: private
+Pragma: private
+X-UA-Compatible: IE=7
+Set-Cookie: _cstyle_c=2; expires=Sat, 04-Dec-2027 00:10:19 GMT; Max-Age=31556926; path=/
+Set-Cookie: bbanp_notices_displayed=37; path=/; domain=.vintage-erotica-forum.com
+

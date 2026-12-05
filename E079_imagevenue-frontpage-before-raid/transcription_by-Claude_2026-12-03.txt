@@ -1,0 +1,15 @@
+Text read by Claude (2026-12-03) from the urlscan screenshot of https://www.imagevenue.com/ scanned
+2026-07-19 14:49:21 UTC (scan 019f7ada-4da4-74ed-8292-15893f3316f8, page.ip 212.63.223.228), two days
+before the raid. Screenshot: https://urlscan.io/screenshots/019f7ada-4da4-74ed-8292-15893f3316f8.png
+(the store refuses image files, so the screenshot is cited by its link, not stored).
+
+Secure: We use hosting facilities in multiple countries to make sure your files are secure
+Sharing: Upload once, share with everyone. Your files are here to stay!
+Global: Your files can be accessed anytime, from any place and any device!
+Private: We do not collect any of your personal data or share it with anyone
+Feeling nostalgic? Every picture and video you take today is a memory you can revisit at any time. This is
+what makes ImageVenue different, our compression free cloud storage means your media will never lose
+quality. Upload high resolution, it will [cut off at the bottom of the screenshot]
+
+Also stored: the 2026-01-27 scan (019bfdab-dc85-72fc-9ae8-a4e19579d6f4); its screenshot,
+https://urlscan.io/screenshots/019bfdab-dc85-72fc-9ae8-a4e19579d6f4.png, shows the same page.

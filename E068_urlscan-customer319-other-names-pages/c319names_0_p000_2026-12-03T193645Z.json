@@ -1,0 +1,232 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "bonuschase.com"
+        },
+        "page": {
+          "url": "bonuschase.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "time": "2026-06-01T15:20:47.928Z",
+        "source": "certstream-suspicious",
+        "uuid": "019e83c5-d3fd-707b-84b3-92c7dc39e0b4",
+        "url": "https://bonuschase.com/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 4,
+        "dataLength": 3109869,
+        "encodedDataLength": 2122774,
+        "requests": 75
+      },
+      "page": {
+        "country": "RU",
+        "server": "ddos-guard",
+        "ip": "176.57.64.85",
+        "apexDomainAgeDays": 2847,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Bonus chase",
+        "url": "https://bonuschase.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 83,
+        "domainAgeDays": 2847,
+        "tlsValidFrom": "2026-03-10T14:46:35.000Z",
+        "domain": "bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "asnname": "DDOS-GUARD DDOS-GUARD LTD, RU",
+        "asn": "AS57724",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019e83c5-d3fd-707b-84b3-92c7dc39e0b4",
+      "_score": null,
+      "sort": [
+        1780327247928,
+        "019e83c5-d3fd-707b-84b3-92c7dc39e0b4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019e83c5-d3fd-707b-84b3-92c7dc39e0b4/",
+      "screenshot": "https://urlscan.io/screenshots/019e83c5-d3fd-707b-84b3-92c7dc39e0b4.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "bonuschase.com"
+        },
+        "page": {
+          "url": "bonuschase.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "www.bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "time": "2026-05-21T21:20:36.044Z",
+        "source": "certstream-suspicious",
+        "uuid": "019e4c69-4060-71b8-868c-c02fa90ac19c",
+        "url": "https://www.bonuschase.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 4,
+        "dataLength": 2850676,
+        "encodedDataLength": 1465702,
+        "requests": 82
+      },
+      "page": {
+        "country": "RU",
+        "server": "ddos-guard",
+        "ip": "176.57.64.85",
+        "apexDomainAgeDays": 2837,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Bonus chase",
+        "url": "https://www.bonuschase.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 83,
+        "domainAgeDays": 573,
+        "tlsValidFrom": "2026-02-27T20:38:51.000Z",
+        "domain": "www.bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "asnname": "DDOS-GUARD DDOS-GUARD LTD, RU",
+        "asn": "AS57724",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019e4c69-4060-71b8-868c-c02fa90ac19c",
+      "_score": null,
+      "sort": [
+        1779398436044,
+        "019e4c69-4060-71b8-868c-c02fa90ac19c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019e4c69-4060-71b8-868c-c02fa90ac19c/",
+      "screenshot": "https://urlscan.io/screenshots/019e4c69-4060-71b8-868c-c02fa90ac19c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "bonuschase.com"
+        },
+        "page": {
+          "url": "bonuschase.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "time": "2026-03-10T15:47:03.231Z",
+        "source": "certstream-suspicious",
+        "uuid": "019cd86e-019e-7769-b81d-0cc52971644d",
+        "url": "https://bonuschase.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 4,
+        "dataLength": 3846691,
+        "encodedDataLength": 2069592,
+        "requests": 79
+      },
+      "page": {
+        "country": "RU",
+        "server": "ddos-guard",
+        "ip": "176.57.64.85",
+        "apexDomainAgeDays": 2764,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Bonus chase",
+        "url": "https://bonuschase.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 83,
+        "domainAgeDays": 2764,
+        "tlsValidFrom": "2025-12-17T15:43:51.000Z",
+        "domain": "bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "asnname": "DDOS-GUARD DDOS-GUARD LTD, RU",
+        "asn": "AS57724",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019cd86e-019e-7769-b81d-0cc52971644d",
+      "_score": null,
+      "sort": [
+        1773157623231,
+        "019cd86e-019e-7769-b81d-0cc52971644d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019cd86e-019e-7769-b81d-0cc52971644d/",
+      "screenshot": "https://urlscan.io/screenshots/019cd86e-019e-7769-b81d-0cc52971644d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "bonuschase.com"
+        },
+        "page": {
+          "url": "bonuschase.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "time": "2025-12-17T16:44:06.081Z",
+        "source": "certstream-suspicious",
+        "uuid": "019b2d32-6840-777f-b80b-9dca03c4fd5d",
+        "url": "https://bonuschase.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 4,
+        "dataLength": 3772094,
+        "encodedDataLength": 2059609,
+        "requests": 77
+      },
+      "page": {
+        "country": "RU",
+        "server": "ddos-guard",
+        "ip": "176.57.64.85",
+        "apexDomainAgeDays": 2682,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Bonus chase",
+        "url": "https://bonuschase.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 83,
+        "domainAgeDays": 2682,
+        "tlsValidFrom": "2025-09-25T16:39:47.000Z",
+        "domain": "bonuschase.com",
+        "apexDomain": "bonuschase.com",
+        "asnname": "DDOS-GUARD DDOS-GUARD LTD, RU",
+        "asn": "AS57724",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019b2d32-6840-777f-b80b-9dca03c4fd5d",
+      "_score": null,
+      "sort": [
+        1765989846081,
+        "019b2d32-6840-777f-b80b-9dca03c4fd5d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019b2d32-6840-777f-b80b-9dca03c4fd5d/",
+      "screenshot": "https://urlscan.io/screenshots/019b2d32-6840-777f-b80b-9dca03c4fd5d.png"
+    }
+  ],
+  "total": 4,
+  "took": 4444,
+  "has_more": false,
+  "search_date_limit_days": 365
+}

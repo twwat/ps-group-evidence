@@ -1,0 +1,29 @@
+loonervideo.com vs a made-up name on every group address, 2026-12-03
+88.80.24.244 loonervideo.com:443 -> 200  612B sha=38ffd4972a title=Welcome to nginx!
+88.80.24.244 loonervideo.com:80 -> 301 https://kaotic.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.244 x-made-up-name.test:443 -> 200  612B sha=38ffd4972a title=Welcome to nginx!
+88.80.24.244 x-made-up-name.test:80 -> 301 https://kaotic.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.245 loonervideo.com:443 -> 301 https://crazyshit.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.245 loonervideo.com:80 -> 301 https://crazyshit.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.245 x-made-up-name.test:443 -> 301 https://crazyshit.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.245 x-made-up-name.test:80 -> 301 https://crazyshit.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.246 loonervideo.com:443 -> 301 http://loonervideo.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.246 loonervideo.com:80 -> 301 http://www.babeforums.org/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.246 x-made-up-name.test:443 -> 301 http://x-made-up-name.test/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.246 x-made-up-name.test:80 -> 301 http://www.babeforums.org/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.247 loonervideo.com:443 -> 502  1146B sha=4d69a08623 title=Technical Difficulties
+88.80.24.247 loonervideo.com:80 -> 404  146B sha=55f7d9e99b title=404 Not Found
+88.80.24.247 x-made-up-name.test:443 -> 502  1146B sha=4d69a08623 title=Technical Difficulties
+88.80.24.247 x-made-up-name.test:80 -> 404  146B sha=55f7d9e99b title=404 Not Found
+88.80.24.248 loonervideo.com:443 -> 301 https://imagebam.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.248 loonervideo.com:80 -> 301 https://imagebam.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.248 x-made-up-name.test:443 -> 301 https://imagebam.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.248 x-made-up-name.test:80 -> 301 https://imagebam.com/ 162B sha=9e17cb15dd title=301 Moved Permanently
+88.80.24.249 loonervideo.com:443 -> 403  146B sha=32f2fa940d title=403 Forbidden
+88.80.24.249 loonervideo.com:80 -> 404  146B sha=55f7d9e99b title=404 Not Found
+88.80.24.249 x-made-up-name.test:443 -> 403  146B sha=32f2fa940d title=403 Forbidden
+88.80.24.249 x-made-up-name.test:80 -> 404  146B sha=55f7d9e99b title=404 Not Found
+88.80.24.250 loonervideo.com:443 -> 302 https://motherless.xxx/ 138B sha=753e0dd54f title=302 Found
+88.80.24.250 loonervideo.com:80 -> 302 https://motherless.xxx/ 138B sha=753e0dd54f title=302 Found
+88.80.24.250 x-made-up-name.test:443 -> 302 https://motherless.xxx/ 138B sha=753e0dd54f title=302 Found
+88.80.24.250 x-made-up-name.test:80 -> 302 https://motherless.xxx/ 138B sha=753e0dd54f title=302 Found

@@ -1,0 +1,1052 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "kaotic.com"
+        },
+        "page": {
+          "url": "kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-06-13T06:55:28.762Z",
+        "uuid": "019ebfc3-7650-7159-94cd-7f54431e712a",
+        "url": "https://kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 0,
+        "dataLength": 191702,
+        "encodedDataLength": 183787,
+        "requests": 2
+      },
+      "page": {
+        "domainAgeDays": 3996,
+        "domain": "kaotic.com",
+        "apexDomainAgeDays": 3996,
+        "apexDomain": "kaotic.com",
+        "title": "kaotic.com",
+        "url": "https://kaotic.com/"
+      },
+      "labels": [],
+      "_id": "019ebfc3-7650-7159-94cd-7f54431e712a",
+      "_score": null,
+      "sort": [
+        1781333728762,
+        "019ebfc3-7650-7159-94cd-7f54431e712a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019ebfc3-7650-7159-94cd-7f54431e712a/",
+      "screenshot": "https://urlscan.io/screenshots/019ebfc3-7650-7159-94cd-7f54431e712a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "adsmediabox.com/ads.js"
+        },
+        "page": {
+          "url": "adsmediabox.com/ads.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "adsmediabox.com",
+        "apexDomain": "adsmediabox.com",
+        "time": "2026-04-18T10:10:23.619Z",
+        "uuid": "019da011-d72a-7065-ad89-2f7a5661d49b",
+        "url": "https://adsmediabox.com/ads.js?z=231&ad_height=300"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 696,
+        "encodedDataLength": 764,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx/1.16.1",
+        "ip": "185.107.68.57",
+        "apexDomainAgeDays": 2978,
+        "language": "en",
+        "mimeType": "application/javascript",
+        "url": "https://adsmediabox.com/ads.js?z=231&ad_height=300",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 2978,
+        "tlsValidFrom": "2026-03-21T10:05:02.000Z",
+        "domain": "adsmediabox.com",
+        "umbrellaRank": 162707,
+        "apexDomain": "adsmediabox.com",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019da011-d72a-7065-ad89-2f7a5661d49b",
+      "_score": null,
+      "sort": [
+        1776507023619,
+        "019da011-d72a-7065-ad89-2f7a5661d49b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019da011-d72a-7065-ad89-2f7a5661d49b/",
+      "screenshot": "https://urlscan.io/screenshots/019da011-d72a-7065-ad89-2f7a5661d49b.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdns2.kaotic.com"
+        },
+        "page": {
+          "url": "cdns2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-04-12T23:06:42.813Z",
+        "uuid": "019d83f2-6d6d-711f-abcf-ecdd2b8a50a3",
+        "url": "http://cdns2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 42,
+        "encodedDataLength": 235,
+        "requests": 2
+      },
+      "page": {
+        "country": "GB",
+        "server": "nginx/1.20.1",
+        "redirected": "https-only",
+        "ip": "185.185.15.2",
+        "apexDomainAgeDays": 3935,
+        "language": "en",
+        "mimeType": "text/plain",
+        "url": "https://cdns2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 25,
+        "domainAgeDays": 977,
+        "tlsValidFrom": "2026-03-18T02:33:46.000Z",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R12",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "019d83f2-6d6d-711f-abcf-ecdd2b8a50a3",
+      "_score": null,
+      "sort": [
+        1776035202813,
+        "019d83f2-6d6d-711f-abcf-ecdd2b8a50a3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d83f2-6d6d-711f-abcf-ecdd2b8a50a3/",
+      "screenshot": "https://urlscan.io/screenshots/019d83f2-6d6d-711f-abcf-ecdd2b8a50a3.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdn2.kaotic.com"
+        },
+        "page": {
+          "url": "cdn2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-04-12T23:05:18.542Z",
+        "uuid": "019d83f1-2642-77ac-b5b4-93b16b6d7327",
+        "url": "http://cdn2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 70,
+        "encodedDataLength": 1211,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx/1.26.0",
+        "redirected": "https-only",
+        "ip": "2a02:b48:8300::1",
+        "apexDomainAgeDays": 3935,
+        "mimeType": "text/html",
+        "url": "https://cdn2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 55,
+        "domainAgeDays": 977,
+        "tlsValidFrom": "2026-02-16T03:32:44.000Z",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d83f1-2642-77ac-b5b4-93b16b6d7327",
+      "_score": null,
+      "sort": [
+        1776035118542,
+        "019d83f1-2642-77ac-b5b4-93b16b6d7327"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d83f1-2642-77ac-b5b4-93b16b6d7327/",
+      "screenshot": "https://urlscan.io/screenshots/019d83f1-2642-77ac-b5b4-93b16b6d7327.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-04-09T03:15:07.683Z",
+        "uuid": "019d703c-6e25-76b1-9991-c56dc6ef299a",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129190,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3219,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 758,
+        "tlsValidFrom": "2026-04-08T13:15:38.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d703c-6e25-76b1-9991-c56dc6ef299a",
+      "_score": null,
+      "sort": [
+        1775704507683,
+        "019d703c-6e25-76b1-9991-c56dc6ef299a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d703c-6e25-76b1-9991-c56dc6ef299a/",
+      "screenshot": "https://urlscan.io/screenshots/019d703c-6e25-76b1-9991-c56dc6ef299a.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdns2.kaotic.com"
+        },
+        "page": {
+          "url": "cdns2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-04-03T22:18:25.779Z",
+        "uuid": "019d556c-fd18-7121-8cdc-5ec0e55d194d",
+        "url": "http://cdns2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 42,
+        "encodedDataLength": 235,
+        "requests": 2
+      },
+      "page": {
+        "country": "GB",
+        "server": "nginx/1.20.1",
+        "redirected": "https-only",
+        "ip": "185.185.15.2",
+        "apexDomainAgeDays": 3926,
+        "language": "en",
+        "mimeType": "text/plain",
+        "url": "https://cdns2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 16,
+        "domainAgeDays": 968,
+        "tlsValidFrom": "2026-03-18T02:33:46.000Z",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R12",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "019d556c-fd18-7121-8cdc-5ec0e55d194d",
+      "_score": null,
+      "sort": [
+        1775254705779,
+        "019d556c-fd18-7121-8cdc-5ec0e55d194d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d556c-fd18-7121-8cdc-5ec0e55d194d/",
+      "screenshot": "https://urlscan.io/screenshots/019d556c-fd18-7121-8cdc-5ec0e55d194d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdn2.kaotic.com"
+        },
+        "page": {
+          "url": "cdn2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-04-03T11:41:38.913Z",
+        "uuid": "019d5326-0096-744d-a2d6-a4e31e97c032",
+        "url": "http://cdn2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 70,
+        "encodedDataLength": 1212,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0",
+        "redirected": "https-only",
+        "ip": "45.133.44.1",
+        "apexDomainAgeDays": 3925,
+        "mimeType": "text/html",
+        "url": "https://cdn2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 46,
+        "domainAgeDays": 968,
+        "tlsValidFrom": "2026-02-16T03:32:44.000Z",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d5326-0096-744d-a2d6-a4e31e97c032",
+      "_score": null,
+      "sort": [
+        1775216498913,
+        "019d5326-0096-744d-a2d6-a4e31e97c032"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d5326-0096-744d-a2d6-a4e31e97c032/",
+      "screenshot": "https://urlscan.io/screenshots/019d5326-0096-744d-a2d6-a4e31e97c032.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdn2.kaotic.com"
+        },
+        "page": {
+          "url": "cdn2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-04-01T19:35:43.184Z",
+        "uuid": "019d4a8b-526d-778e-a993-e86fbcdf9d72",
+        "url": "http://cdn2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 70,
+        "encodedDataLength": 1213,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.26.0",
+        "redirected": "https-only",
+        "ip": "45.133.44.2",
+        "apexDomainAgeDays": 3924,
+        "mimeType": "text/html",
+        "url": "https://cdn2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 44,
+        "domainAgeDays": 966,
+        "tlsValidFrom": "2026-02-16T03:32:44.000Z",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d4a8b-526d-778e-a993-e86fbcdf9d72",
+      "_score": null,
+      "sort": [
+        1775072143184,
+        "019d4a8b-526d-778e-a993-e86fbcdf9d72"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d4a8b-526d-778e-a993-e86fbcdf9d72/",
+      "screenshot": "https://urlscan.io/screenshots/019d4a8b-526d-778e-a993-e86fbcdf9d72.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-22T10:59:27.916Z",
+        "uuid": "019d1533-1359-755e-8bbc-ec439da5bd8c",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129190,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3202,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 740,
+        "tlsValidFrom": "2026-03-20T12:48:07.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d1533-1359-755e-8bbc-ec439da5bd8c",
+      "_score": null,
+      "sort": [
+        1774177167916,
+        "019d1533-1359-755e-8bbc-ec439da5bd8c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d1533-1359-755e-8bbc-ec439da5bd8c/",
+      "screenshot": "https://urlscan.io/screenshots/019d1533-1359-755e-8bbc-ec439da5bd8c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-20T09:35:09.389Z",
+        "uuid": "019d0a99-2b78-710a-8f41-d91cc1f6920f",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129187,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3200,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 738,
+        "tlsValidFrom": "2026-03-18T11:43:51.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d0a99-2b78-710a-8f41-d91cc1f6920f",
+      "_score": null,
+      "sort": [
+        1773999309389,
+        "019d0a99-2b78-710a-8f41-d91cc1f6920f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d0a99-2b78-710a-8f41-d91cc1f6920f/",
+      "screenshot": "https://urlscan.io/screenshots/019d0a99-2b78-710a-8f41-d91cc1f6920f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-19T13:00:48.030Z",
+        "uuid": "019d062f-12f4-74d6-8e8f-5ef8bfde911a",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129192,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3199,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 738,
+        "tlsValidFrom": "2026-03-18T11:43:51.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d062f-12f4-74d6-8e8f-5ef8bfde911a",
+      "_score": null,
+      "sort": [
+        1773925248030,
+        "019d062f-12f4-74d6-8e8f-5ef8bfde911a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d062f-12f4-74d6-8e8f-5ef8bfde911a/",
+      "screenshot": "https://urlscan.io/screenshots/019d062f-12f4-74d6-8e8f-5ef8bfde911a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-19T11:50:07.261Z",
+        "uuid": "019d05ee-5f4f-70a9-aadc-8caac5bd68f9",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129194,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3199,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 737,
+        "tlsValidFrom": "2026-03-18T11:43:51.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d05ee-5f4f-70a9-aadc-8caac5bd68f9",
+      "_score": null,
+      "sort": [
+        1773921007261,
+        "019d05ee-5f4f-70a9-aadc-8caac5bd68f9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d05ee-5f4f-70a9-aadc-8caac5bd68f9/",
+      "screenshot": "https://urlscan.io/screenshots/019d05ee-5f4f-70a9-aadc-8caac5bd68f9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-12T18:03:43.175Z",
+        "uuid": "019ce337-e5e6-730e-b343-dd22c5bafa1b",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129191,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3192,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 731,
+        "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019ce337-e5e6-730e-b343-dd22c5bafa1b",
+      "_score": null,
+      "sort": [
+        1773338623175,
+        "019ce337-e5e6-730e-b343-dd22c5bafa1b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019ce337-e5e6-730e-b343-dd22c5bafa1b/",
+      "screenshot": "https://urlscan.io/screenshots/019ce337-e5e6-730e-b343-dd22c5bafa1b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-12T08:19:20.890Z",
+        "uuid": "019ce120-e081-7572-827f-8629e0bcb811",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129193,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3191,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 730,
+        "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019ce120-e081-7572-827f-8629e0bcb811",
+      "_score": null,
+      "sort": [
+        1773303560890,
+        "019ce120-e081-7572-827f-8629e0bcb811"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019ce120-e081-7572-827f-8629e0bcb811/",
+      "screenshot": "https://urlscan.io/screenshots/019ce120-e081-7572-827f-8629e0bcb811.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-11T13:26:38.136Z",
+        "uuid": "019cdd13-db38-748c-a1cc-3bfe37acd35d",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129195,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3191,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 730,
+        "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019cdd13-db38-748c-a1cc-3bfe37acd35d",
+      "_score": null,
+      "sort": [
+        1773235598136,
+        "019cdd13-db38-748c-a1cc-3bfe37acd35d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019cdd13-db38-748c-a1cc-3bfe37acd35d/",
+      "screenshot": "https://urlscan.io/screenshots/019cdd13-db38-748c-a1cc-3bfe37acd35d.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdn2.kaotic.com"
+        },
+        "page": {
+          "url": "cdn2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-02-05T23:48:17.284Z",
+        "uuid": "019c3034-c559-7508-b0cf-66f05f523165",
+        "url": "http://cdn2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 70,
+        "encodedDataLength": 1211,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0",
+        "redirected": "https-only",
+        "ip": "45.133.44.1",
+        "apexDomainAgeDays": 3869,
+        "mimeType": "text/html",
+        "url": "https://cdn2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 49,
+        "domainAgeDays": 911,
+        "tlsValidFrom": "2025-12-18T03:32:20.000Z",
+        "domain": "cdn2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019c3034-c559-7508-b0cf-66f05f523165",
+      "_score": null,
+      "sort": [
+        1770335297284,
+        "019c3034-c559-7508-b0cf-66f05f523165"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019c3034-c559-7508-b0cf-66f05f523165/",
+      "screenshot": "https://urlscan.io/screenshots/019c3034-c559-7508-b0cf-66f05f523165.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdns2.kaotic.com"
+        },
+        "page": {
+          "url": "cdns2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-02-01T23:48:05.028Z",
+        "uuid": "019c1b9b-244f-71f8-b752-8e90c20df68a",
+        "url": "http://cdns2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 42,
+        "encodedDataLength": 235,
+        "requests": 2
+      },
+      "page": {
+        "country": "GB",
+        "server": "nginx/1.20.1",
+        "redirected": "https-only",
+        "ip": "185.185.15.2",
+        "apexDomainAgeDays": 3865,
+        "language": "en",
+        "mimeType": "text/plain",
+        "url": "https://cdns2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "domainAgeDays": 907,
+        "tlsValidFrom": "2026-01-17T02:33:44.000Z",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R13",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "019c1b9b-244f-71f8-b752-8e90c20df68a",
+      "_score": null,
+      "sort": [
+        1769989685028,
+        "019c1b9b-244f-71f8-b752-8e90c20df68a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019c1b9b-244f-71f8-b752-8e90c20df68a/",
+      "screenshot": "https://urlscan.io/screenshots/019c1b9b-244f-71f8-b752-8e90c20df68a.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "cdns2.kaotic.com"
+        },
+        "page": {
+          "url": "cdns2.kaotic.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "time": "2026-01-28T21:12:31.800Z",
+        "uuid": "019c0673-4dfd-7341-b273-2b6f588321d0",
+        "url": "http://cdns2.kaotic.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 42,
+        "encodedDataLength": 235,
+        "requests": 2
+      },
+      "page": {
+        "country": "GB",
+        "server": "nginx/1.20.1",
+        "redirected": "https-only",
+        "ip": "185.185.15.2",
+        "apexDomainAgeDays": 3861,
+        "language": "en",
+        "mimeType": "text/plain",
+        "url": "https://cdns2.kaotic.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "domainAgeDays": 903,
+        "tlsValidFrom": "2026-01-17T02:33:44.000Z",
+        "domain": "cdns2.kaotic.com",
+        "apexDomain": "kaotic.com",
+        "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+        "asn": "AS39572",
+        "tlsIssuer": "R13",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "019c0673-4dfd-7341-b273-2b6f588321d0",
+      "_score": null,
+      "sort": [
+        1769634751800,
+        "019c0673-4dfd-7341-b273-2b6f588321d0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019c0673-4dfd-7341-b273-2b6f588321d0/",
+      "screenshot": "https://urlscan.io/screenshots/019c0673-4dfd-7341-b273-2b6f588321d0.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "fritchy.com/threads/milena-d-sunna.317189/page-7"
+        },
+        "page": {
+          "url": "fritchy.com/threads/milena-d-sunna.317189/page-7"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.fritchy.com",
+        "apexDomain": "fritchy.com",
+        "time": "2025-12-04T03:09:34.244Z",
+        "uuid": "019ae756-0536-7297-95b1-bd58befe6885",
+        "url": "http://www.fritchy.com/threads/milena-d-sunna.317189/page-7"
+      },
+      "stats": {
+        "uniqIPs": 33,
+        "uniqCountries": 9,
+        "dataLength": 17286885,
+        "encodedDataLength": 6575803,
+        "requests": 314
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "ip": "185.107.58.2",
+        "apexDomainAgeDays": 2581,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Milena D / Sunna | Page 7 | Fritchy",
+        "url": "http://www.fritchy.com/threads/milena-d-sunna.317189/page-7",
+        "domainAgeDays": 2893,
+        "domain": "www.fritchy.com",
+        "apexDomain": "fritchy.com",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019ae756-0536-7297-95b1-bd58befe6885",
+      "_score": null,
+      "sort": [
+        1764817774244,
+        "019ae756-0536-7297-95b1-bd58befe6885"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019ae756-0536-7297-95b1-bd58befe6885/",
+      "screenshot": "https://urlscan.io/screenshots/019ae756-0536-7297-95b1-bd58befe6885.png"
+    }
+  ],
+  "total": 19,
+  "took": 22,
+  "has_more": false,
+  "search_date_limit_days": 365
+}

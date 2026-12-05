@@ -1,0 +1,10 @@
+https://<forum>/ asked at 88.80.24.246, certificate verified against the system's trusted roots, 2026-12-03
+planetsuzy.org: https -> 301 http://planetsuzy.org/ | valid for planetsuzy.org until Jan 14 06:35:33 2027 GMT, issuer Let's Encrypt
+vintage-erotica-forum.com: https -> 301 http://vintage-erotica-forum.com/ | valid for vintage-erotica-forum.com until Jan 16 10:41:10 2027 GMT, issuer Let's Encrypt
+fritchy.com: https -> 301 http://fritchy.com/ | valid for fritchy.com until Jan 21 21:15:58 2027 GMT, issuer Let's Encrypt
+nudecelebforum.com: https -> 301 http://nudecelebforum.com/ | valid for nudecelebforum.com until Jan 21 21:19:20 2027 GMT, issuer Let's Encrypt
+topboard.org: https -> 301 http://topboard.org/ | valid for topboard.org until Jan 21 21:19:58 2027 GMT, issuer Let's Encrypt
+babeforums.org: https -> 301 http://babeforums.org/ | valid for babeforums.org until Jan 17 18:13:08 2027 GMT, issuer Let's Encrypt
+gayheaven.org: https -> 301 http://gayheaven.org/ | valid for gayheaven.org until Jan 21 21:16:37 2027 GMT, issuer Let's Encrypt
+doolls.org: https -> 301 http://doolls.org/ | valid for doolls.org until Jan 21 21:15:19 2027 GMT, issuer Let's Encrypt
+vamateur.com: https -> 301 http://vamateur.com/ | valid for vamateur.com until Jan 22 06:56:56 2027 GMT, issuer Let's Encrypt

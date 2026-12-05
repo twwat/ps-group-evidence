@@ -1,0 +1,1459 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {
+      "inverse-attribute": [
+        {
+          "value": "mnt-by"
+        }
+      ]
+    },
+    "type-filters": {
+      "type-filter": [
+        {
+          "id": "aut-num"
+        }
+      ]
+    },
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "MNT-SITAB"
+        }
+      ]
+    },
+    "sources": {}
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS205966"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS205966"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS205966"
+            },
+            {
+              "name": "as-name",
+              "value": "CLEARMINDS"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-CA2694-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-CA2694-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "sponsoring-org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "name": "import",
+              "value": "from AS33837 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS33837 announce AS205966"
+            },
+            {
+              "name": "import",
+              "value": "from as50989 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to as50989 announce AS205966"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/MFCI1-RIPE"
+              },
+              "name": "admin-c",
+              "value": "MFCI1-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/MFCI1-RIPE"
+              },
+              "name": "tech-c",
+              "value": "MFCI1-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/CLEARMINDS-MNT"
+              },
+              "name": "mnt-by",
+              "value": "CLEARMINDS-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-07-31T11:32:01Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-07-31T11:32:01Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS33837"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS33837"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS33837"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/AR78209-RIPE"
+              },
+              "name": "abuse-c",
+              "value": "AR78209-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "as-name",
+              "value": "PRQ-AS"
+            },
+            {
+              "name": "descr",
+              "value": "PRQ VPN Network"
+            },
+            {
+              "name": "import",
+              "value": "from AS50989 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS50989 announce AS-PRQ"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "admin-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "tech-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2004-08-12T09:41:12Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-05-04T01:14:43Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS39889"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS39889"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS39889"
+            },
+            {
+              "name": "as-name",
+              "value": "DCS-Networks-AS"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "name": "import",
+              "value": "from AS50989 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS50989 announce AS-I2B"
+            },
+            {
+              "name": "import",
+              "value": "from AS3399 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS3399 announce AS-I2B"
+            },
+            {
+              "name": "import-via",
+              "value": "AS6777 from AS-ANY accept ANY"
+            },
+            {
+              "name": "export-via",
+              "value": "AS6777 to AS-ANY announce AS-I2B"
+            },
+            {
+              "name": "remarks",
+              "value": "-----------------------------------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "ABUSE related questions should be mailed to abuse@dcs.net"
+            },
+            {
+              "name": "remarks",
+              "value": "Other questions may be directed to noc@dcs.net"
+            },
+            {
+              "name": "remarks",
+              "value": "For peering-requests mail peering@dcs.net"
+            },
+            {
+              "name": "remarks",
+              "value": "-----------------------------------------------------------"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "admin-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "tech-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2006-05-10T13:22:20Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-09-23T22:39:26Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS48116"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS48116"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS48116"
+            },
+            {
+              "name": "as-name",
+              "value": "highsec-as"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "name": "import",
+              "value": "from AS16150 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS16150 announce AS48116"
+            },
+            {
+              "name": "import",
+              "value": "from AS39889 accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS50989 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS39889 announce AS48116"
+            },
+            {
+              "name": "export",
+              "value": "to AS50989 announce AS48116"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "admin-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "tech-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-10-19T13:09:23Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-04-10T11:07:14Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS50683"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS50683"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS50683"
+            },
+            {
+              "name": "as-name",
+              "value": "SITABINFRA-GLOBAL-AS"
+            },
+            {
+              "name": "descr",
+              "value": "100TB.se AS"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "admin-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/FH939"
+              },
+              "name": "tech-c",
+              "value": "FH939",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2010-03-09T12:13:27Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2023-02-09T18:15:17Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS50989"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS50989"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS50989"
+            },
+            {
+              "name": "as-name",
+              "value": "DCS-Networks-AS"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-SI48-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-SI48-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "name": "import",
+              "value": "from AS6939 192.121.80.162 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS6939 192.121.80.162 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS6939 192.121.80.162 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS8896 192.121.80.170 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS8896 192.121.80.170 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS8896 192.121.80.170 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS12552 192.121.80.169 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS12552 192.121.80.169 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS12552 192.121.80.169 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS13214 192.121.80.157 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS13214 192.121.80.157 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS13214 192.121.80.157 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS16186 192.121.80.172 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS16186 192.121.80.172 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS16186 192.121.80.172 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS25146 192.121.80.187 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS25146 192.121.80.187 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS25146 192.121.80.187 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS28908 192.121.80.176 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS28908 192.121.80.176 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS28908 192.121.80.176 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS31432 192.121.80.160 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS31432 192.121.80.160 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS31432 192.121.80.160 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS31432 192.121.80.163 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS31432 192.121.80.163 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS31432 192.121.80.163 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS33837 178.16.212.2 at 178.16.212.1 action pref = 120; accept AS-PRQ"
+            },
+            {
+              "name": "import",
+              "value": "from AS43893 192.121.80.154 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43893 192.121.80.154 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43893 192.121.80.154 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43893 192.121.80.161 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43893 192.121.80.161 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43893 192.121.80.161 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43948 192.121.80.182 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43948 192.121.80.182 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43948 192.121.80.182 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43948 192.121.80.183 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43948 192.121.80.183 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43948 192.121.80.183 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS44581 192.121.80.148 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS44581 192.121.80.148 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS44581 192.121.80.148 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS50986 192.121.80.177 at 192.121.80.178 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS50986 192.121.80.177 at 192.121.80.185 action pref = 120; accept ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS50986 192.121.80.177 at 192.121.80.186 action pref = 120; accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS6939 192.121.80.162 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS6939 192.121.80.162 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS6939 192.121.80.162 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS8896 192.121.80.170 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS8896 192.121.80.170 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS8896 192.121.80.170 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS12552 192.121.80.169 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS12552 192.121.80.169 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS12552 192.121.80.169 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS13214 192.121.80.157 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS13214 192.121.80.157 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS13214 192.121.80.157 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS16186 192.121.80.172 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS16186 192.121.80.172 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS16186 192.121.80.172 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS25146 192.121.80.187 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS25146 192.121.80.187 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS25146 192.121.80.187 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS28908 192.121.80.176 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS28908 192.121.80.176 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS28908 192.121.80.176 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS31432 192.121.80.160 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS31432 192.121.80.160 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS31432 192.121.80.160 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS31432 192.121.80.163 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS31432 192.121.80.163 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS31432 192.121.80.163 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS33837 178.16.212.2 at 178.16.212.1 announce ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS43893 192.121.80.154 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43893 192.121.80.154 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43893 192.121.80.154 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43893 192.121.80.161 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43893 192.121.80.161 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43893 192.121.80.161 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43948 192.121.80.182 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43948 192.121.80.182 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43948 192.121.80.182 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43948 192.121.80.183 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43948 192.121.80.183 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS43948 192.121.80.183 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS44581 192.121.80.148 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS44581 192.121.80.148 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS44581 192.121.80.148 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS50986 192.121.80.177 at 192.121.80.178 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS50986 192.121.80.177 at 192.121.80.185 announce AS-I2B"
+            },
+            {
+              "name": "export",
+              "value": "to AS50986 192.121.80.177 at 192.121.80.186 announce AS-I2B"
+            },
+            {
+              "name": "import",
+              "value": "from AS42708 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS42708 announce ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS43853 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS43853 announce ANY"
+            },
+            {
+              "name": "import",
+              "value": "from AS197430 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS197430 announce ANY"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS6939 2001:7F8:3E:0:A500:0:6939:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS6939 2001:7F8:3E:0:A500:0:6939:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS6939 2001:7F8:3E:0:A500:0:6939:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS12552 2001:7F8:3E:0:A500:1:2552:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS12552 2001:7F8:3E:0:A500:1:2552:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS12552 2001:7F8:3E:0:A500:1:2552:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS13214 2001:7F8:3E:0:A500:1:3214:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS13214 2001:7F8:3E:0:A500:1:3214:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS13214 2001:7F8:3E:0:A500:1:3214:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS16186 2001:7F8:3E:0:A500:1:6186:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS16186 2001:7F8:3E:0:A500:1:6186:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS16186 2001:7F8:3E:0:A500:1:6186:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS25146 2001:7F8:3E:0:A500:2:5146:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS25146 2001:7F8:3E:0:A500:2:5146:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS25146 2001:7F8:3E:0:A500:2:5146:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS33837 2A00:1C20::46:8:2:12 at 2A00:1C20::46:8:2:11 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43853 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS197430 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43893 2001:7F8:3E:0:A500:4:3893:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43893 2001:7F8:3E:0:A500:4:3893:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43893 2001:7F8:3E:0:A500:4:3893:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43893 2001:7F8:3E:0:A500:4:3893:2 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43893 2001:7F8:3E:0:A500:4:3893:2 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43893 2001:7F8:3E:0:A500:4:3893:2 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43948 2001:7F8:3E:0:A500:4:3948:1 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43948 2001:7F8:3E:0:A500:4:3948:1 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43948 2001:7F8:3E:0:A500:4:3948:1 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43948 2001:7F8:3E:0:A500:4:3948:2 at 2001:7F8:3E::A500:5:989:1 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43948 2001:7F8:3E:0:A500:4:3948:2 at 2001:7F8:3E::A500:5:989:2 accept ANY;"
+            },
+            {
+              "name": "mp-import",
+              "value": "afi ipv6.unicast from AS43948 2001:7F8:3E:0:A500:4:3948:2 at 2001:7F8:3E::A500:5:989:3 accept ANY;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS6939 2001:7F8:3E:0:A500:0:6939:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS6939 2001:7F8:3E:0:A500:0:6939:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS6939 2001:7F8:3E:0:A500:0:6939:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS12552 2001:7F8:3E:0:A500:1:2552:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS12552 2001:7F8:3E:0:A500:1:2552:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS12552 2001:7F8:3E:0:A500:1:2552:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS13214 2001:7F8:3E:0:A500:1:3214:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS13214 2001:7F8:3E:0:A500:1:3214:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS13214 2001:7F8:3E:0:A500:1:3214:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS16186 2001:7F8:3E:0:A500:1:6186:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS16186 2001:7F8:3E:0:A500:1:6186:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS16186 2001:7F8:3E:0:A500:1:6186:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS25146 2001:7F8:3E:0:A500:2:5146:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS25146 2001:7F8:3E:0:A500:2:5146:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS25146 2001:7F8:3E:0:A500:2:5146:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS33837 2A00:1C20::46:8:2:12 at 2A00:1C20::46:8:2:11 announce ANY;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43853 announce ANY;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS197430 announce ANY;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43893 2001:7F8:3E:0:A500:4:3893:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43893 2001:7F8:3E:0:A500:4:3893:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43893 2001:7F8:3E:0:A500:4:3893:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43893 2001:7F8:3E:0:A500:4:3893:2 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43893 2001:7F8:3E:0:A500:4:3893:2 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43893 2001:7F8:3E:0:A500:4:3893:2 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43948 2001:7F8:3E:0:A500:4:3948:1 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43948 2001:7F8:3E:0:A500:4:3948:1 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43948 2001:7F8:3E:0:A500:4:3948:1 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43948 2001:7F8:3E:0:A500:4:3948:2 at 2001:7F8:3E::A500:5:989:1 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43948 2001:7F8:3E:0:A500:4:3948:2 at 2001:7F8:3E::A500:5:989:2 announce AS-I2B;"
+            },
+            {
+              "name": "mp-export",
+              "value": "afi ipv6.unicast to AS43948 2001:7F8:3E:0:A500:4:3948:2 at 2001:7F8:3E::A500:5:989:3 announce AS-I2B;"
+            },
+            {
+              "name": "remarks",
+              "value": "-----------------------------------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "This AS is present at the following IX points:"
+            },
+            {
+              "name": "remarks",
+              "value": "* STHIX (GE) in Stockholm/Sweden 192.121.80.{178,185,186}, 2001:7F8:3E::A500:5:989:{1,2,3}"
+            },
+            {
+              "name": "remarks",
+              "value": ""
+            },
+            {
+              "name": "remarks",
+              "value": "-----------------------------------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "The following communities is used for customer signalling"
+            },
+            {
+              "name": "remarks",
+              "value": ""
+            },
+            {
+              "name": "remarks",
+              "value": "Pre-defined communities:"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:1 Prepend x1 AS at edges of AS50989 to non-I2B peers"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:2 Prepend x2 AS at edges of AS50989 to non-I2B peers"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:3 Prepend x3 AS at edges of AS50989 to non-I2B peers"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:11 Prepend x1 AS at edges of AS50989 to upstreams"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:22 Prepend x2 AS at edges of AS50989 to upstreams"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:33 Prepend x3 AS at edges of AS50989 to upstreams"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:80 Set Local Pref 80 within AS50989"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:120 Set Local Pref 120 within AS50989"
+            },
+            {
+              "name": "remarks",
+              "value": "50989:20 Announce only to I2B AS'es and I2B customers"
+            },
+            {
+              "name": "remarks",
+              "value": ""
+            },
+            {
+              "name": "remarks",
+              "value": "I2B filters out rfc1918 prefixes, special use prefixes and {0.0.0.0/0}"
+            },
+            {
+              "name": "remarks",
+              "value": "-----------------------------------------------------------"
+            },
+            {
+              "name": "remarks",
+              "value": "ABUSE related questions should be mailed to abuse@dcs.net"
+            },
+            {
+              "name": "remarks",
+              "value": "Other questions may be directed to noc@dcs.net"
+            },
+            {
+              "name": "remarks",
+              "value": "For peering-requests mail peering@dcs.net"
+            },
+            {
+              "name": "remarks",
+              "value": "-----------------------------------------------------------"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "admin-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/IRr7-RIPE"
+              },
+              "name": "tech-c",
+              "value": "IRr7-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SITAB"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SITAB",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2010-05-10T12:29:39Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-05-04T00:59:29Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-FH17-RIPE"
+              },
+              "name": "sponsoring-org",
+              "value": "ORG-FH17-RIPE",
+              "referenced-type": "organisation"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

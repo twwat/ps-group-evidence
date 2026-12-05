@@ -1,0 +1,25 @@
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=UTF-8
+Set-Cookie: gab=1cb2bdfd736947b3bf69f09f2f09b045; path=/; domain=.www.dailymail.com; Secure
+Edge-Cache-Tag: env|prod|article|16327531
+Vary: User-Agent
+Content-Security-Policy-Report-Only: block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly
+X-Robots-Tag: noarchive
+Server-Timing: origin; dur=7
+Server-Timing: edge; dur=119
+Server-Timing: cdn-cache; desc=REVALIDATE
+X-MOL-GEORESP: us
+x-rs-ben-time: Sat, 05 Dec 2026 13-05-42 GMT
+x-rs-time: Sat, 05 Dec 2026 14-12-11 GMT
+X-rs-ops: varnish6-web-a02-fe:6081
+x-rs-ben: cljfe-a3:8181
+x-storage: dmoldarticles
+x-rs-ctime: 1800
+X-Akamai-Transformed: 9 755669 0 pmb=mRUM,3
+Cache-Control: max-age=1
+Date: Sat, 05 Dec 2026 14:12:11 GMT
+Connection: close
+Set-Cookie: bm_s=YAAQTxghF16ZrAKiAQAAIVaMRgbXF9aKZXbLmgv1QGByt/dnpOBFnhpDJjdvi7QWrI/bsIUwaPwFf3/s/yictL7cGiXouprRga6COXWVlG28lIR1PzLHFiRNRMx9NDbuzwMRecnkiYtnzTIh8fVex+SLi4zoxpSnhMy+/xlf03SKQ+POKBrqG26Kc7nwOP2kEcLofuQzaawQOFvKXxJQ48gxzoi4bGc5HWPrG64WNkVszg3QdN9n2v4tnPkMM7tduj81QFonoJlkVMMnFVOz111IaLUo7dQcodyM9Amm7T3uPDm868Ee7KHW/geTKMh30ZszWMRjvH+KeuYhm2nYJ6cAVNgD6JTd77CzvVlhPV2GIhClGfqt+9QhmiFa91P1WcTQtFvKwYIeSUF5+ZZUOz0LqYltuCiaa4OR7d8/mKQQUysmkabSZb8humC4Mpn/7iCqw1sfKCjkSuI5653UwpPm3dB+TiFma27V8Qxp8e0NhY8oysr3bI0MmL/UWIoZ9w3C/hLzRBal9jCfPM5XLB+yfwvTIbYt9yGx4nqGDfCHtkIH4xLSOZj4v+vFSU4Bh83w5m3EDtxwv6aaeAmVZ1lS3Rxz6bHu9aaN7hBKV6w=; Domain=.dailymail.com; Path=/; Expires=Tue, 05 Jan 2027 14:12:11 GMT; Max-Age=2678400; Secure; HttpOnly
+Set-Cookie: bm_so=51B8F528306194891F989479DCF8E3A80A4A5EFE16719217710D7296E7550327~YAAQTxghF1+ZrAKiAQAAIVaMRglCRH0VD8ryQm3mFQx8UFdOaHo2UcsPZcCHvaSJ+z/j2NNwmnABq5jutUYEA+uWG8/pXkqw/3PmEOn9NFOwZaaC+1WJJHKlX1TP7KRXJJi8foD0xJSm8rlfFRBIMU+1YFaVDgAeGYiDzzkkqkZd2ohYWjPnzuSD55bYw9WXZtu37/DM8usUw7rS8tqBxvYqvjeuYYPCxjZ1uPfLwgFpZpBh/KG8lGhxpp5MQ5zTlM1WIF37zdPerBvPLo4HHPtUA3jbMUw0VLhqjOoB6PSGubPotkEbxPzYKKK3KImKGyye0kB2hCAdnaSSVeO2FmcjkHzla9hMFiVxvVbZMpdPrYXqmLtODbRFFcOOkpKYKpBpVIX4SvkABIQd8YECK4ydKZ+QdPJNCI2aMehdnO5FNCGp0MmSDk7oS8rKWPxdEA4ArpP/K4INgjyAmeKlXpXg8Gs5aCVgo+2kRs3d~0; Domain=.dailymail.com; Path=/; Expires=Sun, 06 Dec 2026 14:12:11 GMT; Max-Age=86400; Secure
+Server-Timing: ak_p; desc="1796479931274_388044879_2590855768_12545_16050_0_37_-";dur=1
+

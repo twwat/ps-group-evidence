@@ -1,0 +1,3396 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "397DF2209DF68679E3A57D7110736752",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://www.crazyshit.com/login/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 51684508.434982,
+          "wallTime": 1784552332.399427,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 2072,
+          "dataLength": 3642,
+          "requestId": "397DF2209DF68679E3A57D7110736752",
+          "type": "Document",
+          "response": {
+            "url": "https://www.crazyshit.com/login/",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "cache-control": "no-store, no-cache, must-revalidate",
+              "cf-cache-status": "DYNAMIC",
+              "cf-ray": "a1e223cdf98fde3b-VIE",
+              "content-encoding": "zstd",
+              "content-type": "text/html; charset=UTF-8",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "pragma": "no-cache",
+              "priority": "u=0,i",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EMtWEO9hbE5ioNAtTAutUqA1DTXwqRHq3TR%2B8p8ZWzWaMh0clUgxT84AYMG4SHVtR7%2BYbEkfHxNqdiaft3yhmKA4M2q%2FHNIg8S7tdkPGpGTPfQnVhxEpI2ZJyDffNew4JdO4OA%3D%3D\"}]}",
+              "server": "cloudflare",
+              "server-timing": "cfExtPri",
+              "vary": "accept-encoding"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "104.21.54.19",
+            "remotePort": 443,
+            "encodedDataLength": 672,
+            "timing": {
+              "requestTime": 51684508.435391,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 38.276,
+              "connectStart": 38.365,
+              "connectEnd": 60.845,
+              "sslStart": 38.365,
+              "sslEnd": 60.845,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 60.9,
+              "sendEnd": 60.963,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 180.175,
+              "receiveHeadersEnd": 181.308
+            },
+            "responseTime": 1784552332580.019,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1780185583,
+              "validTo": 1787965001,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1780189184414,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E269B9831DBBF017048122A55309521CFD6DE508C9502D24B0A7B1CFF39963E3022100D0A8C6FD41F28D1816CFF3A1D15F80E220D5FC6E637912206903B17FFF185DC8"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1780189184468,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022045EE52977247DD8E12A0D1CE598089AD5B844850A9509760ED9941FA204985C1022067FFE74B4BFB3D8E6B39D972107012CDDF361843686A588E81C19F388249EAEC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "a7ab359f6ed18c3bc580357627f55361474ea2fcfc2404a1a96ee09bc4df5f4c",
+          "size": 3642,
+          "asn": {
+            "ip": "104.21.54.19",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.21.0.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.2",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 51684508.619878,
+          "wallTime": 1784552332.58436,
+          "initiator": {
+            "type": "parser",
+            "url": "https://www.crazyshit.com/login/",
+            "lineNumber": 19,
+            "columnNumber": 123
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 25596,
+          "dataLength": 141715,
+          "requestId": "606655.2",
+          "type": "Stylesheet",
+          "response": {
+            "url": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cache-control": "max-age=14400",
+              "content-encoding": "zstd",
+              "cf-cache-status": "HIT",
+              "etag": "W/\"696f50ae-22993\"",
+              "age": "3804",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pPiUIdqJNt%2FvgnwpsmInTW%2BYtz6KZtS%2BSdBEBggG%2BJTKZ0X4yDpzymDewPvkktZ9fypTyy8XLkqUxuvDZ73t%2Bj4uJF14TIGJytyMo%2B2Os98P62b00kWXb2fCjRXllzlEnuZlxp7i6Q%3D%3D\"}]}",
+              "cf-ray": "a1e223cf1b465a8c-VIE",
+              "access-control-allow-origin": "*",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "text/css",
+              "last-modified": "Tue, 20 Jan 2026 09:53:50 GMT",
+              "server": "cloudflare"
+            },
+            "mimeType": "text/css",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 3200,
+            "timing": {
+              "requestTime": 51684508.620264,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.07,
+              "dnsEnd": 14.845,
+              "connectStart": 14.91,
+              "connectEnd": 61.398,
+              "sslStart": 33.789,
+              "sslEnd": 61.392,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 61.749,
+              "sendEnd": 61.928,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 92.497,
+              "receiveHeadersEnd": 93.626
+            },
+            "responseTime": 1784552332677.214,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1780185583,
+              "validTo": 1787965001,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1780189184414,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E269B9831DBBF017048122A55309521CFD6DE508C9502D24B0A7B1CFF39963E3022100D0A8C6FD41F28D1816CFF3A1D15F80E220D5FC6E637912206903B17FFF185DC8"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1780189184468,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022045EE52977247DD8E12A0D1CE598089AD5B844850A9509760ED9941FA204985C1022067FFE74B4BFB3D8E6B39D972107012CDDF361843686A588E81C19F388249EAEC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "9a7661f6415b169225527fc39bde315bb5586ec03685edfa0d9443b64fb976e2",
+          "size": 141715,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.crazyshit.com/login/",
+          "host": "www.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.3",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.620037,
+          "wallTime": 1784552332.58449,
+          "initiator": {
+            "type": "parser",
+            "url": "https://www.crazyshit.com/login/",
+            "lineNumber": 20,
+            "columnNumber": 117
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 924,
+          "dataLength": 3296,
+          "requestId": "606655.3",
+          "type": "Stylesheet",
+          "response": {
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "gzip",
+              "x-content-type-options": "nosniff",
+              "expires": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "text/css; charset=utf-8",
+              "vary": "Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site",
+              "last-modified": "Mon, 20 Jul 2026 12:54:20 GMT",
+              "x-frame-options": "SAMEORIGIN",
+              "strict-transport-security": "max-age=31536000",
+              "link": "<https://fonts.gstatic.com>; rel=preconnect; crossorigin",
+              "cache-control": "private, max-age=86400, stale-while-revalidate=604800",
+              "timing-allow-origin": "*",
+              "cross-origin-opener-policy": "same-origin-allow-popups",
+              "cross-origin-resource-policy": "cross-origin",
+              "access-control-allow-origin": "*",
+              "x-xss-protection": "0",
+              "server": "ESF"
+            },
+            "mimeType": "text/css",
+            "charset": "utf-8",
+            "remoteIPAddress": "74.125.29.95",
+            "remotePort": 443,
+            "encodedDataLength": 896,
+            "timing": {
+              "requestTime": 51684508.620496,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.031,
+              "dnsEnd": 6.293,
+              "connectStart": 6.344,
+              "connectEnd": 87.086,
+              "sslStart": 25.156,
+              "sslEnd": 87.082,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 87.139,
+              "sendEnd": 87.192,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 134.749,
+              "receiveHeadersEnd": 135.8
+            },
+            "responseTime": 1784552332719.701,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "upload.video.google.com",
+              "sanList": [
+                "upload.video.google.com",
+                "*.clients.google.com",
+                "*.docs.google.com",
+                "*.drive.google.com",
+                "*.gdata.youtube.com",
+                "*.googleapis.com",
+                "*.photos.google.com",
+                "*.youtube-3rd-party.com",
+                "upload.google.com",
+                "*.upload.google.com",
+                "upload.youtube.com",
+                "*.upload.youtube.com",
+                "uploads.stage.gdata.youtube.com",
+                "bg-call-donation.goog",
+                "bg-call-donation-alpha.goog",
+                "bg-call-donation-canary.goog",
+                "bg-call-donation-dev.goog"
+              ],
+              "issuer": "WR2",
+              "validFrom": 1782722360,
+              "validTo": 1789979959,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1782725961800,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402202E8108717FC09AF8DBD2BD8F1E59E8957FF9ADC66877122858932645D1D1E0AF022054A0EFB1E7F93728919F1C3F5FA78B0498B59253E0C119C3ED4D47D12A417D62"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1782725961771,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100AE84CB29D46A67C76912716EBD14063BAC3ABDC91EFA3CC424B3E5CB056A067402206BF2F505669D9C25F10C462042618897CD64B23511A5057E9BA8D0D11AF0A007"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=31536000"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "e7477e3c2dff2bd3c336170e5c463e3d4aaa13649783595fbaa88e429bafcf9e",
+          "size": 3296,
+          "asn": {
+            "ip": "74.125.29.95",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "74.125.0.0/16"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "74.125.29.95",
+            "ptr": "qg-in-f95.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.crazyshit.com/login/",
+          "host": "www.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.4",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.1.0/css/all.css",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.620077,
+          "wallTime": 1784552332.584531,
+          "initiator": {
+            "type": "parser",
+            "url": "https://www.crazyshit.com/login/",
+            "lineNumber": 21,
+            "columnNumber": 108
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 8716,
+          "dataLength": 45687,
+          "requestId": "606655.4",
+          "type": "Stylesheet",
+          "response": {
+            "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.1.0/css/all.css",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cf-cdnjs-via": "cfworker/r2",
+              "content-encoding": "br",
+              "cf-cache-status": "BYPASS",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iWpu0z9Kp34fCykfO%2BgVxFqsSFL3WYVkb4voF82PJWhrgbxSq8JQpgrkSzPM2F7tDdvLz2Lp8oO6Zv%2BNY7YQdz74uquAeYU6m3gfnl8NhMrOV9dyv5ELrtiiTpn%2FW%2BS17qsBNuR2\"}]}",
+              "x-content-type-options": "nosniff",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "x-cdnjs-cache": "HIT",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "text/css; charset=utf-8",
+              "last-modified": "Mon, 04 May 2020 16:10:07 GMT",
+              "vary": "Accept-Encoding",
+              "priority": "u=0,i=?0",
+              "strict-transport-security": "max-age=15780000",
+              "cache-control": "no-transform, public, s-maxage=30672000, max-age=30672000, immutable",
+              "timing-allow-origin": "*",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.01,\"max_age\":604800}",
+              "cross-origin-resource-policy": "cross-origin",
+              "cf-ray": "a1e223ceedafc22d-VIE",
+              "access-control-allow-origin": "*",
+              "content-length": "8071",
+              "server": "cloudflare"
+            },
+            "mimeType": "text/css",
+            "charset": "utf-8",
+            "remoteIPAddress": "104.17.25.14",
+            "remotePort": 443,
+            "encodedDataLength": 643,
+            "timing": {
+              "requestTime": 51684508.622449,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.027,
+              "dnsEnd": 0.5,
+              "connectStart": 0.605,
+              "connectEnd": 23.682,
+              "sslStart": 0.605,
+              "sslEnd": 23.682,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 23.724,
+              "sendEnd": 23.781,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 85.402,
+              "receiveHeadersEnd": 85.515
+            },
+            "responseTime": 1784552332672.305,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "cdnjs.cloudflare.com",
+              "sanList": [
+                "cdnjs.cloudflare.com",
+                "*.cdnjs.cloudflare.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1783667278,
+              "validTo": 1791446865,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1783670878841,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402202839C562D739BC249B1D6B607273E84EE2FA718CC1A9F5C25151B13F57F0FCC5022046C2388052F30E60EF5DEED606667A95996FC38EE3CF328D5648AD73496DC030"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Wyvern2026h2'",
+                  "logId": "C2317E574519A345EE7F38DEB29041EBC7C2215A22BF7FD5B5AD769AD90E52CD",
+                  "timestamp": 1783670878808,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100BF1CD5C136E9C4C96ADBD7D0A07FA62DAA64DBDD5A00930E47F7F790B777FC5C022100DDDC03CE9B94C1227BDB0CD5D7E5929A5806EE65B9345290F22ED95244D4350A"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15780000"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "ce91e2144ea27f82292ef2c87c5d9e1d0b9994df63836130293865aca18fc550",
+          "size": 45687,
+          "asn": {
+            "ip": "104.17.25.14",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.16.0.0/14"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.crazyshit.com/login/",
+          "host": "www.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.5",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/login/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.620117,
+          "wallTime": 1784552332.584574,
+          "initiator": {
+            "type": "parser",
+            "url": "https://www.crazyshit.com/login/",
+            "lineNumber": 76,
+            "columnNumber": 81
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "InBodyParserBlocking"
+        },
+        "response": {
+          "encodedDataLength": 34591,
+          "dataLength": 97163,
+          "requestId": "606655.5",
+          "type": "Script",
+          "response": {
+            "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "gzip",
+              "age": "30575",
+              "report-to": "{\"group\":\"hosted-libraries-pushers\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/hosted-libraries-pushers\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Tue, 20 Jul 2027 04:29:17 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Mon, 20 Jul 2026 04:29:17 GMT",
+              "last-modified": "Tue, 03 Mar 2020 19:15:00 GMT",
+              "content-type": "text/javascript; charset=UTF-8",
+              "vary": "Accept-Encoding",
+              "cache-control": "public, max-age=31536000, stale-while-revalidate=2592000",
+              "timing-allow-origin": "*",
+              "cross-origin-opener-policy": "same-origin; report-to=\"hosted-libraries-pushers\"",
+              "cross-origin-resource-policy": "cross-origin",
+              "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/hosted-libraries-pushers",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "33951",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "text/javascript",
+            "charset": "utf-8",
+            "remoteIPAddress": "142.251.110.95",
+            "remotePort": 443,
+            "encodedDataLength": 4747,
+            "timing": {
+              "requestTime": 51684508.622588,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.029,
+              "dnsEnd": 6.086,
+              "connectStart": 6.107,
+              "connectEnd": 78.253,
+              "sslStart": 24.801,
+              "sslEnd": 78.248,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 78.333,
+              "sendEnd": 78.382,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 111.822,
+              "receiveHeadersEnd": 112.18
+            },
+            "responseTime": 1784552332698.866,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "upload.video.google.com",
+              "sanList": [
+                "upload.video.google.com",
+                "*.clients.google.com",
+                "*.docs.google.com",
+                "*.drive.google.com",
+                "*.gdata.youtube.com",
+                "*.googleapis.com",
+                "*.photos.google.com",
+                "*.youtube-3rd-party.com",
+                "upload.google.com",
+                "*.upload.google.com",
+                "upload.youtube.com",
+                "*.upload.youtube.com",
+                "uploads.stage.gdata.youtube.com",
+                "bg-call-donation.goog",
+                "bg-call-donation-alpha.goog",
+                "bg-call-donation-canary.goog",
+                "bg-call-donation-dev.goog"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1782722367,
+              "validTo": 1789979966,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1782725969117,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502206A9212226ADC0D1D8285112740E14D878C6AAC6195FC22F104328C72C7E8F121022100E04DE6A411810BE2D05135BEDEA7EF961A08F02CE7BB1208AF6229E150B759BD"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1782725969110,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304602210082C8CDF47284499AEEA6AFB448AD110E69441B3154BF55083EB6F264C048CB47022100E7438E4D7ED2C4C9D7A9AB942E5648970EB84A2CC43F913EC5C4ADAA9B4A5F97"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "668b046d12db350ccba6728890476b3efee53b2f42dbb84743e5e9f1ae0cc404",
+          "size": 97163,
+          "asn": {
+            "ip": "142.251.110.95",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.110.95",
+            "ptr": "bz-in-f95.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.crazyshit.com/login/",
+          "host": "www.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.6",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/js/core.js?v=1711022714",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/login/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51684508.620171,
+          "wallTime": 1784552332.584616,
+          "initiator": {
+            "type": "parser",
+            "url": "https://www.crazyshit.com/login/",
+            "lineNumber": 77,
+            "columnNumber": 75
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "InBodyParserBlocking"
+        },
+        "response": {
+          "encodedDataLength": 22474,
+          "dataLength": 71723,
+          "requestId": "606655.6",
+          "type": "Script",
+          "response": {
+            "url": "https://static.crazyshit.com/static/js/core.js?v=1711022714",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cache-control": "max-age=14400",
+              "content-encoding": "zstd",
+              "cf-cache-status": "HIT",
+              "etag": "W/\"65fc227a-1182b\"",
+              "age": "5860",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=l2WaW%2F5jfWjYX7D7kD1E6kdYlhbZCe1zHWvhkt75h8vW0vUHta5oZ8ho%2BrOcYBgZ8AYiJ0DticEgdM3dkK1EQJfE97YsU5sJu0q8DiOjfpvZOIAgymTk5uUTska6s8P3gNij3oGbew%3D%3D\"}]}",
+              "cf-ray": "a1e223cf1b475a8c-VIE",
+              "access-control-allow-origin": "*",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "application/javascript",
+              "last-modified": "Thu, 21 Mar 2024 12:05:14 GMT",
+              "server": "cloudflare"
+            },
+            "mimeType": "application/javascript",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 306,
+            "timing": {
+              "requestTime": 51684508.622723,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 59.429,
+              "sendEnd": 59.527,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 113.828,
+              "receiveHeadersEnd": 114.704
+            },
+            "responseTime": 1784552332700.999,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1780185583,
+              "validTo": 1787965001,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1780189184414,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E269B9831DBBF017048122A55309521CFD6DE508C9502D24B0A7B1CFF39963E3022100D0A8C6FD41F28D1816CFF3A1D15F80E220D5FC6E637912206903B17FFF185DC8"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1780189184468,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022045EE52977247DD8E12A0D1CE598089AD5B844850A9509760ED9941FA204985C1022067FFE74B4BFB3D8E6B39D972107012CDDF361843686A588E81C19F388249EAEC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "a1eeb59a3470909e3ed9c49c3cfb03481890a2f2a6ffbdbeb9b5c976fb636a69",
+          "size": 71722,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.crazyshit.com/login/",
+          "host": "www.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.7",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/js/core-addon.js?v=1711022714",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/login/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51684508.620198,
+          "wallTime": 1784552332.584644,
+          "initiator": {
+            "type": "parser",
+            "url": "https://www.crazyshit.com/login/",
+            "lineNumber": 78,
+            "columnNumber": 81
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "InBodyParserBlocking"
+        },
+        "response": {
+          "encodedDataLength": 4420,
+          "dataLength": 18484,
+          "requestId": "606655.7",
+          "type": "Script",
+          "response": {
+            "url": "https://static.crazyshit.com/static/js/core-addon.js?v=1711022714",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cache-control": "max-age=14400",
+              "content-encoding": "zstd",
+              "cf-cache-status": "HIT",
+              "etag": "W/\"65fc227a-4834\"",
+              "age": "5860",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=GogfSK3PfUTRkF96QlQmqN0HQ7AM0bdYc6i24r5u5lqCni8S4nV5nTxyXBEEPqeBU1OfUEQ1%2BC1t0f%2FcksSftxvw%2FJEYvEZSUBHVORZ3JaVnqO1I3ux6Py1sGiy1sf9lnlGgxmMmlA%3D%3D\"}]}",
+              "cf-ray": "a1e223cf1b485a8c-VIE",
+              "access-control-allow-origin": "*",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "application/javascript",
+              "last-modified": "Thu, 21 Mar 2024 12:05:14 GMT",
+              "server": "cloudflare"
+            },
+            "mimeType": "application/javascript",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 264,
+            "timing": {
+              "requestTime": 51684508.622811,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 59.394,
+              "sendEnd": 59.439,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 113.781,
+              "receiveHeadersEnd": 114.421
+            },
+            "responseTime": 1784552332701.038,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1780185583,
+              "validTo": 1787965001,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1780189184414,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E269B9831DBBF017048122A55309521CFD6DE508C9502D24B0A7B1CFF39963E3022100D0A8C6FD41F28D1816CFF3A1D15F80E220D5FC6E637912206903B17FFF185DC8"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1780189184468,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022045EE52977247DD8E12A0D1CE598089AD5B844850A9509760ED9941FA204985C1022067FFE74B4BFB3D8E6B39D972107012CDDF361843686A588E81C19F388249EAEC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "e06bfdc941c300adc94ada1558d7d9a1ee5d69fc8cdb7a65f86a7637676a4855",
+          "size": 18484,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.crazyshit.com/login/",
+          "host": "www.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.17",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPGQ.woff2",
+            "method": "GET",
+            "headers": {
+              "Origin": "https://www.crazyshit.com",
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://fonts.googleapis.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.760127,
+          "wallTime": 1784552332.724589,
+          "initiator": {
+            "type": "parser",
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 23265,
+          "dataLength": 23236,
+          "requestId": "606655.17",
+          "type": "Font",
+          "response": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPGQ.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "age": "390799",
+              "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Fri, 16 Jul 2027 00:25:33 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Thu, 16 Jul 2026 00:25:33 GMT",
+              "last-modified": "Mon, 15 Sep 2025 17:09:18 GMT",
+              "content-type": "font/woff2",
+              "cache-control": "public, max-age=31536000",
+              "timing-allow-origin": "*",
+              "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+              "cross-origin-resource-policy": "cross-origin",
+              "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "23236",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "142.251.127.94",
+            "remotePort": 443,
+            "encodedDataLength": 29,
+            "timing": {
+              "requestTime": 51684508.766383,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.043,
+              "dnsEnd": 0.895,
+              "connectStart": 0.951,
+              "connectEnd": 42.879,
+              "sslStart": 0.951,
+              "sslEnd": 42.879,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 42.917,
+              "sendEnd": 42.969,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 79.89,
+              "receiveHeadersEnd": 80.034
+            },
+            "responseTime": 1784552332810.725,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.gstatic.com",
+              "sanList": [
+                "*.gstatic.com",
+                "gstatic.com",
+                "*.metric.gstatic.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1782722365,
+              "validTo": 1789979964,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1782725966830,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022009A37119C85996F7DD050B900D03BC6778FE29684EB4A453A510EF240C7CF131022100C4BD77E19DE02E141BFAB61E1BBAEA86D8D9AF11EE54BCC7082BF3BEB53F16E2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1782725966777,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F981F15DD132A1A3575E70C28D3793281F9232261C8F0552F1B6F1307A8D3CAB02201A854259F5ECA8A28696DF5320EA06827B0E29000C044D7D3FD260AD3AD62AEB"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "115f6a626ca115d4ad5581b59275327e0e860b30330a52b0f785561332dd2429",
+          "size": 30984,
+          "asn": {
+            "ip": "142.251.127.94",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.127.94",
+            "ptr": "lcfrai-in-f94.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+          "host": "fonts.googleapis.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.19",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+            "method": "GET",
+            "headers": {
+              "Origin": "https://www.crazyshit.com",
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://fonts.googleapis.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.761285,
+          "wallTime": 1784552332.725736,
+          "initiator": {
+            "type": "parser",
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 23609,
+          "dataLength": 23580,
+          "requestId": "606655.19",
+          "type": "Font",
+          "response": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Tue, 20 Jul 2027 12:58:52 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "font/woff2",
+              "last-modified": "Mon, 15 Sep 2025 17:09:41 GMT",
+              "cache-control": "public, max-age=31536000",
+              "timing-allow-origin": "*",
+              "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+              "cross-origin-resource-policy": "cross-origin",
+              "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "23580",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "142.251.127.94",
+            "remotePort": 443,
+            "encodedDataLength": 26,
+            "timing": {
+              "requestTime": 51684508.76659,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 42.779,
+              "sendEnd": 42.808,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 284.747,
+              "receiveHeadersEnd": 285.679
+            },
+            "responseTime": 1784552333015.793,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.gstatic.com",
+              "sanList": [
+                "*.gstatic.com",
+                "gstatic.com",
+                "*.metric.gstatic.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1782722365,
+              "validTo": 1789979964,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1782725966830,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022009A37119C85996F7DD050B900D03BC6778FE29684EB4A453A510EF240C7CF131022100C4BD77E19DE02E141BFAB61E1BBAEA86D8D9AF11EE54BCC7082BF3BEB53F16E2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1782725966777,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F981F15DD132A1A3575E70C28D3793281F9232261C8F0552F1B6F1307A8D3CAB02201A854259F5ECA8A28696DF5320EA06827B0E29000C044D7D3FD260AD3AD62AEB"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "918b7dc3e2e2d015c16ce08b57bcb64d2253bafc1707658f361e72865498e537",
+          "size": 31440,
+          "asn": {
+            "ip": "142.251.127.94",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.127.94",
+            "ptr": "lcfrai-in-f94.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+          "host": "fonts.googleapis.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.12",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://static.crazyshit.com/static/fonts/BulletproofBB.woff",
+            "method": "GET",
+            "headers": {
+              "Origin": "https://www.crazyshit.com",
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 51684508.761552,
+          "wallTime": 1784552332.725999,
+          "initiator": {
+            "type": "parser",
+            "url": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 8338,
+          "dataLength": 7792,
+          "requestId": "606655.12",
+          "type": "Font",
+          "response": {
+            "url": "https://static.crazyshit.com/static/fonts/BulletproofBB.woff",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "content-encoding": "zstd",
+              "cf-cache-status": "HIT",
+              "etag": "W/\"65fc227a-1e70\"",
+              "age": "1048",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=weARN9btW7FOG6mkPg0WcwFUgz1nogersTiTJIS1%2F7GvKliFzE0a2QLDqgL1LN8YdhmjUgMGgerVKkPnyxO0VvD3dJwiE9%2BMMXhE6R1ohMKi%2F%2FjIyWBnVtf7MKzt%2BqPPA%2BE19ntACQ%3D%3D\"}]}",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "date": "Mon, 20 Jul 2026 12:58:52 GMT",
+              "content-type": "application/font-woff",
+              "last-modified": "Thu, 21 Mar 2024 12:05:14 GMT",
+              "priority": "u=0,i=?0",
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cache-control": "max-age=14400",
+              "cf-ray": "a1e223cfcacd9a97-VIE",
+              "access-control-allow-origin": "*",
+              "server": "cloudflare"
+            },
+            "mimeType": "application/font-woff",
+            "charset": "",
+            "remoteIPAddress": "172.67.222.130",
+            "remotePort": 443,
+            "encodedDataLength": 529,
+            "timing": {
+              "requestTime": 51684508.766653,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.031,
+              "dnsEnd": 0.039,
+              "connectStart": 0.147,
+              "connectEnd": 27.433,
+              "sslStart": 0.147,
+              "sslEnd": 27.433,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 27.48,
+              "sendEnd": 27.544,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 54.238,
+              "receiveHeadersEnd": 55.01
+            },
+            "responseTime": 1784552332785.345,
+            "protocol": "h3",
+            "alternateProtocolUsage": "alternativeJobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1780185583,
+              "validTo": 1787965001,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1780189184414,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E269B9831DBBF017048122A55309521CFD6DE508C9502D24B0A7B1CFF39963E3022100D0A8C6FD41F28D1816CFF3A1D15F80E220D5FC6E637912206903B17FFF185DC8"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1780189184468,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022045EE52977247DD8E12A0D1CE598089AD5B844850A9509760ED9941FA204985C1022067FFE74B4BFB3D8E6B39D972107012CDDF361843686A588E81C19F388249EAEC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "d9cfe9ab9803086af2202d5752b4471357c8aa94e1ff43353bb5e04ed6b17199",
+          "size": 10392,
+          "asn": {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+          "host": "static.crazyshit.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.21",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+            "method": "GET",
+            "headers": {
+              "Origin": "https://www.crazyshit.com",
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://fonts.googleapis.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.761608,
+          "wallTime": 1784552332.726058,
+          "initiator": {
+            "type": "parser",
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 23069,
+          "dataLength": 23040,
+          "requestId": "606655.21",
+          "type": "Font",
+          "response": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "age": "464109",
+              "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Thu, 15 Jul 2027 04:03:43 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Wed, 15 Jul 2026 04:03:43 GMT",
+              "last-modified": "Mon, 15 Sep 2025 17:11:31 GMT",
+              "content-type": "font/woff2",
+              "cache-control": "public, max-age=31536000",
+              "timing-allow-origin": "*",
+              "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+              "cross-origin-resource-policy": "cross-origin",
+              "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "23040",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "142.251.127.94",
+            "remotePort": 443,
+            "encodedDataLength": 29,
+            "timing": {
+              "requestTime": 51684508.76711,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 42.301,
+              "sendEnd": 42.325,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 98.309,
+              "receiveHeadersEnd": 99.411
+            },
+            "responseTime": 1784552332829.869,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.gstatic.com",
+              "sanList": [
+                "*.gstatic.com",
+                "gstatic.com",
+                "*.metric.gstatic.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1782722365,
+              "validTo": 1789979964,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1782725966830,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022009A37119C85996F7DD050B900D03BC6778FE29684EB4A453A510EF240C7CF131022100C4BD77E19DE02E141BFAB61E1BBAEA86D8D9AF11EE54BCC7082BF3BEB53F16E2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1782725966777,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F981F15DD132A1A3575E70C28D3793281F9232261C8F0552F1B6F1307A8D3CAB02201A854259F5ECA8A28696DF5320EA06827B0E29000C044D7D3FD260AD3AD62AEB"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "c447dd7677b419db7b21dbdfc6277c7816a913ffda76fd2e52702df538de0e49",
+          "size": 30720,
+          "asn": {
+            "ip": "142.251.127.94",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.127.94",
+            "ptr": "lcfrai-in-f94.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+          "host": "fonts.googleapis.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.23",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwiPGQ.woff2",
+            "method": "GET",
+            "headers": {
+              "Origin": "https://www.crazyshit.com",
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://fonts.googleapis.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 51684508.761645,
+          "wallTime": 1784552332.726093,
+          "initiator": {
+            "type": "parser",
+            "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 22533,
+          "dataLength": 22504,
+          "requestId": "606655.23",
+          "type": "Font",
+          "response": {
+            "url": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwiPGQ.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "age": "516649",
+              "report-to": "{\"group\":\"apps-themes\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/apps-themes\"}]}",
+              "x-content-type-options": "nosniff",
+              "expires": "Wed, 14 Jul 2027 13:28:03 GMT",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Tue, 14 Jul 2026 13:28:03 GMT",
+              "last-modified": "Mon, 15 Sep 2025 17:09:19 GMT",
+              "content-type": "font/woff2",
+              "cache-control": "public, max-age=31536000",
+              "timing-allow-origin": "*",
+              "cross-origin-opener-policy": "same-origin; report-to=\"apps-themes\"",
+              "cross-origin-resource-policy": "cross-origin",
+              "content-security-policy-report-only": "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/apps-themes",
+              "accept-ranges": "bytes",
+              "access-control-allow-origin": "*",
+              "content-length": "22504",
+              "x-xss-protection": "0",
+              "server": "sffe"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "142.251.127.94",
+            "remotePort": 443,
+            "encodedDataLength": 29,
+            "timing": {
+              "requestTime": 51684508.767191,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 42.256,
+              "sendEnd": 42.28,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 84.962,
+              "receiveHeadersEnd": 86.086
+            },
+            "responseTime": 1784552332816.606,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.gstatic.com",
+              "sanList": [
+                "*.gstatic.com",
+                "gstatic.com",
+                "*.metric.gstatic.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1782722365,
+              "validTo": 1789979964,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1782725966830,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022009A37119C85996F7DD050B900D03BC6778FE29684EB4A453A510EF240C7CF131022100C4BD77E19DE02E141BFAB61E1BBAEA86D8D9AF11EE54BCC7082BF3BEB53F16E2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1782725966777,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F981F15DD132A1A3575E70C28D3793281F9232261C8F0552F1B6F1307A8D3CAB02201A854259F5ECA8A28696DF5320EA06827B0E29000C044D7D3FD260AD3AD62AEB"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "08664859baab5ed98f0bf818ed77e38464ff1826dc6406d5ecbd651409afbd92",
+          "size": 30008,
+          "asn": {
+            "ip": "142.251.127.94",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.127.94",
+            "ptr": "lcfrai-in-f94.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+          "host": "fonts.googleapis.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "606655.35",
+          "loaderId": "397DF2209DF68679E3A57D7110736752",
+          "documentURL": "https://www.crazyshit.com/login/",
+          "request": {
+            "url": "https://crazyshit.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.crazyshit.com/login/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "unsafe-url",
+            "isSameSite": true
+          },
+          "timestamp": 51684509.058735,
+          "wallTime": 1784552333.023189,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "DA913447EB1F8B5106934FC798597CA3",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 626,
+          "dataLength": 1150,
+          "requestId": "606655.35",
+          "type": "Other",
+          "response": {
+            "url": "https://crazyshit.com/favicon.ico",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+              "cache-control": "max-age=14400",
+              "content-encoding": "zstd",
+              "cf-cache-status": "HIT",
+              "etag": "W/\"65fc227a-47e\"",
+              "age": "6817",
+              "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LQ057Krd3LP%2BxGG%2F5iczyEZmQyg9GBaNwtshRE1y%2B19xgQMnJt4uOrUOiPahAYI%2FAugqPJHOpmgSTKkMg1WpEW6WAtFjKXdUlG%2FZTuVQSwbvhJ9VbXUTXztnfWs4q1pi\"}]}",
+              "cf-ray": "a1e223d18a90de3b-VIE",
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "server-timing": "cfExtPri",
+              "date": "Mon, 20 Jul 2026 12:58:53 GMT",
+              "content-type": "image/x-icon",
+              "last-modified": "Thu, 21 Mar 2024 12:05:14 GMT",
+              "server": "cloudflare",
+              "priority": "u=1,i"
+            },
+            "mimeType": "image/x-icon",
+            "charset": "",
+            "remoteIPAddress": "104.21.54.19",
+            "remotePort": 443,
+            "encodedDataLength": 470,
+            "timing": {
+              "requestTime": 51684509.058918,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 15.455,
+              "sendEnd": 15.56,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 42.724,
+              "receiveHeadersEnd": 43.874
+            },
+            "responseTime": 1784552333066.095,
+            "protocol": "h3",
+            "alternateProtocolUsage": "dnsAlpnH3JobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "QUIC",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "crazyshit.com",
+              "sanList": [
+                "crazyshit.com",
+                "*.crazyshit.com"
+              ],
+              "issuer": "WE1",
+              "validFrom": 1780185583,
+              "validTo": 1787965001,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1780189184414,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100E269B9831DBBF017048122A55309521CFD6DE508C9502D24B0A7B1CFF39963E3022100D0A8C6FD41F28D1816CFF3A1D15F80E220D5FC6E637912206903B17FFF185DC8"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1780189184468,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044022045EE52977247DD8E12A0D1CE598089AD5B844850A9509760ED9941FA204985C1022067FFE74B4BFB3D8E6B39D972107012CDDF361843686A588E81C19F388249EAEC"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": true
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "0b078b43ae9351fdc2ef94006e17572089ac3bce2d895b7baecb32ccb04532ae",
+          "size": 1536,
+          "asn": {
+            "ip": "104.21.54.19",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.21.0.0/17"
+          },
+          "geoip": {
+            "country": "",
+            "region": "",
+            "timezone": "",
+            "city": "",
+            "ll": [
+              null,
+              null
+            ],
+            "country_name": "Ascension Island"
+          }
+        }
+      }
+    ],
+    "cookies": [
+      {
+        "name": "PHPSESSID",
+        "value": "h74jll0uqnsqi3dk26dehl412s",
+        "domain": "www.crazyshit.com",
+        "path": "/",
+        "expires": -1,
+        "size": 35,
+        "httpOnly": false,
+        "secure": false,
+        "session": true,
+        "priority": "Medium",
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      },
+      {
+        "name": "client_id",
+        "value": "1c42e24c-1737-4c09-a319-687ef2f1daf7",
+        "domain": ".crazyshit.com",
+        "path": "/",
+        "expires": 1787144332.58121,
+        "size": 45,
+        "httpOnly": false,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      }
+    ],
+    "console": [
+      {
+        "message": {
+          "source": "recommendation",
+          "level": "verbose",
+          "text": "[DOM] Input elements should have autocomplete attributes (suggested: \"current-password\"): (More info: https://goo.gl/9p2vKq) %o",
+          "timestamp": 1784552332743.833,
+          "url": "https://www.crazyshit.com/login/"
+        }
+      }
+    ],
+    "links": [
+      {
+        "href": "https://crazyshit.com/",
+        "text": "CrazyShit",
+        "frameId": "DA913447EB1F8B5106934FC798597CA3"
+      },
+      {
+        "href": "https://crazyshit.com/forgot_password/",
+        "text": "Forgotten Password?",
+        "frameId": "DA913447EB1F8B5106934FC798597CA3"
+      },
+      {
+        "href": "https://crazyshit.com/email_validate/",
+        "text": "Resend Email Verify",
+        "frameId": "DA913447EB1F8B5106934FC798597CA3"
+      },
+      {
+        "href": "https://crazyshit.com/register/",
+        "text": "Register now!",
+        "frameId": "DA913447EB1F8B5106934FC798597CA3"
+      }
+    ],
+    "timing": {
+      "frameStoppedLoading": "2026-07-20T12:58:53.022Z",
+      "beginNavigation": "2026-07-20T12:58:52.396Z",
+      "frameStartedLoading": "2026-07-20T12:58:52.399Z",
+      "frameNavigated": "2026-07-20T12:58:52.583Z",
+      "domContentEventFired": "2026-07-20T12:58:52.743Z"
+    },
+    "globals": [
+      {
+        "prop": "$",
+        "type": "function"
+      },
+      {
+        "prop": "jQuery",
+        "type": "function"
+      },
+      {
+        "prop": "mCustomScrollbar",
+        "type": "boolean"
+      },
+      {
+        "prop": "jQuery112407154141773928105",
+        "type": "object"
+      }
+    ],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [],
+    "identifiers": [],
+    "inputNames": [
+      "form_submitted",
+      "username",
+      "password"
+    ],
+    "inputTypes": [
+      "hidden",
+      "text",
+      "password",
+      "submit"
+    ]
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "142.251.127.94",
+      "142.251.110.95",
+      "104.17.25.14",
+      "74.125.29.95",
+      "172.67.222.130",
+      "104.21.54.19"
+    ],
+    "countries": [
+      "US"
+    ],
+    "asns": [
+      "15169",
+      "13335"
+    ],
+    "domains": [
+      "fonts.gstatic.com",
+      "static.crazyshit.com",
+      "crazyshit.com",
+      "ajax.googleapis.com",
+      "cdnjs.cloudflare.com",
+      "fonts.googleapis.com",
+      "www.crazyshit.com"
+    ],
+    "servers": [
+      "cloudflare",
+      "sffe",
+      "ESF"
+    ],
+    "urls": [
+      "https://www.crazyshit.com/login/",
+      "https://static.crazyshit.com/static/dist/main/index.min.css?v=1768902830",
+      "https://fonts.googleapis.com/css?family=Lato:300,400,700,900&display=swap",
+      "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.1.0/css/all.css",
+      "https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+      "https://static.crazyshit.com/static/js/core.js?v=1711022714",
+      "https://static.crazyshit.com/static/js/core-addon.js?v=1711022714",
+      "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPGQ.woff2",
+      "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+      "https://static.crazyshit.com/static/fonts/BulletproofBB.woff",
+      "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+      "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh50XSwiPGQ.woff2",
+      "https://crazyshit.com/favicon.ico"
+    ],
+    "linkDomains": [
+      "crazyshit.com"
+    ],
+    "certificates": [
+      {
+        "subjectName": "crazyshit.com",
+        "issuer": "WE1",
+        "validFrom": 1780185583,
+        "validTo": 1787965001
+      },
+      {
+        "subjectName": "upload.video.google.com",
+        "issuer": "WR2",
+        "validFrom": 1782722360,
+        "validTo": 1789979959
+      },
+      {
+        "subjectName": "cdnjs.cloudflare.com",
+        "issuer": "WE1",
+        "validFrom": 1783667278,
+        "validTo": 1791446865
+      },
+      {
+        "subjectName": "*.gstatic.com",
+        "issuer": "WE2",
+        "validFrom": 1782722365,
+        "validTo": 1789979964
+      }
+    ],
+    "hashes": [
+      "a7ab359f6ed18c3bc580357627f55361474ea2fcfc2404a1a96ee09bc4df5f4c",
+      "9a7661f6415b169225527fc39bde315bb5586ec03685edfa0d9443b64fb976e2",
+      "e7477e3c2dff2bd3c336170e5c463e3d4aaa13649783595fbaa88e429bafcf9e",
+      "ce91e2144ea27f82292ef2c87c5d9e1d0b9994df63836130293865aca18fc550",
+      "668b046d12db350ccba6728890476b3efee53b2f42dbb84743e5e9f1ae0cc404",
+      "a1eeb59a3470909e3ed9c49c3cfb03481890a2f2a6ffbdbeb9b5c976fb636a69",
+      "e06bfdc941c300adc94ada1558d7d9a1ee5d69fc8cdb7a65f86a7637676a4855",
+      "115f6a626ca115d4ad5581b59275327e0e860b30330a52b0f785561332dd2429",
+      "918b7dc3e2e2d015c16ce08b57bcb64d2253bafc1707658f361e72865498e537",
+      "d9cfe9ab9803086af2202d5752b4471357c8aa94e1ff43353bb5e04ed6b17199",
+      "c447dd7677b419db7b21dbdfc6277c7816a913ffda76fd2e52702df538de0e49",
+      "08664859baab5ed98f0bf818ed77e38464ff1826dc6406d5ecbd651409afbd92",
+      "0b078b43ae9351fdc2ef94006e17572089ac3bce2d895b7baecb32ccb04532ae"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "fonts.googleapis.com",
+            "rank": 66
+          },
+          {
+            "hostname": "cdnjs.cloudflare.com",
+            "rank": 290
+          },
+          {
+            "hostname": "ajax.googleapis.com",
+            "rank": 600
+          },
+          {
+            "hostname": "fonts.gstatic.com",
+            "rank": 49
+          },
+          {
+            "hostname": "crazyshit.com",
+            "rank": 738866
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "104.21.54.19",
+            "geoip": {
+              "country": "",
+              "region": "",
+              "timezone": "",
+              "city": "",
+              "ll": [
+                null,
+                null
+              ],
+              "country_name": "Ascension Island"
+            }
+          },
+          {
+            "ip": "172.67.222.130",
+            "geoip": {
+              "country": "",
+              "region": "",
+              "timezone": "",
+              "city": "",
+              "ll": [
+                null,
+                null
+              ],
+              "country_name": "Ascension Island"
+            }
+          },
+          {
+            "ip": "74.125.29.95",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "104.17.25.14",
+            "geoip": {
+              "country": "",
+              "region": "",
+              "timezone": "",
+              "city": "",
+              "ll": [
+                null,
+                null
+              ],
+              "country_name": "Ascension Island"
+            }
+          },
+          {
+            "ip": "142.251.110.95",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "142.251.127.94",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "104.21.54.19",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.21.0.0/17"
+          },
+          {
+            "ip": "172.67.222.130",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "172.67.128.0/17"
+          },
+          {
+            "ip": "74.125.29.95",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "74.125.0.0/16"
+          },
+          {
+            "ip": "104.17.25.14",
+            "asn": "13335",
+            "country": "US",
+            "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+            "name": "Cloudflare",
+            "route": "104.16.0.0/14"
+          },
+          {
+            "ip": "142.251.110.95",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          {
+            "ip": "142.251.127.94",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          }
+        ]
+      },
+      "rdns": {
+        "data": [
+          {
+            "ip": "74.125.29.95",
+            "ptr": "qg-in-f95.1e100.net"
+          },
+          {
+            "ip": "142.251.110.95",
+            "ptr": "bz-in-f95.1e100.net"
+          },
+          {
+            "ip": "142.251.127.94",
+            "ptr": "lcfrai-in-f94.1e100.net"
+          }
+        ]
+      },
+      "wappa": {
+        "data": [
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "cdnjs\\.cloudflare\\.com"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "cdnjs",
+            "icon": "cdnjs.svg",
+            "website": "https://cdnjs.com",
+            "categories": [
+              {
+                "groups": [
+                  7
+                ],
+                "name": "CDN",
+                "priority": 9
+              }
+            ]
+          },
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "(?:F|f)o(?:n|r)t-?(?:A|a)wesome(?:.*?([0-9a-fA-F]{7,40}|[\\d]+(?:.[\\d]+(?:.[\\d]+)?)?)|)"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "Font Awesome",
+            "icon": "Font Awesome.svg",
+            "website": "https://fontawesome.com/",
+            "categories": [
+              {
+                "groups": [
+                  9
+                ],
+                "name": "Font scripts",
+                "priority": 9
+              }
+            ]
+          },
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "ajax\\.googleapis\\.com/ajax/libs/"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "Google Hosted Libraries",
+            "icon": "Google Developers.svg",
+            "website": "https://developers.google.com/speed/libraries",
+            "categories": [
+              {
+                "groups": [
+                  7
+                ],
+                "name": "CDN",
+                "priority": 9
+              }
+            ]
+          },
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "jquery"
+              },
+              {
+                "confidence": 100,
+                "pattern": "/(\\d+\\.\\d+\\.\\d+)/jquery(?!\\.popupoverlay\\.js|(?:\\.[\\w-]*)*fancybox)[/.-][^u]"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "jQuery",
+            "icon": "jQuery.svg",
+            "website": "https://jquery.com",
+            "categories": [
+              {
+                "groups": [
+                  9
+                ],
+                "name": "JavaScript libraries",
+                "priority": 9
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "page": {
+    "asn": "AS13335",
+    "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+    "city": "",
+    "country": "",
+    "domain": "www.crazyshit.com",
+    "ip": "104.21.54.19",
+    "server": "cloudflare",
+    "url": "https://www.crazyshit.com/login/",
+    "apexDomainAgeDays": 3921,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "Crazy Videos, Video Clips, Funny Videos, Crazy Clips - Crazy Shit!",
+    "tlsValidDays": 90,
+    "tlsAgeDays": 50,
+    "domainAgeDays": 3418,
+    "tlsValidFrom": "2026-05-30T23:59:43.000Z",
+    "apexDomain": "crazyshit.com",
+    "tlsIssuer": "WE1",
+    "status": "200"
+  },
+  "scanner": {
+    "country": "at"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 4,
+        "ips": [
+          "142.251.127.94"
+        ],
+        "domain": "fonts.gstatic.com",
+        "size": 92360,
+        "encodedSize": 92476,
+        "countries": [
+          "US"
+        ],
+        "index": 7,
+        "initiators": [
+          "fonts.googleapis.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 4,
+        "ips": [
+          "172.67.222.130"
+        ],
+        "domain": "static.crazyshit.com",
+        "size": 239714,
+        "encodedSize": 60828,
+        "countries": [],
+        "index": 1,
+        "initiators": [
+          "www.crazyshit.com",
+          "static.crazyshit.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "104.21.54.19"
+        ],
+        "domain": "crazyshit.com",
+        "size": 1150,
+        "encodedSize": 626,
+        "countries": [],
+        "index": 12,
+        "initiators": [],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "142.251.110.95"
+        ],
+        "domain": "ajax.googleapis.com",
+        "size": 97163,
+        "encodedSize": 34591,
+        "countries": [
+          "US"
+        ],
+        "index": 4,
+        "initiators": [
+          "www.crazyshit.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "104.17.25.14"
+        ],
+        "domain": "cdnjs.cloudflare.com",
+        "size": 45687,
+        "encodedSize": 8716,
+        "countries": [],
+        "index": 3,
+        "initiators": [
+          "www.crazyshit.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "74.125.29.95"
+        ],
+        "domain": "fonts.googleapis.com",
+        "size": 3296,
+        "encodedSize": 924,
+        "countries": [
+          "US"
+        ],
+        "index": 2,
+        "initiators": [
+          "www.crazyshit.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "104.21.54.19"
+        ],
+        "domain": "www.crazyshit.com",
+        "size": 3642,
+        "encodedSize": 2072,
+        "countries": [],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "www.crazyshit.com",
+          "crazyshit.com"
+        ],
+        "ip": "104.21.54.19",
+        "asn": {
+          "ip": "104.21.54.19",
+          "asn": "13335",
+          "country": "US",
+          "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "name": "Cloudflare",
+          "route": "104.21.0.0/17"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "",
+          "region": "",
+          "timezone": "",
+          "city": "",
+          "ll": [
+            null,
+            null
+          ],
+          "country_name": "Ascension Island"
+        },
+        "size": 4792,
+        "encodedSize": 2698,
+        "countries": [],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 4,
+        "domains": [
+          "static.crazyshit.com"
+        ],
+        "ip": "172.67.222.130",
+        "asn": {
+          "ip": "172.67.222.130",
+          "asn": "13335",
+          "country": "US",
+          "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "name": "Cloudflare",
+          "route": "172.67.128.0/17"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "",
+          "region": "",
+          "timezone": "",
+          "city": "",
+          "ll": [
+            null,
+            null
+          ],
+          "country_name": "Ascension Island"
+        },
+        "size": 239714,
+        "encodedSize": 60828,
+        "countries": [],
+        "index": 1,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 1,
+        "domains": [
+          "fonts.googleapis.com"
+        ],
+        "ip": "74.125.29.95",
+        "asn": {
+          "ip": "74.125.29.95",
+          "asn": "15169",
+          "country": "US",
+          "description": "GOOGLE - Google LLC, US",
+          "name": "Google LLC",
+          "route": "74.125.0.0/16"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 3296,
+        "encodedSize": 924,
+        "countries": [
+          "US"
+        ],
+        "index": 2,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "74.125.29.95",
+          "ptr": "qg-in-f95.1e100.net"
+        }
+      },
+      {
+        "requests": 1,
+        "domains": [
+          "cdnjs.cloudflare.com"
+        ],
+        "ip": "104.17.25.14",
+        "asn": {
+          "ip": "104.17.25.14",
+          "asn": "13335",
+          "country": "US",
+          "description": "CLOUDFLARENET - Cloudflare, Inc., US",
+          "name": "Cloudflare",
+          "route": "104.16.0.0/14"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "",
+          "region": "",
+          "timezone": "",
+          "city": "",
+          "ll": [
+            null,
+            null
+          ],
+          "country_name": "Ascension Island"
+        },
+        "size": 45687,
+        "encodedSize": 8716,
+        "countries": [],
+        "index": 3,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 1,
+        "domains": [
+          "ajax.googleapis.com"
+        ],
+        "ip": "142.251.110.95",
+        "asn": {
+          "ip": "142.251.110.95",
+          "asn": "15169",
+          "country": "US",
+          "description": "GOOGLE - Google LLC, US",
+          "name": "Google LLC",
+          "route": "142.250.0.0/15"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 97163,
+        "encodedSize": 34591,
+        "countries": [
+          "US"
+        ],
+        "index": 4,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "142.251.110.95",
+          "ptr": "bz-in-f95.1e100.net"
+        }
+      },
+      {
+        "requests": 4,
+        "domains": [
+          "fonts.gstatic.com"
+        ],
+        "ip": "142.251.127.94",
+        "asn": {
+          "ip": "142.251.127.94",
+          "asn": "15169",
+          "country": "US",
+          "description": "GOOGLE - Google LLC, US",
+          "name": "Google LLC",
+          "route": "142.250.0.0/15"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 92360,
+        "encodedSize": 92476,
+        "countries": [
+          "US"
+        ],
+        "index": 7,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "142.251.127.94",
+          "ptr": "lcfrai-in-f94.1e100.net"
+        }
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 8,
+        "size": 150631,
+        "encodedSize": 112228,
+        "ips": [
+          "104.21.54.19",
+          "104.17.25.14",
+          "142.251.127.94",
+          "172.67.222.130"
+        ],
+        "countries": [
+          "US"
+        ],
+        "securityState": {},
+        "protocol": "h3"
+      },
+      {
+        "count": 5,
+        "size": 332381,
+        "encodedSize": 88005,
+        "ips": [
+          "172.67.222.130",
+          "74.125.29.95",
+          "142.251.110.95"
+        ],
+        "countries": [
+          "US"
+        ],
+        "securityState": {},
+        "protocol": "h2"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 6,
+        "ips": [
+          "104.21.54.19",
+          "172.67.222.130"
+        ],
+        "regDomain": "crazyshit.com",
+        "size": 244506,
+        "encodedSize": 63526,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "www",
+            "country": ""
+          },
+          {
+            "domain": "static",
+            "country": ""
+          },
+          {
+            "domain": "",
+            "country": ""
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 4,
+        "ips": [
+          "142.251.127.94"
+        ],
+        "regDomain": "gstatic.com",
+        "size": 92360,
+        "encodedSize": 92476,
+        "countries": [],
+        "index": 7,
+        "subDomains": [
+          {
+            "domain": "fonts",
+            "country": "US"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "74.125.29.95",
+          "142.251.110.95"
+        ],
+        "regDomain": "googleapis.com",
+        "size": 100459,
+        "encodedSize": 35515,
+        "countries": [],
+        "index": 2,
+        "subDomains": [
+          {
+            "domain": "fonts",
+            "country": "US"
+          },
+          {
+            "domain": "ajax",
+            "country": "US"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "104.17.25.14"
+        ],
+        "regDomain": "cloudflare.com",
+        "size": 45687,
+        "encodedSize": 8716,
+        "countries": [],
+        "index": 3,
+        "subDomains": [
+          {
+            "domain": "cdnjs",
+            "country": ""
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 5,
+        "size": 100152,
+        "encodedSize": 100814,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "142.251.127.94",
+          "172.67.222.130"
+        ],
+        "type": "Font",
+        "compression": "1.0",
+        "percentage": 38
+      },
+      {
+        "count": 3,
+        "size": 187370,
+        "encodedSize": 61485,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "142.251.110.95",
+          "172.67.222.130"
+        ],
+        "type": "Script",
+        "compression": "3.0",
+        "percentage": 23
+      },
+      {
+        "count": 3,
+        "size": 190698,
+        "encodedSize": 35236,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "172.67.222.130",
+          "74.125.29.95",
+          "104.17.25.14"
+        ],
+        "type": "Stylesheet",
+        "compression": "5.4",
+        "percentage": 23
+      },
+      {
+        "count": 1,
+        "size": 1150,
+        "encodedSize": 626,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "104.21.54.19"
+        ],
+        "type": "Other",
+        "compression": "1.8",
+        "percentage": 7
+      },
+      {
+        "count": 1,
+        "size": 3642,
+        "encodedSize": 2072,
+        "latency": 0,
+        "countries": [],
+        "ips": [
+          "104.21.54.19"
+        ],
+        "type": "Document",
+        "compression": "1.8",
+        "percentage": 7
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 13,
+    "serverStats": [
+      {
+        "count": 7,
+        "size": 290193,
+        "encodedSize": 72242,
+        "ips": [
+          "104.21.54.19",
+          "172.67.222.130",
+          "104.17.25.14"
+        ],
+        "countries": [],
+        "server": "cloudflare"
+      },
+      {
+        "count": 5,
+        "size": 189523,
+        "encodedSize": 127067,
+        "ips": [
+          "142.251.110.95",
+          "142.251.127.94"
+        ],
+        "countries": [
+          "US"
+        ],
+        "server": "sffe"
+      },
+      {
+        "count": 1,
+        "size": 3296,
+        "encodedSize": 924,
+        "ips": [
+          "74.125.29.95"
+        ],
+        "countries": [
+          "US"
+        ],
+        "server": "ESF"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 13,
+        "size": 483012,
+        "encodedSize": 200233,
+        "ips": [
+          "104.21.54.19",
+          "172.67.222.130",
+          "74.125.29.95",
+          "104.17.25.14",
+          "142.251.110.95",
+          "142.251.127.94"
+        ],
+        "countries": [
+          "US"
+        ],
+        "protocols": {
+          "QUIC /  / AES_128_GCM": 8,
+          "TLS 1.3 /  / AES_128_GCM": 3,
+          "TLS 1.3 /  / AES_256_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 4,
+    "uniqCountries": 2
+  },
+  "submitter": {
+    "country": "IN"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-07-20T12:58:57.986Z",
+    "url": "https://www.crazyshit.com/login/",
+    "uuid": "019f7f9b-9c44-7044-87fd-c675f51a48dc",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019f7f9b-9c44-7044-87fd-c675f51a48dc/",
+    "screenshotURL": "https://urlscan.io/screenshots/019f7f9b-9c44-7044-87fd-c675f51a48dc.png",
+    "domURL": "https://urlscan.io/dom/019f7f9b-9c44-7044-87fd-c675f51a48dc/",
+    "domain": "www.crazyshit.com",
+    "apexDomain": "crazyshit.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -76,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

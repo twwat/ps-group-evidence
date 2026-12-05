@@ -1,0 +1,44 @@
+Transcription of eight screenshots of VirusTotal's relations pages (2026-12-04 00:19 to 00:24 UTC), all sections expanded,
+for gayheaven.org, vintage-erotica-forum.com, doolls.org, babeforums.org, topboard.org, nudecelebforum.com, fritchy.com
+and vamateur.com; the screenshots are in E185. planetsuzy.org was not captured. Transcribed by Claude, 2026-12-04;
+vintage-erotica-forum.com's and nudecelebforum.com's passive DNS and certificates read from full-resolution crops.
+Only the sections below were transcribed.
+Public source: https://www.virustotal.com/gui/domain/<domain>/relations
+
+== Passive DNS Replication (Date resolved | IP), all rows ==
+gayheaven.org: 2026-07-28 88.80.24.246 | 2023-06-15 185.107.58.2 | 2023-06-15 185.107.58.1 | 2019-09-14 46.166.136.5 | 2019-09-11 46.166.136.4 | 2019-08-18 109.201.152.100 | 2019-08-18 109.201.152.98 | 2015-10-22 109.201.152.97 | 2015-08-18 37.59.134.141 | 2013-04-01 89.238.166.181
+vintage-erotica-forum.com: 2026-07-26 88.80.24.246 | 2023-03-01 185.107.58.1 | 2023-03-01 185.107.58.2 | 2019-12-13 46.166.136.5 | 2019-12-13 46.166.136.4 | 2019-09-24 109.201.152.98 | 2019-09-24 109.201.152.100 | 2015-10-07 109.201.152.97 | 2015-08-17 37.59.134.141 | 2015-08-16 37.59.134.140 | 2013-04-01 89.238.179.132
+doolls.org: 2026-07-28 88.80.24.246 | 2023-03-11 185.107.58.1 | 2023-03-11 185.107.58.2 | 2020-09-15 172.67.170.241 | 2020-09-15 104.28.3.205 | 2020-09-15 104.28.2.205 | 2019-10-27 46.166.136.5 | 2019-10-27 46.166.136.4 | 2019-08-19 109.201.152.100 | 2019-08-19 109.201.152.98 | 2015-10-08 109.201.152.97 | 2015-08-18 37.59.134.141
+babeforums.org: 2026-08-05 88.80.24.246 | 2023-02-28 185.107.58.2 | 2023-02-28 185.107.58.1 | 2020-09-15 172.67.180.113 | 2020-09-15 104.27.190.171 | 2020-09-15 104.27.191.171 | 2019-11-23 46.166.136.4 | 2019-11-23 46.166.136.5 | 2019-08-20 109.201.152.98 | 2019-08-20 109.201.152.100 | 2015-11-01 109.201.152.97 | 2015-08-18 37.59.134.141
+topboard.org: 2026-07-26 88.80.24.246 | 2023-06-15 185.107.58.2 | 2023-06-15 185.107.58.1 | 2020-09-15 172.67.154.117 | 2020-09-15 104.31.93.225 | 2020-09-15 104.31.92.225 | 2019-11-20 46.166.136.4 | 2019-11-20 46.166.136.5 | 2019-09-05 109.201.152.98 | 2019-09-05 109.201.152.100 | 2015-10-08 109.201.152.97 | 2015-08-18 37.59.134.141 | 2013-04-01 23.29.78.122
+nudecelebforum.com: 2026-07-27 88.80.24.246 | 2023-06-15 185.107.58.1 | 2023-06-15 185.107.58.2 | 2019-12-10 46.166.136.4 | 2019-12-10 46.166.136.5 | 2019-08-20 109.201.152.100 | 2019-08-20 109.201.152.98 | 2015-10-21 109.201.152.97 | 2015-08-22 37.59.134.141 | 2013-04-01 89.238.161.181 | 2013-04-01 89.238.161.182
+fritchy.com: 2026-07-27 88.80.24.246 | 2025-03-19 46.8.9.207 (resolver: Georgia Institute of Technology) | 2025-03-19 46.8.9.206 (same) | 2025-03-19 46.8.9.205 (same) | 2023-05-13 185.107.58.2 | 2023-05-13 185.107.58.1 | 2020-09-15 104.24.117.66 | 2020-09-15 104.24.116.66 | 2020-09-15 172.67.208.250 | 2019-12-12 46.166.136.5 | 2019-12-12 46.166.136.4 | 2019-09-14 109.201.152.98 | 2019-09-14 109.201.152.100 | 2015-10-08 109.201.152.97 | 2015-08-22 37.59.134.141 | 2013-04-01 89.238.136.172
+vamateur.com: 2026-10-08 46.8.9.220, .226, .228, .225, .223, .227, .224, .229, .222 (detections 0 to 6 of 92) | 2026-07-27 88.80.24.246 | 2023-03-02 185.107.58.2 | 2023-03-02 185.107.58.1 | 2019-12-08 46.166.136.4 | 2019-12-08 46.166.136.5 | 2019-08-22 109.201.152.98 | 2019-08-22 109.201.152.100 | 2018-10-16 159.253.25.197 | 2018-10-16 31.192.228.197 | 2018-10-16 159.253.28.197 | 2015-10-08 109.201.152.97 | 2015-08-18 37.59.134.141
+
+== Subdomains shared by the forums (Subdomain: IPs) ==
+autoconfig.<forum> and autodiscover.<forum>: 185.107.58.25, on all eight (gayheaven.org, vintage-erotica-forum.com, doolls.org, babeforums.org, topboard.org, nudecelebforum.com, fritchy.com, vamateur.com)
+mailer.gayheaven.org: 46.166.186.123
+mailer.vintage-erotica-forum.com: 185.107.58.26, 46.166.186.123
+mailer.doolls.org: 46.166.186.123, 77.247.177.28
+mailer.babeforums.org: 77.247.177.28
+mailer.topboard.org: 46.166.186.123, 77.247.177.28
+mailer.nudecelebforum.com: 46.166.186.123, 77.247.177.28
+mailer.fritchy.com: 46.166.186.123
+mailer.vamateur.com: 46.166.186.123, 77.247.177.28
+ns1.<forum>: 109.201.152.97 and 195.253.65.2, on all eight (vamateur.com also 159.253.25.197, 159.253.28.197)
+ns2.<forum>: 109.201.152.98 and 195.253.64.10, on all eight except fritchy.com (109.201.152.98 only) (vamateur.com also 31.192.228.197, 159.253.28.197)
+
+== Historical SSL Certificates, 2026-07 onward (First seen | Subject) ==
+gayheaven.org: 2026-10-26 gayheaven.org | 2026-08-24 gayheaven.org | 2026-08-20 babeforums.org | 2026-07-13 gayheaven.org
+vintage-erotica-forum.com: 2026-10-22 vintage-erotica-forum.com | 2026-08-19 vintage-erotica-forum.com | 2026-08-17 planetsuzy.org | 2026-07-07 vintage-erotica-forum.com
+doolls.org: 2026-10-30 doolls.org | 2026-08-24 doolls.org | 2026-08-20 babeforums.org | 2026-07-07 doolls.org
+babeforums.org: 2026-10-21 babeforums.org | 2026-08-20 babeforums.org | 2026-07-07 babeforums.org
+topboard.org: 2026-10-24 topboard.org | 2026-08-25 topboard.org | 2026-08-20 babeforums.org | 2026-07-11 topboard.org
+nudecelebforum.com: 2026-10-24 nudecelebforum.com | 2026-08-24 nudecelebforum.com | 2026-08-20 babeforums.org | 2026-08-17 planetsuzy.org | 2026-07-20 nudecelebforum.com
+fritchy.com: 2026-10-26 fritchy.com | 2026-09-16 fritchy.com | 2026-08-20 babeforums.org | 2026-07-19 fritchy.com
+vamateur.com: 2026-10-25 vamateur.com | 2026-08-25 vamateur.com | 2026-10-08 *.vamateur.com | 2026-08-25 vamateur.com | 2026-07-07 vamateur.com
+The babeforums.org certificate seen on six of the other forums has the same thumbprint everywhere: 348e6985b59061f17248f92e52584b3c3d5ee54f.
+The planetsuzy.org certificate seen on vintage-erotica-forum.com and nudecelebforum.com starts d222c6708ac8c7f8625cd0129fbe0c140ceefb (rest cut off).
+
+== Historical Whois, registrant hashes (as shown) ==
+Hashes recurring across the forums: ad81f616267b28de (gayheaven.org, doolls.org, topboard.org, vintage-erotica-forum.com, nudecelebforum.com, vamateur.com, fritchy.com), 1f8f4166599d23ee (gayheaven.org, doolls.org, babeforums.org, topboard.org; replacing ad81f616267b28de or edeae57e15fec50a in rows dated 2022-07-14 on all four), edeae57e15fec50a (babeforums.org, vintage-erotica-forum.com, fritchy.com, vamateur.com), 3495bcf1839c6374 (gayheaven.org, doolls.org, 2025). Country shown beside them differs per domain (GB, SG, CZ, HK, RU, CH). Registrar on all: Gransy.

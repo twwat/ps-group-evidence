@@ -1,0 +1,5 @@
+Requests to 88.80.24.246, 2026-12-03 (controls)
+https://x-made-up-name.test/ via .246 -> 301 http://x-made-up-name.test/ 162 bytes title=301 Moved Permanently
+http://loonervideo.com/ via .246 -> 301 http://www.babeforums.org/ 162 bytes title=301 Moved Permanently
+http://x-made-up-name.test/ via .246 -> 301 http://www.babeforums.org/ 162 bytes title=301 Moved Permanently
+http://babeforums.org/ via .246 -> 301 http://www.babeforums.org/ 162 bytes title=301 Moved Permanently

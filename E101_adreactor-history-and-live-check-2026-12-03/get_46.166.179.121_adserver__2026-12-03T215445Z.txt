@@ -1,0 +1,11 @@
+GET https://adserver.adreactor.com/ via 46.166.179.121
+status: 302
+Server: nginx
+Date: Thu, 03 Dec 2026 21:55:00 GMT
+Content-Type: text/html;charset=ISO-8859-1
+Content-Length: 0
+Connection: keep-alive
+Set-Cookie: JSESSIONID=61D19825DBB389BF3E0F5E1AF0E74134-n1; Path=/; HttpOnly
+Location: https://adserver.adreactor.com/servlet/control
+
+

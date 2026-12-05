@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 04 Dec 2026 00:52:03 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+Set-Cookie: PHPSESSID=aq557r42c4k2l7fjlbt4vc0rql; path=/; domain=.javbangers.com; SameSite=Lax
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Set-Cookie: kt_acctoken=MzcuMTkuMjExLjgz; expires=Sat, 05-Dec-2026 00:52:03 GMT; Max-Age=86400; path=/; domain=.javbangers.com; secure; SameSite=None
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+

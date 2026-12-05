@@ -1,0 +1,12 @@
+===== chat.motherless.xxx A
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"chat.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335597 1800 300 604800 1800"}],"Comment":"Response from 37.209.196.10."}
+===== chat2.motherless.xxx A
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"chat2.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335597 1800 300 604800 1800"}],"Comment":"Response from 2610:a1:1076::1:82."}
+===== im.motherless.xxx A
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"im.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335597 1800 300 604800 1800"}],"Comment":"Response from 2001:dcd:3::10."}
+===== mail.motherless.xxx A
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"mail.motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335597 1800 300 604800 1800"}],"Comment":"Response from 2610:a1:1076::1:82."}
+===== motherless.xxx A
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"motherless.xxx.","type":1}],"Authority":[{"name":"xxx.","type":6,"TTL":900,"data":"a.nic.xxx. admin.tldns.godaddy. 1796335597 1800 300 604800 1800"}],"Comment":"Response from 2610:a1:1076::1:82."}
+===== zz-made-up-name-7f3a.example A
+{"Status":3,"TC":false,"RD":true,"RA":true,"AD":true,"CD":false,"Question":[{"name":"zz-made-up-name-7f3a.example.","type":1}],"Authority":[{"name":".","type":6,"TTL":86386,"data":"a.root-servers.net. nstld.verisign-grs.com. 2026120302 1800 900 604800 86400"}]}

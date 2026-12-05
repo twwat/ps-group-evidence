@@ -1,0 +1,33 @@
+# A records looked up 2026-12-03 19:34:55Z via the system resolver, for every registered domain in unread-blocks_reverse-dns_2026-12-01.txt
+4xpinfo.com	NO ANSWER (gaierror)
+4xpnewsletter.com	NO ANSWER (gaierror)
+bestjournal2u.com	NO ANSWER (gaierror)
+bestjournal4u.com	NO ANSWER (gaierror)
+bestjournal4you.com	NO ANSWER (gaierror)
+bestnewspaper4u.com	NO ANSWER (gaierror)
+bestpartypaper.com	NO ANSWER (gaierror)
+bestsheetforyou.com	NO ANSWER (gaierror)
+bonuschase.com	44.232.173.249 52.40.42.113
+casinosgametutorials.com	NO ANSWER (gaierror)
+cfx-news.com	NO ANSWER (gaierror)
+cfx-newsletter.com	NO ANSWER (gaierror)
+dealergaming.com	NO ANSWER (gaierror)
+dealtourney.com	NO ANSWER (gaierror)
+earnmoneycasinogame.com	NO ANSWER (gaierror)
+easystockpaper.com	NO ANSWER (gaierror)
+exclusivecasinopromotions.com	NO ANSWER (gaierror)
+forexplaceinfo.com	NO ANSWER (gaierror)
+gambling-house-bonus.com	NO ANSWER (gaierror)
+gamemoko.com	172.64.80.1
+hotgamble2u.com	NO ANSWER (gaierror)
+igtslotmachine.com	NO ANSWER (gaierror)
+livegamestips.com	NO ANSWER (gaierror)
+onlinecasinoscitadel.com	NO ANSWER (gaierror)
+onlinecasinosforum.com	185.53.179.128
+slotsmachinefree.com	104.238.61.52
+thebestchic.com	NO ANSWER (gaierror)
+thebestcoin.com	13.223.25.84 54.243.117.197
+thebestcool.com	NO ANSWER (gaierror)
+vid2c.com	64.31.3.237
+wincashout.com	13.248.169.48 76.223.54.146
+wongeta.com	NO ANSWER (gaierror)

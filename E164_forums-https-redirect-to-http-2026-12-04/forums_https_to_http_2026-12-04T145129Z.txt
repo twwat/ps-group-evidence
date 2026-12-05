@@ -1,0 +1,38 @@
+# https:// -> http:// redirect check, run 2026-12-04T145129Z
+# curl -s -o /dev/null -D - -A 'Mozilla/5.0' https://<domain>/
+=== planetsuzy.org
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://planetsuzy.org/
+=== vintage-erotica-forum.com
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://vintage-erotica-forum.com/
+=== fritchy.com
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://fritchy.com/
+=== nudecelebforum.com
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://nudecelebforum.com/
+=== topboard.org
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://topboard.org/
+=== babeforums.org
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://babeforums.org/
+=== gayheaven.org
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://gayheaven.org/
+=== doolls.org
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://doolls.org/
+=== vamateur.com
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Location: http://vamateur.com/

@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Content-Type: text/html;charset=UTF-8
+Set-Cookie: gab=a62f16085efa409d9391caf431d5f179; path=/; domain=.www.dailymail.com; Secure
+Edge-Cache-Tag: env|prod|video|3749953
+Vary: User-Agent
+Content-Security-Policy-Report-Only: block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly
+X-Robots-Tag: noarchive
+Server-Timing: edge; dur=1
+Server-Timing: cdn-cache; desc=HIT
+X-MOL-GEORESP: us
+x-rs-ben-time: Sat, 05 Dec 2026 14-11-27 GMT
+x-rs-time: Sat, 05 Dec 2026 14-11-27 GMT
+X-rs-ops: varnish6-web-a03-fe:6081
+x-rs-ben: cljfe-a1:8181
+x-storage: videopage
+X-Akamai-Transformed: 9 745623 0 pmb=mRUM,3
+Cache-Control: max-age=30
+Date: Sat, 05 Dec 2026 14:11:46 GMT
+Connection: close
+Server-Timing: ak_p; desc="1796479905899_388044879_2590767296_32_27415_1_26_-";dur=1
+

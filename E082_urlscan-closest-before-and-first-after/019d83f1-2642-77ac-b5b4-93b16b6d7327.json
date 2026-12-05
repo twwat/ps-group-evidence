@@ -1,0 +1,745 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "189E299A9F14B16B3C73D9ED2611CED5",
+          "loaderId": "189E299A9F14B16B3C73D9ED2611CED5",
+          "documentURL": "https://cdn2.kaotic.com/",
+          "request": {
+            "url": "https://cdn2.kaotic.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 16127958.93409,
+          "wallTime": 1776035112.599429,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://cdn2.kaotic.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "https://cdn2.kaotic.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "7C0DCE091BFBA3ED84A378EDEAD64D65",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "189E299A9F14B16B3C73D9ED2611CED5",
+            "loaderId": "189E299A9F14B16B3C73D9ED2611CED5",
+            "documentURL": "http://cdn2.kaotic.com/",
+            "request": {
+              "url": "http://cdn2.kaotic.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 16127958.9335,
+            "wallTime": 1776035112.598837,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "7C0DCE091BFBA3ED84A378EDEAD64D65",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "189E299A9F14B16B3C73D9ED2611CED5",
+            "loaderId": "189E299A9F14B16B3C73D9ED2611CED5",
+            "documentURL": "https://cdn2.kaotic.com/",
+            "request": {
+              "url": "https://cdn2.kaotic.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 16127958.93409,
+            "wallTime": 1776035112.599429,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://cdn2.kaotic.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://cdn2.kaotic.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "7C0DCE091BFBA3ED84A378EDEAD64D65",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 650,
+          "dataLength": 0,
+          "requestId": "189E299A9F14B16B3C73D9ED2611CED5",
+          "type": "Document",
+          "response": {
+            "url": "https://cdn2.kaotic.com/",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "accept-ranges": "bytes",
+              "access-control-allow-headers": "Content-Type,X-Requested-With,X-Auth-Token,X-Openstack-Request-Id,X-Container-Meta-type,X-Container-Meta-Temp-URL-Key,Authorization",
+              "access-control-allow-methods": "HEAD,GET,POST,PUT,PATCH,DELETE,OPTIONS",
+              "access-control-allow-origin": "*",
+              "access-control-expose-headers": "X-Container-Meta-Temp-Url-Key,X-Container-Bytes-Used,Last-Modified,X-Timestamp",
+              "cache-control": "max-age=172800",
+              "content-length": "0",
+              "content-type": "text/html; charset=utf-8",
+              "date": "Sun, 12 Apr 2026 23:05:12 GMT",
+              "etag": "d41d8cd98f00b204e9800998ecf8427e",
+              "expires": "Tue, 14 Apr 2026 23:05:12 GMT",
+              "last-modified": "Wed, 31 Jan 2024 13:31:09 GMT",
+              "server": "nginx/1.26.0",
+              "x-cdn-host-id": "AH0543",
+              "x-object-meta-mtime": "1642626958",
+              "x-openstack-request-id": "tx2c8f44227495464a90512-006717bf4f",
+              "x-proxy-cache": "HIT",
+              "x-timestamp": "1706707868.34928",
+              "x-trans-id": "tx2c8f44227495464a90512-006717bf4f"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "2a02:b48:8300::1",
+            "remotePort": 443,
+            "encodedDataLength": 650,
+            "timing": {
+              "requestTime": 16127958.934471,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.204,
+              "dnsEnd": 19.523,
+              "connectStart": 19.598,
+              "connectEnd": 35.319,
+              "sslStart": 25.068,
+              "sslEnd": 35.31,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 35.643,
+              "sendEnd": 36.056,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 41.625,
+              "receiveHeadersEnd": 42.776
+            },
+            "responseTime": 1776035112641.448,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "cdn2.kaotic.com",
+              "sanList": [
+                "cdn2.kaotic.com"
+              ],
+              "issuer": "R13",
+              "validFrom": 1771212764,
+              "validTo": 1778988763,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1771216275397,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100BC69D7A6C919212965DCA7A31E8377F269FF7376539375DFBD379BC84F7B494C022100C5040D26911FE88F8120033994573AEAE17B528F780D2770DBC1079907A8D576"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h1' log",
+                  "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                  "timestamp": 1771216275467,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502207B8A4AAC19248E600FADEC6E4C7698372636BD6CCD2834FFF8B9B30641875971022100AF160EDA12EF40A48E2924922E1812FF72794755957A277E80A04C9CEDC168D0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size": 0,
+          "asn": {
+            "ip": "2a02:b48:8300::1",
+            "asn": "39572",
+            "country": "NL",
+            "description": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+            "name": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V.",
+            "route": "::/30"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "1648417.2",
+          "loaderId": "189E299A9F14B16B3C73D9ED2611CED5",
+          "documentURL": "https://cdn2.kaotic.com/",
+          "request": {
+            "url": "https://cdn2.kaotic.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://cdn2.kaotic.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"147\", \"Google Chrome\";v=\"147\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 16127959.006948,
+          "wallTime": 1776035112.672311,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "7C0DCE091BFBA3ED84A378EDEAD64D65",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 561,
+          "dataLength": 70,
+          "requestId": "1648417.2",
+          "type": "Other",
+          "response": {
+            "url": "https://cdn2.kaotic.com/favicon.ico",
+            "status": 404,
+            "statusText": "",
+            "headers": {
+              "access-control-expose-headers": "X-Container-Meta-Temp-Url-Key,X-Container-Bytes-Used,Last-Modified,X-Timestamp",
+              "access-control-allow-methods": "HEAD,GET,POST,PUT,PATCH,DELETE,OPTIONS",
+              "x-proxy-cache": "EXPIRED",
+              "x-trans-id": "txc64d56610b7844c6ab2cb-0069dc2528",
+              "access-control-allow-origin": "*",
+              "content-length": "70",
+              "date": "Sun, 12 Apr 2026 23:05:13 GMT",
+              "content-type": "text/html; charset=UTF-8",
+              "x-openstack-request-id": "txc64d56610b7844c6ab2cb-0069dc2528",
+              "server": "nginx/1.26.0",
+              "x-cdn-host-id": "AH0543",
+              "access-control-allow-headers": "Content-Type,X-Requested-With,X-Auth-Token,X-Openstack-Request-Id,X-Container-Meta-type,X-Container-Meta-Temp-URL-Key,Authorization"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "2a02:b48:8300::1",
+            "remotePort": 443,
+            "encodedDataLength": 552,
+            "timing": {
+              "requestTime": 16127959.007299,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.091,
+              "sendEnd": 0.139,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 799.1,
+              "receiveHeadersEnd": 799.339
+            },
+            "responseTime": 1776035113471.743,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "cdn2.kaotic.com",
+              "sanList": [
+                "cdn2.kaotic.com"
+              ],
+              "issuer": "R13",
+              "validFrom": 1771212764,
+              "validTo": 1778988763,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1771216275397,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100BC69D7A6C919212965DCA7A31E8377F269FF7376539375DFBD379BC84F7B494C022100C5040D26911FE88F8120033994573AEAE17B528F780D2770DBC1079907A8D576"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h1' log",
+                  "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                  "timestamp": 1771216275467,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502207B8A4AAC19248E600FADEC6E4C7698372636BD6CCD2834FFF8B9B30641875971022100AF160EDA12EF40A48E2924922E1812FF72794755957A277E80A04C9CEDC168D0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "cd08cc3cd7dbd890951754b1e187e2fbe4d68d6a77b2618eb00740a8281c9b56",
+          "size": 70,
+          "asn": {
+            "ip": "2a02:b48:8300::1",
+            "asn": "39572",
+            "country": "NL",
+            "description": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+            "name": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V.",
+            "route": "::/30"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()",
+          "timestamp": 1776035113472.624,
+          "url": "https://cdn2.kaotic.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-04-12T23:05:12.596Z",
+      "frameStartedLoading": "2026-04-12T23:05:12.598Z",
+      "frameNavigated": "2026-04-12T23:05:12.661Z",
+      "domContentEventFired": "2026-04-12T23:05:12.858Z",
+      "frameStoppedLoading": "2026-04-12T23:05:12.858Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "2a02:b48:8300::1"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "asns": [
+      "39572"
+    ],
+    "domains": [
+      "cdn2.kaotic.com"
+    ],
+    "servers": [
+      "nginx/1.26.0"
+    ],
+    "urls": [
+      "https://cdn2.kaotic.com/",
+      "https://cdn2.kaotic.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "cdn2.kaotic.com",
+        "issuer": "R13",
+        "validFrom": 1771212764,
+        "validTo": 1778988763
+      }
+    ],
+    "hashes": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cd08cc3cd7dbd890951754b1e187e2fbe4d68d6a77b2618eb00740a8281c9b56"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": []
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "2a02:b48:8300::1",
+            "geoip": {
+              "country": "NL",
+              "region": "",
+              "timezone": "Europe/Amsterdam",
+              "city": "",
+              "ll": [
+                52.3824,
+                4.8995
+              ],
+              "country_name": "Netherlands",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "2a02:b48:8300::1",
+            "asn": "39572",
+            "country": "NL",
+            "description": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+            "name": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V.",
+            "route": "::/30"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS39572",
+    "asnname": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+    "city": "",
+    "country": "NL",
+    "domain": "cdn2.kaotic.com",
+    "ip": "2a02:b48:8300::1",
+    "server": "nginx/1.26.0",
+    "url": "https://cdn2.kaotic.com/",
+    "redirected": "https-only",
+    "apexDomainAgeDays": 3935,
+    "mimeType": "text/html",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 55,
+    "domainAgeDays": 977,
+    "tlsValidFrom": "2026-02-16T03:32:44.000Z",
+    "apexDomain": "kaotic.com",
+    "tlsIssuer": "R13",
+    "status": "200"
+  },
+  "scanner": {
+    "country": "de"
+  },
+  "stats": {
+    "IPv6Percentage": 100,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "domain": "cdn2.kaotic.com",
+        "size": 70,
+        "encodedSize": 1211,
+        "countries": [
+          "NL"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "cdn2.kaotic.com"
+        ],
+        "ip": "2a02:b48:8300::1",
+        "asn": {
+          "ip": "2a02:b48:8300::1",
+          "asn": "39572",
+          "country": "NL",
+          "description": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V., NL",
+          "name": "ADVANCEDHOSTERS-AS DataWeb Global Group B.V.",
+          "route": "::/30"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "NL",
+          "region": "",
+          "timezone": "Europe/Amsterdam",
+          "city": "",
+          "ll": [
+            52.3824,
+            4.8995
+          ],
+          "country_name": "Netherlands",
+          "metro": 0
+        },
+        "size": 70,
+        "encodedSize": 1211,
+        "countries": [
+          "NL"
+        ],
+        "index": 0,
+        "ipv6": true,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 70,
+        "encodedSize": 1211,
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "securityState": {},
+        "protocol": "h2"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "regDomain": "kaotic.com",
+        "size": 70,
+        "encodedSize": 1211,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "cdn2",
+            "country": "NL"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 70,
+        "encodedSize": 561,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "type": "Other",
+        "compression": "0.1",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 0,
+        "encodedSize": 650,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "type": "Document",
+        "compression": "0.0",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 70,
+        "encodedSize": 1211,
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "server": "nginx/1.26.0"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 70,
+        "encodedSize": 1211,
+        "ips": [
+          "2a02:b48:8300::1"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_256_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "GR"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-04-12T23:05:18.542Z",
+    "url": "http://cdn2.kaotic.com/",
+    "uuid": "019d83f1-2642-77ac-b5b4-93b16b6d7327",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019d83f1-2642-77ac-b5b4-93b16b6d7327/",
+    "screenshotURL": "https://urlscan.io/screenshots/019d83f1-2642-77ac-b5b4-93b16b6d7327.png",
+    "domURL": "https://urlscan.io/dom/019d83f1-2642-77ac-b5b4-93b16b6d7327/",
+    "domain": "cdn2.kaotic.com",
+    "apexDomain": "kaotic.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -83,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

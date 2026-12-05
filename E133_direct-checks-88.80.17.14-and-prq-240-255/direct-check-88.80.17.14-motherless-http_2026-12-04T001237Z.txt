@@ -1,0 +1,83 @@
+Direct requests to 88.80.17.14, 2026-12-04T001237Z: curl error text on https, then plain http (port 80)
+=== https error detail, cdn5-static.motherlessmedia.com and thumbs2.sendvid.com
+cdn5-static.motherlessmedia.com https http=000
+curl: (43) A libcurl function was given a bad argument
+thumbs2.sendvid.com https http=000
+curl: (43) A libcurl function was given a bad argument
+
+=== http://cdn5-static.motherlessmedia.com/images/no_image.jpg
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:38 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..
+
+=== http://cdn5-static.motherlessmedia.com/scripts/site_ads.js
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:38 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn01
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..
+
+=== http://cdn5-thumbs.motherlessmedia.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:38 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..
+
+=== http://cdn-nf.motherlessmedia.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:39 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..
+
+=== http://thumbs2.sendvid.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:39 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..
+
+=== http://cdn.crazyshit.com/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:40 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..
+
+=== http://zz-made-up-name-7f3a.example/
+HTTP/1.1 404 Not Found
+server: openresty/1.31.9.1
+date: Fri, 04 Dec 2026 00:12:40 GMT
+content-type: text/html
+content-length: 159
+x-cache-server: cdn02
+
+http=404 bytes=159
+body sha256: a7fd45be81ad5f01186277c9be9285acda1c42500528f42ac50285f7534d3921  first bytes: <html>..<head><title>404 Not Found</title></head>..<body>..<center><h1>404 Not Found</h1></center>..<hr><center>openresty/1.31.9.1</center>..</body>..</html>..

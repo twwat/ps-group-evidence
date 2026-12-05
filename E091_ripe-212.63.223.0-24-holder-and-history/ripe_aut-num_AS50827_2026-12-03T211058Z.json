@@ -1,0 +1,218 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {},
+    "type-filters": {},
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        },
+        {
+          "value": "no-filtering"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "AS50827"
+        }
+      ]
+    },
+    "sources": {}
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "as-block",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/as-block/AS50220 - AS50841"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "as-block",
+              "value": "AS50220 - AS50841"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "as-block",
+              "value": "AS50220 - AS50841"
+            },
+            {
+              "name": "descr",
+              "value": "RIPE NCC ASN block"
+            },
+            {
+              "name": "remarks",
+              "value": "These AS Numbers are assigned to network operators in the RIPE NCC service region."
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-HM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2024-08-12T14:10:44Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2024-08-12T14:10:44Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS50827"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS50827"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS50827"
+            },
+            {
+              "name": "as-name",
+              "value": "SPACEDUMP-SPLIT-AS"
+            },
+            {
+              "name": "import",
+              "value": "from AS6939 action pref=100; accept AS6939"
+            },
+            {
+              "name": "export",
+              "value": "to AS6939 announce AS50827"
+            },
+            {
+              "name": "import",
+              "value": "from AS42708 action pref=100; accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS42708 announce AS50827"
+            },
+            {
+              "name": "import",
+              "value": "from AS12381 action pref=100; accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS12381 announce AS50827"
+            },
+            {
+              "name": "import",
+              "value": "from AS12552 action pref=100; accept AS12552"
+            },
+            {
+              "name": "export",
+              "value": "to AS12552 announce AS50827"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-SN138-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-SN138-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/AO1000-RIPE"
+              },
+              "name": "admin-c",
+              "value": "AO1000-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/AO1000-RIPE"
+              },
+              "name": "tech-c",
+              "value": "AO1000-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/MNT-SPACEDUMP"
+              },
+              "name": "mnt-by",
+              "value": "MNT-SPACEDUMP",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2010-03-31T12:15:49Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2018-09-04T10:49:51Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.124.2",
+    "timestamp": "2026-11-12T16:21:32Z",
+    "commit-id": "29c438b"
+  }
+}

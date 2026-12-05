@@ -1,0 +1,756 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "FC3D51E5152F91C194456AE973101541",
+          "loaderId": "FC3D51E5152F91C194456AE973101541",
+          "documentURL": "https://www.yuvutu.com/",
+          "request": {
+            "url": "https://www.yuvutu.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 17453784.241728,
+          "wallTime": 1787062512.356265,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://www.yuvutu.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "https://www.yuvutu.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "159CDBCEFE5A6BD14121D62F9471E851",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "FC3D51E5152F91C194456AE973101541",
+            "loaderId": "FC3D51E5152F91C194456AE973101541",
+            "documentURL": "http://www.yuvutu.com/",
+            "request": {
+              "url": "http://www.yuvutu.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 17453784.239687,
+            "wallTime": 1787062512.354222,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "159CDBCEFE5A6BD14121D62F9471E851",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "FC3D51E5152F91C194456AE973101541",
+            "loaderId": "FC3D51E5152F91C194456AE973101541",
+            "documentURL": "https://www.yuvutu.com/",
+            "request": {
+              "url": "https://www.yuvutu.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 17453784.241728,
+            "wallTime": 1787062512.356265,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://www.yuvutu.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://www.yuvutu.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "159CDBCEFE5A6BD14121D62F9471E851",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 1319,
+          "dataLength": 1146,
+          "requestId": "FC3D51E5152F91C194456AE973101541",
+          "type": "Document",
+          "response": {
+            "url": "https://www.yuvutu.com/",
+            "status": 502,
+            "statusText": "Bad Gateway",
+            "headers": {
+              "Connection": "keep-alive",
+              "Content-Length": "1146",
+              "Content-Type": "text/html",
+              "Date": "Tue, 18 Aug 2026 14:15:12 GMT",
+              "ETag": "\"6a64b41f-47a\"",
+              "Server": "nginx"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.247",
+            "remotePort": 443,
+            "encodedDataLength": 173,
+            "timing": {
+              "requestTime": 17453784.242271,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.11,
+              "dnsEnd": 29.946,
+              "connectStart": 30.024,
+              "connectEnd": 100.96,
+              "sslStart": 63.691,
+              "sslEnd": 100.951,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 101.04,
+              "sendEnd": 101.079,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 134.953,
+              "receiveHeadersEnd": 136.092
+            },
+            "responseTime": 1787062512491.753,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "collectionofbestporn.com",
+              "sanList": [
+                "collectionofbestporn.com",
+                "sendvid.com",
+                "www.collectionofbestporn.com",
+                "www.sendvid.com",
+                "www.yuvutu.com",
+                "yuvutu.com"
+              ],
+              "issuer": "YE2",
+              "validFrom": 1785145449,
+              "validTo": 1792921448,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h2'",
+                  "logId": "944E4387FAECC1EF81F3192426A8186501C7D35F3802013F72677D55372E19D8",
+                  "timestamp": 1785148959659,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30460221009EEBF0A34B3EC62A1ACBBB9F9F45D607D649D2A540858027BF40F2F1C9A1F529022100D5B1269DCE29A1C46DDF3F2763CF698AC621E242C035E5FF4364429757FC8734"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1785148960362,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100B16A4C9F6F6DF9A490CCFA373CD25770B64F81031820B809BFE273D699F02BEF022100ABC80FDA379DFC4BCC341ACF0F5B22FC634DC83F856EC19FBBF39C082A6097E5"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "4d69a08623a983e9fae7a88949feccea37202aa00381e2d1e751a6053baf2a61",
+          "size": 1146,
+          "asn": {
+            "ip": "88.80.24.247",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "967786.2",
+          "loaderId": "FC3D51E5152F91C194456AE973101541",
+          "documentURL": "https://www.yuvutu.com/",
+          "request": {
+            "url": "https://www.yuvutu.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://www.yuvutu.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"151\", \"Google Chrome\";v=\"151\", \"Not=A?Brand\";v=\"99\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 17453784.408765,
+          "wallTime": 1787062512.523318,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "159CDBCEFE5A6BD14121D62F9471E851",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 360,
+          "dataLength": 548,
+          "requestId": "967786.2",
+          "type": "Other",
+          "response": {
+            "url": "https://www.yuvutu.com/favicon.ico",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Transfer-Encoding": "chunked",
+              "Content-Encoding": "gzip",
+              "Date": "Tue, 18 Aug 2026 14:15:12 GMT",
+              "Content-Type": "text/html",
+              "Server": "nginx",
+              "Connection": "keep-alive"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.247",
+            "remotePort": 443,
+            "encodedDataLength": 179,
+            "timing": {
+              "requestTime": 17453784.409192,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.224,
+              "sendEnd": 0.278,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 34.456,
+              "receiveHeadersEnd": 35.566
+            },
+            "responseTime": 1787062512558.176,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "collectionofbestporn.com",
+              "sanList": [
+                "collectionofbestporn.com",
+                "sendvid.com",
+                "www.collectionofbestporn.com",
+                "www.sendvid.com",
+                "www.yuvutu.com",
+                "yuvutu.com"
+              ],
+              "issuer": "YE2",
+              "validFrom": 1785145449,
+              "validTo": 1792921448,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h2'",
+                  "logId": "944E4387FAECC1EF81F3192426A8186501C7D35F3802013F72677D55372E19D8",
+                  "timestamp": 1785148959659,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30460221009EEBF0A34B3EC62A1ACBBB9F9F45D607D649D2A540858027BF40F2F1C9A1F529022100D5B1269DCE29A1C46DDF3F2763CF698AC621E242C035E5FF4364429757FC8734"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1785148960362,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100B16A4C9F6F6DF9A490CCFA373CD25770B64F81031820B809BFE273D699F02BEF022100ABC80FDA379DFC4BCC341ACF0F5B22FC634DC83F856EC19FBBF39C082A6097E5"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+          "size": 548,
+          "asn": {
+            "ip": "88.80.24.247",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+          "timestamp": 1787062512512.662,
+          "url": "https://www.yuvutu.com/"
+        }
+      },
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1787062512559.909,
+          "url": "https://www.yuvutu.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-08-18T14:15:12.348Z",
+      "frameStartedLoading": "2026-08-18T14:15:12.353Z",
+      "frameNavigated": "2026-08-18T14:15:12.517Z",
+      "domContentEventFired": "2026-08-18T14:15:12.518Z",
+      "frameStoppedLoading": "2026-08-18T14:15:12.522Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://www.yuvutu.com/",
+        "to": "https://www.yuvutu.com/",
+        "status": 307
+      }
+    ],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "88.80.24.247"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "asns": [
+      "33837"
+    ],
+    "domains": [
+      "www.yuvutu.com"
+    ],
+    "servers": [
+      "nginx"
+    ],
+    "urls": [
+      "https://www.yuvutu.com/",
+      "https://www.yuvutu.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "collectionofbestporn.com",
+        "issuer": "YE2",
+        "validFrom": 1785145449,
+        "validTo": 1792921448
+      }
+    ],
+    "hashes": [
+      "4d69a08623a983e9fae7a88949feccea37202aa00381e2d1e751a6053baf2a61",
+      "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": []
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "88.80.24.247",
+            "geoip": {
+              "country": "SE",
+              "region": "",
+              "timezone": "Europe/Stockholm",
+              "city": "",
+              "ll": [
+                59.3247,
+                18.056
+              ],
+              "country_name": "Sweden",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "88.80.24.247",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS33837",
+    "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+    "city": "",
+    "country": "SE",
+    "domain": "www.yuvutu.com",
+    "ip": "88.80.24.247",
+    "server": "nginx",
+    "url": "https://www.yuvutu.com/",
+    "redirected": "https-only",
+    "apexDomainAgeDays": 2887,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "Technical Difficulties",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 22,
+    "domainAgeDays": 3042,
+    "tlsValidFrom": "2026-07-27T09:44:09.000Z",
+    "apexDomain": "yuvutu.com",
+    "tlsIssuer": "YE2",
+    "status": "502"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "domain": "www.yuvutu.com",
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "www.yuvutu.com"
+        ],
+        "ip": "88.80.24.247",
+        "asn": {
+          "ip": "88.80.24.247",
+          "asn": "33837",
+          "country": "SE",
+          "description": "PRQ-AS Fredrik Holmqvist, SE",
+          "name": "PRQ-AS Fredrik Holmqvist",
+          "route": "88.80.16.0/20"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "SE",
+          "region": "",
+          "timezone": "Europe/Stockholm",
+          "city": "",
+          "ll": [
+            59.3247,
+            18.056
+          ],
+          "country_name": "Sweden",
+          "metro": 0
+        },
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "regDomain": "yuvutu.com",
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "www",
+            "country": "SE"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 548,
+        "encodedSize": 360,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.247"
+        ],
+        "type": "Other",
+        "compression": "1.5",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 1146,
+        "encodedSize": 1319,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.247"
+        ],
+        "type": "Document",
+        "compression": "0.9",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "server": "nginx"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.247"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_128_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "CZ"
+  },
+  "task": {
+    "method": "api",
+    "source": "0181459b",
+    "tags": [],
+    "time": "2026-08-18T14:15:18.031Z",
+    "url": "http://www.yuvutu.com/",
+    "uuid": "01a01539-ea69-7332-8a32-5b05d3fa054d",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/01a01539-ea69-7332-8a32-5b05d3fa054d/",
+    "screenshotURL": "https://urlscan.io/screenshots/01a01539-ea69-7332-8a32-5b05d3fa054d.png",
+    "domURL": "https://urlscan.io/dom/01a01539-ea69-7332-8a32-5b05d3fa054d/",
+    "domain": "www.yuvutu.com",
+    "apexDomain": "yuvutu.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -92,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

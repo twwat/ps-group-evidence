@@ -1,0 +1,54 @@
+* Added sendvid.com:443:88.80.24.247 to DNS cache
+* Hostname sendvid.com was found in DNS cache
+*   Trying 88.80.24.247:443...
+* Connected to sendvid.com (88.80.24.247) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: sendvid.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Thu, 03 Dec 2026 18:13:38 GMT
+< Content-Type: text/html; charset=utf-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Status: 200 OK
+< Cache-Control: max-age=0, private, must-revalidate
+< ETag: "4016622f1cc484f775bc7627b6731195"
+< X-Frame-Options: SAMEORIGIN
+< X-XSS-Protection: 1; mode=block
+< X-Content-Type-Options: nosniff
+< X-Runtime: 0.022560
+< X-Request-Id: e5c83f39-c569-412c-9b72-9287710d25f6
+< Set-Cookie: gsc=IjFhMjQzMmRjLThhM2QtNGE2My1hNjE2LWU2YjFhNzhmYWUyOCI%3D--fb57d73df1dc9e220782ce1a35970bb689482f98; domain=.sendvid.com; path=/; expires=Mon, 03 Dec 2046 18:13:38 -0000
+< Set-Cookie: _sendvid_session=MUkzTFFzeUdBQkgyVkt3eVZkQ1BIa1JOSitVTWZ2MHZ4OXFnTnlyVkQyajBYYlBiaFN1NXozQ05KN1F5UFNCNmZqTzJuT3N0ZEoyb0t5MC9ReEVrcVJ0ZUxUSFl1N2hGWDV0RU1HeE4wTFVQMm45R01ISVlORXg3WC9sZi9aeVpCVzQ3Ymd1YjgyYkNCdVFlYS9ObUJ3PT0tLW9aWkFyZ0psYlNXZUg3ZW5HRnVSK0E9PQ%3D%3D--96fb8f9bf8d0ca4ac2aa7080a0b2adbd0d150b6d; path=/; expires=Thu, 03 Jun 2027 17:13:38 -0000; HttpOnly
+< X-Powered-By: Phusion Passenger 5.0.30
+< 
+{ [3023 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* Connection #0 to host sendvid.com left intact

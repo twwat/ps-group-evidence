@@ -1,0 +1,1815 @@
+{
+  "service": {
+    "name": "search"
+  },
+  "parameters": {
+    "inverse-lookup": {
+      "inverse-attribute": [
+        {
+          "value": "mnt-by"
+        }
+      ]
+    },
+    "type-filters": {},
+    "flags": {
+      "flag": [
+        {
+          "value": "no-referenced"
+        }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "IL-NAYAX-1-MNT"
+        }
+      ]
+    },
+    "sources": {
+      "source": [
+        {
+          "id": "RIPE"
+        }
+      ]
+    }
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "inetnum",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inetnum/185.159.232.0 - 185.159.232.255"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.159.232.0 - 185.159.232.255"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.159.232.0 - 185.159.232.255"
+            },
+            {
+              "name": "netname",
+              "value": "Nayax"
+            },
+            {
+              "name": "country",
+              "value": "IL"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED PA"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2020-07-05T12:21:10Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2020-07-05T12:28:14Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inetnum",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inetnum/185.159.232.0 - 185.159.235.255"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.159.232.0 - 185.159.235.255"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.159.232.0 - 185.159.235.255"
+            },
+            {
+              "name": "netname",
+              "value": "IL-NAYAX-20160715"
+            },
+            {
+              "name": "country",
+              "value": "GB"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL283-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-NL283-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ALLOCATED PA"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-HM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-15T15:02:05Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2016-07-15T15:02:05Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inetnum",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inetnum/185.159.234.0 - 185.159.234.255"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.159.234.0 - 185.159.234.255"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.159.234.0 - 185.159.234.255"
+            },
+            {
+              "name": "netname",
+              "value": "Nayax"
+            },
+            {
+              "name": "country",
+              "value": "DE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "SUB-ALLOCATED PA"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2020-07-05T12:30:50Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2020-07-05T12:30:50Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inetnum",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inetnum/185.63.134.0 - 185.63.134.255"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.63.134.0 - 185.63.134.255"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "185.63.134.0 - 185.63.134.255"
+            },
+            {
+              "name": "netname",
+              "value": "IL-NAYAX-20140710"
+            },
+            {
+              "name": "country",
+              "value": "GB"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL283-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-NL283-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ALLOCATED PA"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-HM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2024-01-23T08:18:19Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2024-01-23T08:18:19Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "inetnum",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/inetnum/195.184.224.0 - 195.184.227.255"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "195.184.224.0 - 195.184.227.255"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "inetnum",
+              "value": "195.184.224.0 - 195.184.227.255"
+            },
+            {
+              "name": "netname",
+              "value": "IL-NAYAX-19971114"
+            },
+            {
+              "name": "country",
+              "value": "GB"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL283-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-NL283-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ALLOCATED PA"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-HM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2024-01-11T11:27:57Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2024-01-11T11:27:57Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "aut-num",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/aut-num/AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS202597"
+            },
+            {
+              "name": "as-name",
+              "value": "nayax"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL283-RIPE"
+              },
+              "name": "org",
+              "value": "ORG-NL283-RIPE",
+              "referenced-type": "organisation"
+            },
+            {
+              "name": "import",
+              "value": "from AS8551 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS8551 announce AS202597"
+            },
+            {
+              "name": "import",
+              "value": "from AS12400 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS12400 announce AS202597"
+            },
+            {
+              "name": "import",
+              "value": "from AS48152 accept ANY"
+            },
+            {
+              "name": "export",
+              "value": "to AS48152 announce AS202597"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "status",
+              "value": "ASSIGNED"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-END-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-END-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-15T15:04:12Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2021-11-07T21:14:02Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.232.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.232.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.232.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "IL"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2018-06-24T16:22:57Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2018-06-24T16:22:57Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.233.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.233.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.233.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "US"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-02-02T08:10:37Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-02-02T08:10:37Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.234.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.234.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.234.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "DE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-02-02T08:09:56Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-02-02T08:09:56Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.234.0/24AS48152"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.234.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.234.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            },
+            {
+              "name": "descr",
+              "value": "DE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-02-02T08:14:42Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-02-02T08:14:42Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.235.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.235.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.235.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "NL"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-02-02T08:11:28Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-02-02T08:11:28Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.235.0/24AS47973"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.235.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS47973"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.235.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS47973"
+            },
+            {
+              "name": "created",
+              "value": "2026-08-24T08:43:42Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-08-24T08:43:42Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.159.235.0/24AS48152"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.235.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.159.235.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            },
+            {
+              "name": "created",
+              "value": "2026-08-24T08:44:12Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-08-24T08:44:12Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/185.63.134.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.63.134.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "185.63.134.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "created",
+              "value": "2026-12-01T09:21:55Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-12-01T09:21:55Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.224.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.224.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.224.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "IL"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-01-29T07:24:01Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-01-29T07:24:01Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.225.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.225.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.225.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "DE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-01-29T07:31:08Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-01-29T07:31:08Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.225.0/24AS48152"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.225.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.225.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            },
+            {
+              "name": "descr",
+              "value": "DE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-01-29T09:23:25Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-01-29T09:23:25Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.226.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.226.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.226.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "US"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-01-29T07:33:54Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-01-29T07:33:54Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.227.0/24AS202597"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.227.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.227.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS202597"
+            },
+            {
+              "name": "descr",
+              "value": "NL"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2025-01-29T07:37:08Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2025-01-29T07:37:08Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.227.0/24AS47973"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.227.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS47973"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.227.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS47973"
+            },
+            {
+              "name": "created",
+              "value": "2026-08-24T06:47:53Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-08-24T06:47:53Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            }
+          ]
+        }
+      },
+      {
+        "type": "route",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/route/195.184.227.0/24AS48152"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.227.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "route",
+              "value": "195.184.227.0/24"
+            },
+            {
+              "name": "origin",
+              "value": "AS48152"
+            },
+            {
+              "name": "created",
+              "value": "2026-08-24T06:48:37Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-08-24T06:48:37Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            }
+          ]
+        }
+      },
+      {
+        "type": "mntner",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "mntner",
+              "value": "il-nayax-1-mnt"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "mntner",
+              "value": "il-nayax-1-mnt"
+            },
+            {
+              "name": "descr",
+              "value": "Startup maintainer"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "name": "auth",
+              "value": "SSO",
+              "comment": "Filtered"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      },
+      {
+        "type": "organisation",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/organisation/ORG-NL283-RIPE"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "organisation",
+              "value": "ORG-NL283-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "organisation",
+              "value": "ORG-NL283-RIPE"
+            },
+            {
+              "name": "org-name",
+              "value": "NAYAX LTD"
+            },
+            {
+              "name": "country",
+              "value": "IL"
+            },
+            {
+              "name": "reg-nr",
+              "value": "513639013"
+            },
+            {
+              "name": "org-type",
+              "value": "LIR"
+            },
+            {
+              "name": "address",
+              "value": "3 Arik Einstein"
+            },
+            {
+              "name": "address",
+              "value": "4659071"
+            },
+            {
+              "name": "address",
+              "value": "Herzliya"
+            },
+            {
+              "name": "address",
+              "value": "ISRAEL"
+            },
+            {
+              "name": "phone",
+              "value": "+972544389289"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "admin-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+              },
+              "name": "tech-c",
+              "value": "SE4324-RIPE",
+              "referenced-type": "person"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/role/AR36877-RIPE"
+              },
+              "name": "abuse-c",
+              "value": "AR36877-RIPE",
+              "referenced-type": "role"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-ref",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-NCC-HM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-05T11:03:47Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2026-05-13T07:26:47Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      },
+      {
+        "type": "role",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/role/AR36877-RIPE"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "nic-hdl",
+              "value": "AR36877-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "role",
+              "value": "Abuse-C Role"
+            },
+            {
+              "name": "address",
+              "value": "18 Raol Walenberg"
+            },
+            {
+              "name": "address",
+              "value": "69719"
+            },
+            {
+              "name": "address",
+              "value": "Tel Aviv"
+            },
+            {
+              "name": "address",
+              "value": "ISRAEL"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "AR36877-RIPE"
+            },
+            {
+              "name": "abuse-mailbox",
+              "value": "abuse@nayax.com"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2019-03-27T11:06:44Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      },
+      {
+        "type": "person",
+        "link": {
+          "type": "locator",
+          "href": "https://rest.db.ripe.net/ripe/person/SE4324-RIPE"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "nic-hdl",
+              "value": "SE4324-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "person",
+              "value": "Shlomi Elimeleh"
+            },
+            {
+              "name": "address",
+              "value": "24 Raol Walenberg"
+            },
+            {
+              "name": "address",
+              "value": "69719"
+            },
+            {
+              "name": "address",
+              "value": "Tel Aviv"
+            },
+            {
+              "name": "address",
+              "value": "ISRAEL"
+            },
+            {
+              "name": "phone",
+              "value": "+972545688015"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "SE4324-RIPE"
+            },
+            {
+              "link": {
+                "type": "locator",
+                "href": "https://rest.db.ripe.net/ripe/mntner/il-nayax-1-mnt"
+              },
+              "name": "mnt-by",
+              "value": "il-nayax-1-mnt",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "created",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "last-modified",
+              "value": "2016-07-05T11:03:46Z"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "type": "locator",
+    "href": "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version": {
+    "version": "1.125",
+    "timestamp": "2026-11-20T10:19:03Z",
+    "commit-id": "1c96e86"
+  }
+}

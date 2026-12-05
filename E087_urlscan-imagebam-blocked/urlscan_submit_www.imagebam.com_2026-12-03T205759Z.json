@@ -1,0 +1,12 @@
+{
+  "message": "Scan prevented ...",
+  "description": "This contains unwanted content, we will not scan it.",
+  "status": 400,
+  "errors": [
+    {
+      "title": "Scan prevented ...",
+      "detail": "This contains unwanted content, we will not scan it.",
+      "status": 400
+    }
+  ]
+}

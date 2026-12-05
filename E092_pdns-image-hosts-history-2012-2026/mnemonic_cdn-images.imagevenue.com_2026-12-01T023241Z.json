@@ -1,0 +1,21 @@
+{
+  "responseCode": 402,
+  "limit": 0,
+  "offset": 0,
+  "count": 0,
+  "metaData": {
+    "millisUntilResourcesAvailable": 18642
+  },
+  "messages": [
+    {
+      "message": "Resource limit exceeded",
+      "messageTemplate": "resource.limit.exceeded",
+      "type": "ACTION_ERROR",
+      "field": null,
+      "parameter": null,
+      "timestamp": 1796092361361
+    }
+  ],
+  "data": null,
+  "size": 0
+}

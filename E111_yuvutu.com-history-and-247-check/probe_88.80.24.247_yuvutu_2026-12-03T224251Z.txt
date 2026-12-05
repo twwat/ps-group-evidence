@@ -1,0 +1,11 @@
+Requests to 88.80.24.247, 2026-12-03
+yuvutu.com :443 -> 502  1146B title=Technical Difficulties | CN=collectionofbestporn.com SAN=['collectionofbestporn.com', 'sendvid.com', 'www.collectionofbestporn.com', 'www.sendvid.com', 'www.yuvutu.com', 'yuvutu.com'] sha256=33d05549ca1ee389
+yuvutu.com :80 -> 301 https://yuvutu.com/ 162B title=301 Moved Permanently
+www.yuvutu.com :443 -> 502  1146B title=Technical Difficulties | CN=collectionofbestporn.com SAN=['collectionofbestporn.com', 'sendvid.com', 'www.collectionofbestporn.com', 'www.sendvid.com', 'www.yuvutu.com', 'yuvutu.com'] sha256=33d05549ca1ee389
+www.yuvutu.com :80 -> 301 https://www.yuvutu.com/ 162B title=301 Moved Permanently
+collectionofbestporn.com :443 -> 502  1146B title=Technical Difficulties | CN=collectionofbestporn.com SAN=['collectionofbestporn.com', 'sendvid.com', 'www.collectionofbestporn.com', 'www.sendvid.com', 'www.yuvutu.com', 'yuvutu.com'] sha256=33d05549ca1ee389
+collectionofbestporn.com :80 -> 301 https://collectionofbestporn.com/ 162B title=301 Moved Permanently
+sendvid.com :443 -> 200  27503B title=Upload and Share Videos - Sendvid | CN=sendvid.com SAN=['*.sendvid.com', 'sendvid.com'] sha256=c3bfceb7fbd0e05b
+sendvid.com :80 -> 404  146B title=404 Not Found
+x-made-up-name.test :443 -> 502  1146B title=Technical Difficulties | CN=collectionofbestporn.com SAN=['collectionofbestporn.com', 'sendvid.com', 'www.collectionofbestporn.com', 'www.sendvid.com', 'www.yuvutu.com', 'yuvutu.com'] sha256=33d05549ca1ee389
+x-made-up-name.test :80 -> 404  146B title=404 Not Found

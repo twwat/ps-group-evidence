@@ -1,0 +1,548 @@
+Confirmation Decision: Investigation into Kick Online Entertainment SA’s failure to comply with requirements to implement Highly Effective Age Assurance
+Issued under section 132 of the Online Safety Act 2023
+Non-confidential version – redactions marked with []
+Non-confidential Confirmation Decision
+31 March 2026 Case reference: CW/01315/07/25
+
+Contents
+Section
+1. Overview ......................................................................................................................... 3 2. Legal Framework ............................................................................................................. 5 3. Ofcom’s investigation and final determinations ............................................................ 12 4. Remedy and Penalty...................................................................................................... 23 5. Annex index ................................................................................................................... 32
+
+1. Overview
+1.0 This is a Confirmation Decision (‘Confirmation Decision’) under section 132 of the Online Safety Act 2023 (the ‘Act’) in respect of Kick Online Entertainment SA, which operates the website www.motherless.com.
+1.1 For the purposes of this Confirmation Decision, Kick Online Entertainment SA is referred to as Kick Online unless otherwise stated.
+1.2 For the reasons given in this document, Ofcom has determined that Kick Online has failed to:
+a) comply with its duties under section 12 of the Act to protect children from encountering pornographic content through the use of highly effective age assurance; and
+b) comply with a statutory information request issued by Ofcom under section 100 of the Act (‘the Notice’).
+What Ofcom has decided – in brief
+Failure to comply with Section 12 of the Act
+From 25 July 2025, section 12 of the Act required Kick Online to implement age verification and/or age estimation (collectively referred to as ‘age assurance’) that is highly effective at determining whether a user is a child, in order to prevent children from encountering pornographic content on its services.
+Ofcom has determined that Kick Online has failed to comply with this requirement. Specifically, during the period from 25 July 2025 to 29 December 2025 (the ‘Relevant Period’) Kick Online, which operates the service motherless.com, did not implement any age assurance measures on its service. As a result, children were not prevented from encountering pornographic content on the service.
+At the time of issuing the Provisional Decision, Ofcom’s provisional finding was that the contravention of section 12 was ongoing. Ofcom notes, however, that after the Provisional Decision was issued, and before this Confirmation Decision, Kick Online has taken steps to implement a method of age assurance that is capable of being highly effective. Ofcom has taken this into account in determining the end of the Relevant Period.
+For the duration of the Relevant Period, Ofcom has determined that Kick Online failed to comply with its duties under the following provisions of Part 3 of the Act:
+• Section 12(3)(a): a duty to operate a service using proportionate systems and processes designed to prevent children of any age from encountering, by means of the service, primary priority content that is harmful to children.
+• Section 12(4): a duty to use age verification or age estimation (or both) to prevent children from encountering primary priority content that is harmful to children which the provider identifies on the service.
+• Section 12(6): a duty to ensure that any age verification or age estimation used is highly effective at correctly determining whether or not a particular user is a child.
+As a result of the above breaches, Ofcom is imposing the following:
+3
+
+• A single penalty of £800,000 on Kick Online in respect of its failure to comply with the duties under Section 12 of Part 3 of the Act.
+Failure to comply with Ofcom’s Information Notice On 30 July 2025, Ofcom issued a statutory information request (‘the Notice’) to Kick Online in connection with Ofcom’s investigation, with a deadline of 14 August 2025, requiring Kick Online to provide information regarding its qualifying worldwide revenue (‘QWR’) and a complete list of all services operated by Kick Online. To date, Kick Online has not responded to the Notice. Therefore, Ofcom has determined that Kick Online has contravened its duty under section 102(8) of the Act to act in accordance with the requirements of the Notice issued under section 100 of the Act. In light of this contravention, Ofcom is imposing the following: • A single penalty of £30,000 on Kick Online in respect of its contravention of Section 102(8)(a)
+of the Act. • A requirement for Kick Online to comply with section 102(8)(a) by taking immediate steps to
+provide Ofcom with a complete list of all sites operated by Kick Online. In the event of continuing non-compliance, Ofcom will impose a daily rate penalty at a rate of £200 per day starting from 12 February 2026 (the day after the date of issue of this Confirmation Decision) in respect of the alleged breaches described in this document (the ‘Information Notice Compliance Date’) until whichever is the sooner of: • the date the section 102(8)(a) duty is complied with; or • 13 April 2026 (60 days starting from the Information Notice Compliance Date). The overview section in this document is a simplified high-level summary only. Ofcom’s findings and reasoning are set out in the full document.
+4
+
+2. Legal Framework
+2.0 The Act creates a new regulatory framework with the general objective of making regulated internet services safer for users in the United Kingdom (UK), particularly for children.
+Scope of the Act
+2.1 This framework applies to regulated internet services, particularly those that host pornographic content. An “internet service” is broadly defined as any service made available via the internet.
+Internet services subject to the Part 3 duties
+2.2 Part 3 of the Act places duties of care on providers of user-to-user services and search services with “links with the United Kingdom”. The duties extend only to the design, operation and use of the service in the UK and, for duties expressed to apply in relation to “users”, as it affects the UK users of the service.1
+2.3 A service is a regulated user-to-user service (‘U2U service’) under the Act2 if:
+a) It is an internet service3 by means of which content4 that is generated directly on the service by a user5 of the service or uploaded to or shared on the service by a user of the service, may be encountered6 by another user, or other users, of the service;7
+b) It has “links with the United Kingdom”; and c) It is not an exempt service under Schedule 18 or a service described in Schedule 2
+(services combining user-generated content or search content not regulated by the Act with pornographic content that is regulated).9
+Links with the United Kingdom
+2.4 A U2U service has “links with the United Kingdom”10 if one or more of the following criteria are met:
+1 Section 8(3) of the Act. 2 A regulated user-to-user service is defined in section 4(2) of the Act. Reference in the Act to a U2U service include a service provided from within and outside of the United Kingdom (section 204(1)). 3 Section 228(1) “a service that is made available by means of the internet”. 4 “Content” means anything communicated by the means of an internet service, whether publicly or privately, including written material or messages, oral communication, photographs, videos, visual images, music and data of any description (section 236(1)). 5 “User” is defined in section 227 of the Act and includes registered and unregistered users (section 227(2)). 6 “Encounter” in relation to content, means read, view, hear or otherwise experience content (section 236(1)). 7 Section 3(1). It does not matter if content is actually shared with another user or users as long as a service has a functionality that allows such sharing, and it does not matter what proportion of content on a service is user-to-user content (section 3(2)). 8 Exempt U2U services under Schedule 1 include where the only user-generated content enabled by the service is email, SMS, MSS or one-to-one live aural communication, services where functionalities are limited to posting reviews or comments relating to provider content, where the U2U service is an internal business service, or where it is provided by a public body, and by education or childcare provider. 9 Section 4(2)(b) of the Act. 10 Section 4(5) of the Act.
+5
+
+a) the service has a “significant number of United Kingdom users”;11 b) “United Kingdom users form one of the target markets for the service (or the only
+target market)”; or c) the service is capable of being used in the United Kingdom by individuals and there are
+reasonable grounds to believe that there is a material risk of significant harm12 presented to individuals in the United Kingdom by user-generated content13 present on the service.14
+2.5 The Act does not prescribe a threshold for what constitutes a “significant number” of UK users or a “target market.” Ofcom considers these factors on a case-by-case basis, taking into account the nature and context of the service and all relevant evidence.
+2.6 Providers of regulated services must comply with the relevant duties in the Act, regardless of whether they are based in the UK or not. The Act treats the “provider” as being the entity that has control over who can use the U2U service (and that entity alone).15 If no entity has control over who can use the user-to-user part of a U2U service, but an individual or individuals have control over who can use that part, the provider of the service is that individual or those individuals.16
+Children’s Access Assessments
+2.7 Sections 35 and 36 of the Act require providers of regulated U2U services in scope of Part 3 to carry out a Children’s Access Assessment (“CAA”) in relation to each service. The purpose of a CAA is to assess and determine:
+a) whether children are able to access the service, or any part of the service; and b) where children are able to access the service, whether the service meets the “child user
+condition” within the meaning of the Act.17
+2.8 Section 36 of the Act further requires providers to complete, record in writing, and retain a CAA for each relevant service. Providers were required to complete and record their first CAA by 16 April 2025.18
+2.9 Where a provider has failed to complete the first required CAA by that statutory deadline, sections 37(4) and (5) of the Act provide that the service is to be treated as “likely to be
+11 A “user” is a “United Kingdom user” if the user is an individual in the United Kingdom or an entity incorporated or formed under the law of any part of the United Kingdom (section 227(1)). 12 The Act defines “harm” in section 234(1) as meaning “physical or psychological harm”. Under section 234(10), reference to “risks of harm” is to be read in the same way as “harm”. Section 234 gives further interpretation of risks of “harm” presented by content. 13 Under section 4(8), “user generated content” has the meaning in section 55(3) and (4). Under those sections, it is content that is (a) generated directly on the service by a user of the service or uploaded to or shared on that service by a user of the service and (b) that may be encountered by another user, or other users, of the service by means of the service. It includes content generated, uploaded or shared by means of software or an automated tool applied by the user. Section 55(4)(b) addresses when a bot or automated tool is regarded as a user. 14 Section 4(6). 15 Section 226(2). “Entity” means a body or association of persons or an organisation, regardless of whether the body, association or organisation is formed under the law or any part of the UK or of a country outside the UK, or a legal person under the law which it is formed (section 236(1)). 16 Section 226(3). 17 Section 35(3). 18 Section 36(1) and Schedule 3.
+6
+
+accessed by children” from 16 April 2025 until such time as a compliant CAA is completed and recorded.19
+2.10 Section 12 of the Act sets out the safety duties that apply in relation to regulated U2U services that are likely to be accessed by children. Accordingly, where a service is treated as likely to be accessed by children under section 37 of the Act, the duties in section 12 apply to that service.
+Section 12 children’s safety duties
+2.11 Section 12 of the Act imposes the following core duties relating to age assurance on service providers in scope of Part 3:
+a) to operate a service using proportionate systems and processes designed to prevent children of any age from encountering, by means of the service, primary priority content20 that is harmful to children; and
+b) to comply with that duty through the use of age verification21 or age estimation22 (or both) to prevent children of any age from encountering primary priority content that is harmful to children which the provider identifies on the service.
+c) Where a provider is required to use age verification or age estimation to comply with the duty to prevent children from encountering primary priority content that is harmful to children, the provider must use age verification or age estimation (or both) that is highly effective at correctly determining whether or not a particular user is a child.
+2.12 The requirement to use age verification or age estimation applies in relation to a particular kind of primary priority content that is harmful to children in all cases, except where:
+a) the provider’s terms of service prohibit the presence of that kind of primary priority content on the service (however expressed), and
+b) that prohibition applies to all users of the service.23
+Kinds of primary priority content harmful to children
+2.13 Primary priority content that is harmful to children includes pornographic content.24
+2.14 Pornographic content means content of such a nature that it is reasonable to assume that it was produced solely or principally for the purpose of sexual arousal.25
+2.15 Not all pornographic content is included as primary priority content. The following content is expressly excluded:
+19 Meaning of “likely to be accessed by children”: 37(4) The second case is where the provider of the service fails to carry out the first children’s access assessment as required by section 36(1). (5)In that case— (a)the service is to be treated as likely to be accessed by children from the date by which the first children’s access assessment was required to have been completed (see Part 1 of Schedule 3), and (b)the service is to continue to be treated as likely to be accessed by children by reason of subsection (4) until such time as the provider completes the first children’s access assessment of the service. 20 Section 12(3)(a). Section 61 sets out the definition of “primary priority content that is harmful to children”. 21 Section 230(2) states that “age verification” means any measure designed to verify the exact age of users of a regulated service. 22 Section 230(3) states that “age estimation” means any measure designed to estimate the age or age-range of users of a regulated service. 23 Section 12(5). 24 Section 61(1) and (2). 25 Section 236.
+7
+
+a) Pornographic content that consists only of text; or
+b) Consists only of text accompanied by:
+i) Identifying content which consists only of text; ii) Other identifying content which is not itself pornographic content; iii) A GIF which is not itself pornographic content; iv) An emoji or other symbol, or v) Any combination of content listed in (i) to (iv).26
+Protection of Children Codes of Practice
+2.16 Ofcom has also had regard to the Protection of Children Codes of Practice, which are prepared and issued under the Act. As set out in the Codes, Ofcom is required to prepare and issue Codes of Practice for providers of Part 3 services, describing measures recommended for the purpose of complying with the statutory duties imposed on those providers, including the children’s safety duties in section 12 of the Act. The Act further provides that where a provider implements the measures recommended to it in a Code, it is to be treated as complying with the relevant duty or duties to which those measures relate, as identified in the Code’s index of recommended measures. Under Section 50 of the Act, when Ofcom is making a decision arising in connection with its statutory functions, it must take account of any relevant part of a Code of Practice—provided that part of the Code was in force at the time and is relevant to the issue Ofcom is considering.
+2.17 Code measure PCU B2 applies to user-to-user services likely to be accessed by children, whose principal purpose is the hosting or dissemination of one or more kinds of primary priority content (as set out above, this includes pornographic content).
+2.18 This measure recommends that such services implement highly effective age assurance at the point of entry to the service, ensuring that children are prevented from accessing any part of the service until they have successfully completed a highly effective age assurance check. Age assurance should operate before any user can view or interact with the service, so that no primary priority content is accessible to a user who has not been confirmed as an adult.
+2.19 Code measure PCU B4 applies to user-to-user services likely to be accessed by children that:
+a) do not have the principal purpose of hosting or disseminating primary priority content; and
+b) either permit one or more kinds of primary priority content under their terms of service, or prohibit all primary priority content in their terms but are unable, at present, to effectively remove such content.
+2.20 This measure recommends that such services implement highly effective age assurance mechanisms to ensure that children are prevented from encountering primary priority content identified on the service. Age assurance should operate wherever children could otherwise be exposed to primary priority content, and must be sufficiently reliable to prevent access until an adult user has successfully completed the age assurance process.
+2.21 Providers may choose alternative measures to those set out in the Codes, but must be able to demonstrate that such measures enable them to comply with their statutory duties
+26 Section 61(6). 8
+
+under section 12 of the Act, including the requirement to implement highly effective age assurance.27
+Age verification and age estimation
+2.22 As set out above, where a provider is required to use age verification or age estimation to prevent children from encountering pornographic content, the method used must be highly effective at accurately determining whether a user is a child.28
+2.23 Ofcom’s ‘Guidance on highly effective age assurance for Part 3 Services’29 (‘the Guidance’) explains that regardless of where the age assurance occurs in the ecosystem or whether it is implemented by the service provider or by a third-party, it is the responsibility of the regulated U2U service provider to ensure that age assurance is implemented in such a way that it is highly effective at determining whether or not a user is a child.
+Kinds of age assurance that are capable of being highly effective
+2.24 The Guidance sets out30 a non-exhaustive list of methods considered capable of being highly effective, including:
+• Open banking; • Photo-identification matching; • Facial age estimation; • Mobile-network operator (MNO) age checks;
+• Credit card checks;
+• Email-based age estimation; and • Digital Identity Services.
+2.25 Additionally, the Guidance sets out details of the kinds of age assurance that are not capable of being highly effective, including:31
+• Self-declaration of age;
+• Age verification through online payment methods which do not require a user to be over the age of 18; and
+• General contractual restrictions on the use of the regulated service by children.
+2.26 The Guidance further notes that implementing one of the example methods is not a guarantee that the service is acting in accordance with the requirements of the Act – service providers need to be able to demonstrate that the method has (or methods have) been implemented in such a way that ensures the overall process as a whole is highly effective.32
+2.27 To be considered highly effective, age assurance should meet each of the following four criteria:33
+27 Protection of Children Code of Practice for user-to-user services 28 Section 12(6). 29 Guidance on highly effective age assurance for part 3 services, published 24 April 2025. 30 See paragraphs 3.7 to 3.13 of Ofcom’s Guidance on highly effective age assurance for part 3 services. 31 See paragraphs 3.14 to 3.16 of Ofcom’s Guidance on highly effective age assurance for part 3 services. 32 See paragraph 3.3 of Ofcom’s Guidance on highly effective age assurance for part 3 services. 33 The full, detailed criteria to ensure an age assurance process is highly effective is set out in Section 4 of Ofcom’s Guidance on highly effective age assurance for part 3 services.
+9
+
+• Technically accurate; • Robust; • Reliable; and • Fair.
+Ofcom’s information gathering powers and relevant duties on providers
+2.28 Under section 100(1) of the Act, Ofcom may require providers of regulated services (and other persons) to provide them with any information required for the purposes of exercising, or deciding whether to exercise, any of Ofcom’s online safety functions.34 This includes any information required for the purposes of assessing compliance with any duty or requirement set out in section 12 of the Act.
+2.29 Section 100(4) requires that the powers conferred by section 100(1) of the Act must be exercised in a way that is proportionate to the use to which the information is to be put in the exercise of Ofcom’s functions.
+2.30 Section 100(5) sets out the persons who are required to provide Ofcom with the information as described in Section 100(1). This includes a provider of a user-to-user service or a search service,35 and a person who appears to Ofcom to have, or to be able to generate or obtain, information required by Ofcom.
+2.31 Section 100(6) outlines the purposes for which Ofcom may require the provision of information. Ofcom has set out the relevant duties for which it sought the information requested in the Notice below.
+2.32 Under section 102(8)(a) of the Act, a person who received an information notice under section 100 of the Act has a duty to act in accordance with the requirements of the notice. This includes responding to the information notice by the deadline set out in the notice.
+Service of notices
+2.33 Section 208(2)(d) of the Act allows Ofcom to serve a notice by sending it by email to a person’s email address.
+2.34 Under section 208(10) of the Act, a person’s email address for this purpose is: (a) any email address published for the time being by that person as an address for contacting that person; or (b) if there is no such published address, any email address by means of which Ofcom believes, on reasonable grounds, that the notice will come the attention of that person or (where that person is an entity) any director or other officer of that entity.36
+2.35 Under section 208(11) a notice sent by email is to be treated as served 48 hours after it was sent, unless the contrary is proved.
+34 Section 100(5) sets out the persons to whom Ofcom has the power to issue an information notice under the Act. Ofcom’s power to request information includes, under section 204(2), a power to request documents held outside the UK. 35 Section 100(5)(a). 36 Section 208 of the Act defines “officer” in relation to an entity, as including a director, a manager, a partner, an associate, a secretary or, where the affairs of the entity are managed by its members, a member.
+10
+
+Ofcom’s powers to issue Confirmation Decisions
+2.36 Where Ofcom has issued a provisional decision to a person and the period allowed for representations has expired, Ofcom has powers under section 132(3) of the Act to issue a confirmation decision to that person if they are satisfied that the person has failed, or is failing, to comply with a notified requirement. For the purposes of section 132, a ‘notified requirement’ means a duty or requirement to which a Provisional Decision relates.
+2.37 A confirmation decision issued by Ofcom under section 132(3) of the Act may require the person to take steps to comply with the notified requirement and/or remedy the failure to comply. It may also require the person to pay a penalty.37
+2.38 Where a person is required to take steps to comply with the notified requirement and/or to remedy the failure to comply, the confirmation decision must:
+• specify the steps that are required; • set out Ofcom’s reasons for the decision to impose those requirements; • specify each notified requirement to which the steps relate; • specify the period during which the failure to comply with a notified requirement has
+occurred, and whether the failure is continuing; • specify a reasonable period within which each of the steps specified must be taken; • contain details of the rights of appeal under section 168 of the Act; and • contain information about the consequences of not complying with the requirements
+included in the decision (including information about the further kinds of enforcement action that it would be open to Ofcom to take).38
+2.39 A confirmation decision must also contain information about any penalty imposed, including information about the consequences of not paying the penalty.39
+2.40 Where a confirmation decision imposes a daily rate penalty in respect of a continuous failure to comply with a notified requirement, it must, in addition to the matters outlined at paragraph 2.38 above, state:
+• the daily rate of the penalty and how the penalty is calculated; • that the person will be liable to pay the penalty if that same failure continues after the
+compliance date; • the date from which the penalty begins to be payable, which must not be earlier than
+the day after the compliance date; and • provide for the penalty to continue to be payable at the daily rate until:
+i) the date on which the notified requirement is complied with, ii) if the penalty is imposed in respect of a failure to comply with more than one
+notified requirement, the date on which the last of those requirements is complied with, or iii) an earlier date specified in the Confirmation Decision or Ofcom otherwise directs that the daily penalty shall cease.40
+37 Section 132(5) of the Act. 38 Section 137(5)(g). 39 Section 137(5). 40 Section 137(8).
+11
+
+3. Ofcom’s investigation and
+final determinations
+Content warning – explicit descriptions of sexual activity included in this section
+A: Ofcom’s investigation
+3.0 On 16 January 2025, Ofcom announced it was opening an enforcement programme into the implementation of age assurance measures by certain regulated providers of pornographic content. On 25 July 2025, Ofcom expanded the enforcement programme to include assessing the implementation of age assurance by services that allow user-generated pornographic content.41
+3.1 From 25 July 2025, Ofcom conducted reviews of services whose primary purpose appeared to be to allow pornographic content to establish if they were likely to be within scope of Part 3 duties.
+3.2 On 28 July 2025, Ofcom initially reviewed the service motherless.com, which it considers to be operated by Kick Online, and identified concerns that Kick Online had not implemented age assurance on its service. The initial user mapping journey undertaken on 28 July 2025 is provided as Annex 1 to this Confirmation Decision. Ofcom has conducted additional reviews of motherless.com throughout the investigation. The user mapping journey of these additional reviews are provided as Annex 2.42
+Correspondence with Kick Online
+3.3 As part of Ofcom’s efforts to promote compliance with the age assurance duties across the industry, prior to 25 July 2025 Ofcom sought to engage with providers of certain adult services, including Kick Online. These efforts included offering support and requesting information about the age assurance measures that Kick Online intended to implement to comply with its duties under section 12 of the Act. Annex 3 and Annex 3a evidence Ofcom’s attempt to engage with Kick Online regarding the age assurance duties on 30 June 2025. Annex 4 evidences Ofcom’s chaser correspondence of 16 July 2025, which Ofcom sent due to a lack of response from Kick Online regarding the correspondence of 30 June 2025.
+3.4 Despite Ofcom’s attempts to contact Kick Online via its published email address, dmca@motherless.com (see page 12 of Annex 1 for evidence that this email address is published on motherless.com), which Kick Online had previously used to correspond with Ofcom within the last 12 months (see Annex 5 for correspondence sent to Ofcom on 13 May 2025); and []@motherless.com, which Kick Online had also previously used for
+41 See the programme updates of 16 January and 24 July 2025: Enforcement Programme to protect children from encountering pornographic content through the use of age assurance. 42 In addition to the initial review of 28 July 2025, evidenced in Annex 1, additional reviews were conducted on 12, 18, and 26 August 2025, 1, 8, 15, 23, and 29 September 2025, 6, 13, 20, and 27 October 2025, and 3, 12, and 17 November 2025, as evidenced in Annex 2. Further, motherless.com’s terms of use agreement was accessed 29 July 2025, evidenced in Annex 12, motherless.com’s privacy policy (Annex 13), Help page (Annex 15), and 2257 Statement (Annex 16) were accessed 3 September 2025, and a search for the term ‘British’ on motherless.com was undertaken 24 October 2025, evidenced in Annex 14.
+12
+
+correspondence with Ofcom within the same period (see Annex 6 for correspondence sent to Ofcom on 15 May 2025, signed off from the Legal Department of motherless.com), Kick Online did not respond to Ofcom’s queries regarding the age assurance measures it intended to implement.
+3.5 On 28 July 2025, Ofcom reviewed the service motherless.com and identified concerns that Kick Online had not implemented age verification or age estimation measures on its service.43
+3.6 On 30 July 2025, Ofcom wrote to Kick Online via both email addresses referenced above to confirm that it had opened an investigation into whether Kick Online had complied with its duties under section 12 of the Act, specifically the requirement to implement highly effective age assurance. See Annexes 7 and 7a for a copy of the case opening documents.
+3.7 On the same day, Ofcom issued a statutory information Notice requiring Kick Online to provide specified information by 14 August 2025. See Annex 8 for a copy of the Notice.
+3.8 Following Kick Online’s failure to respond, Ofcom issued a final warning on 19 August 2025 and subsequently expanded the scope of the investigation on 27 August 2025 to include a potential breach of section 102(8) of the Act. See Annexes 9 and 9a for a copy of the final warning correspondence and Annexes 10 and 10a for a copy of the scope expansion correspondence. To date, Ofcom has not received a response from Kick Online to the Notice, nor any response or correspondence regarding the investigation which is the subject of this Confirmation Decision.
+3.9 On 19 November 2025, Ofcom issued a Provisional Decision to Kick Online via email, in which Ofcom set out its provisional findings that Kick Online had failed, and was continuing to fail, to implement highly effective age assurance to prevent children from encountering pornographic content; and had failed, and was continuing to fail, to comply with the duty set out within section 102(8)(a) of the Act in respect of the Notice.
+3.10 In the Provisional Decision, Ofcom informed Kick Online that it had until 5pm on 17 December 2025 to make written representations to Ofcom about the matters set out in the Provisional Decision and to inform Ofcom if it would also like to make oral representations.
+3.11 Ofcom did not receive any representations or response from Kick Online about the matters set out in the Provisional Decision.
+Failure to complete a Children’s Access Assessment
+3.12 On 12 December 2025, following the issuing of the Provisional Decision, Ofcom wrote to Kick Online to explain that: (a) for the purposes of this investigation, it considered it was reasonable to consider that Kick Online had failed to complete the first required CAA; and (b) therefore, that its service is “likely to be accessed by children” within the meaning of the Act.
+3.13 Ofcom invited Kick Online to make representations on this matter (and extended the timeframe to make representations on the Provisional Decision) by 5 January 2026. Kick Online did not respond to that letter, nor did it provide Ofcom with a CAA for motherless.com.
+43 See Annex 1 for the initial user mapping journey. 13
+
+B: Application of Part 3 Duties of the Act to Kick Online
+3.14 Kick Online is a public limited company registered in Costa Rica (See Annex 11 for a copy of the Kick Online entry on the National Registry, Costa Rica). Ofcom considers that Kick Online operates an internet service, motherless.com, which allows users to upload and/or share pornographic content, including videos and images, that can be encountered by other users of the service.
+3.15 For the reasons set out below, Ofcom considers that motherless.com meets the conditions set out in the Act and was therefore within scope of Part 3 of the Act during the Relevant Period (and remains in scope).
+Kick Online is the provider of motherless.com
+3.16 Under section 226(2) of the Act, a provider is defined as the entity that has control over who can use the U2U part of a service. This includes control over whether users can register, upload content, or interact with other users.
+3.17 Ofcom conducted reviews of motherless.com on 28 and 29 July 2025,44 3 September 2025,45 and on various dates throughout August to November 2025 evidenced in Annex 2,46 to assess whether the service was in scope of the age assurance duties under Part 3 of the Act. Based on this review, and other evidence available and referenced in this Confirmation Decision, Ofcom considers Kick Online to be the provider of motherless.com for the following reasons:
+a) The motherless.com terms of use agreement, reviewed on 29 July 2025, identifies Kick Online as the operator of the service. Kick Online is referred to as ‘the Company’; the Company ‘welcomes you to www.motherless.com’; the website and its contents are described as ‘owned by the Company’; and the Company is stated to have the authority to revoke access and cancel accounts.47 A copy of the terms of use agreement, accessed 29 July 2025, is provided as Annex 12.
+b) The motherless.com privacy policy, reviewed on 3 September 2025, identifies Kick Online as the company responsible for the processing of users’ personal data.48 A copy of the privacy policy, accessed 3 September 2025, is provided as Annex 13.
+44 See Annex 1 for the initial user mapping journey and Annex 12 for the terms of use agreement accessed 29 July 2025. 45 See Annex 13 for the privacy policy, Annex 15 for the Help page, and Annex 16 for the 2257 Statement, all accessed 3 September 2025. 46 The dates of reviews undertaken, as evidenced in Annex 2, are: 12, 18, and 26 August 2025, 1, 8, 15, 23, and 29 September 2025, 6, 13, 20, and 27 October 2025, and 3, 12, and 17 November 2025. 47 Specifically, the terms of use agreement states: ‘Kick Online Entertainment S.A. (the “Company”) welcomes you to www.motherless.com (the “Website”) […] the Website and its entire contents, features, and functionality (including all information, software, text, displays, images, video, audio, and audiovisual combinations and the design, selection, and arrangement of it) are owned by the Company’ […] ‘If you breach any part of this agreement, the Company may revoke your license to access the Website, block your access, and cancel your account (if you have one).’ See Annex 12. 48 Specifically, the privacy policy states: ‘Kick Online Entertainment S.A. (the “Company”) respects your privacy […] This policy describes the types of information the Company may collect from you or that you may provide when you visit the website located at www.motherless.com (the “Website”) and the Company’s practices for collecting, using, keeping, protecting, and disclosing that information.’ See Annex 13.
+14
+
+3.18 Ofcom has also previously received correspondence from Kick Online on 13 and 15 May 2025 regarding the service motherless.com, as referenced in paragraph 3.4 of this Confirmation Decision (evidenced as Annexes 5 and 6).
+3.19 Taken together, this evidence supports Ofcom’s determination that Kick Online exercises control over the user-to-user functionality of motherless.com and is therefore the provider of the service within the meaning of section 226(2) of the Act.
+Motherless.com is a user-to-user service
+3.20 Ofcom has determined that motherless.com is a regulated user-to-user service within the meaning of section 4(2) of the Act. Specifically, Ofcom’s reviews found that motherless.com is an internet service which includes functionalities that enable users to generate, upload, or share "content"49 that can then be "encountered" (e.g. read or viewed) by other users of the service. This is demonstrated by the following:
+• The motherless.com terms of use agreement states that ‘the Website allows users to upload, share, and view user generated pornographic content’ and includes a section titled ‘user generated content’ (Annex 12).
+• The motherless.com privacy policy states that users ‘may also provide information to be published or displayed (“posted”) on public areas of the Website, or transmitted to other users of the Website or third parties (collectively, “user contributions”).’ (Annex 13).
+• There is an ‘upload’ option available on the website’s landing page. (Annex 1, page 3).
+• The tag line at the bottom of the landing page states that ‘all content posted to this site is 100% user contributed’. (Annex 1, page 10).
+• Videos, images, and comments are attributed to speciﬁc users (Annex 1, for example on page 3 the videos listed under ‘videos being watched now’ are attributed to speciﬁc users, whose usernames have been redacted).
+3.21 Ofcom does not consider that motherless.com is an exempt service as provided for by Schedule 1 of the Act,50 nor is it a service of a kind described in Schedule 2.51
+Kick Online’s service allows (user-generated) pornographic content
+3.22 Paragraph 2.14 of this Confirmation Decision explains how “pornographic content” is defined in the Act and footnote 13 on page 6 explains what “user-generated content” means.
+3.23 The website’s terms of use agreement52 confirm that user-generated content is permitted, and that motherless.com did not prohibit pornographic content for all users during the
+49 Section 236(1) of the Act: “content” is defined as anything communicated by means of an internet service, whether publicly or privately, including written material or messages, oral communications, photographs, videos, visual images, music and data of any description. 50 Schedule 1 states that a Part 3 service is exempt if the conditions in paragraph 7(2) of Schedule 1 (internal business service conditions) are met in relation to that part. 51 Services combining user-generated content or search content not regulated by the Act with pornographic content that is regulated. 52 See Annex 12.
+15
+
+Relevant Period - the terms explicitly state that the site allows users to upload, share, and view user generated pornographic content, including sexually explicit images and videos. A provider of a service likely to be accessed by children must use highly effective age assurance to prevent children from accessing primary priority content unless its terms of service prohibit such content (including pornographic content) for all users.53
+3.24 In the terms of use agreement, motherless.com describes itself as a website ‘that allows adult content’ and includes a ‘notice of explicit content’ which states ‘the Website contains content […] including heterosexual, bisexual, homosexual, and transsexual situations of a sexual nature.’
+3.25 Furthermore, as set out in section C, Ofcom’s review found that the content on motherless.com is frequently categorised using sexually explicit terms and content thumbnails are often explicitly sexual in nature.54
+3.26 In summary, motherless.com is operated as a dedicated pornographic service and the content on the website is primarily pornographic. Based on the nature of the usergenerated content encountered on the service, Ofcom has determined that such content was produced solely or principally for the purpose of sexual arousal and therefore meets the definition of pornographic content under the Act.
+Motherless.com has “links with the United Kingdom”
+3.27 Motherless.com is in scope of the Act and has “links with the UK” as:
+• it has a significant number of UK users;
+• UK users form one of its target markets; and/or
+• the service is capable of being used by users in the UK and there are reasonable grounds to believe that there is a material risk of significant harm to individuals in the UK presented by user-generated content present on the service.
+Significant number of UK users
+3.28 The Act does not define a “significant number” of UK users for the purposes of considering whether a service has “links with the UK”. Ofcom considers this on a case-by-case basis, taking into account the nature and context of the service.
+3.29 The approximate number of unique monthly UK users for motherless.com, using data provided by []55, is as follows:
+• April 2025: c.950K to 1 million • May 2025: c.800K to 850K • June 2025: c.750K to 800K • July 2025: c.850K to 900K • August 2025: c.800K to 850K • September 2025: c.700K to 750K
+53 Sections 12(4) and 12(5)(a) of the Act. 54 See Annex 1 for the full user journey mapping conducted for motherless.com, which evidences the examples listed in section C. 55 The traffic figure and engagement metrics presented are estimates provided by []. [] aggregates data from multiple sources to statistically model website traffic. These figures are algorithmic estimates, not direct measurements.
+16
+
+3.30 Ofcom considers “significant number of UK users” to mean UK user numbers that are material in the context of the service, rather than necessarily large or substantial. Providers should therefore err on the side of caution when assessing whether they have a significant number of UK users. A user does not need to be registered to count, but persons acting in the course of the provider’s business should be excluded. Providers should be able to distinguish these categories when determining whether there is a significant number of UK users.
+3.31 On this basis, Ofcom finds that motherless.com has monthly UK unique user numbers that are significant within the meaning of section 4(5)(a) of the Act.
+UK users form one of motherless.com’s “target markets”
+3.32 The Act does not define what constitutes a “target market”. Ofcom’s Overview of Regulated Services Statement56 sets out a number of factors which could indicate that the UK is a target market, such as the way a service is designed, promoted, or how it receives revenue.
+3.33 From its reviews, Ofcom identified content on motherless.com that was targeted towards UK users and/or indicated that the UK is a target market. For example:
+• Some advertisements on the site appeared to be location-specific, such as ‘Anna, 45, Southwark’, as evidenced on p.9 of Annex 1.
+• Searching ‘British’ on the site on 24 October 2025 evidenced that there were 26.4K videos, 99.9K images, 520 galleries, 399 boards, and 46 groups categorised or tagged as ‘British’. Examples of group names include ‘Best of British’, ‘UK British English Girls’, and ‘Only British’, suggesting that the content is intended to particularly relate to the UK. The results of this search are evidenced at Annex 14.
+• The Help page of motherless.com includes the question ‘can I earn credits with my uploads?’ and the answer explains that only ‘quality views’ are counted towards earning credits, and that ‘quality views are defined as unique views from one of the following countries: The United States, United Kingdom, […]’. This suggests that UK user traffic is particularly valued. This question and answer, available on motherless.com when accessed on 3 September 2025, is evidenced at Annex 15.
+3.34 For these reasons, Ofcom finds that the UK formed one of motherless.com’s target markets during the Relevant Period, for the purposes of section 4(5)(b) of the Act.
+3.35 Ofcom therefore considers, in addition, or in the alternative, that the UK was a target market for motherless.com for the Relevant Period.
+The service is capable of being used by users in the UK and there are reasonable grounds to believe that there is a material risk of significant harm to individuals in the UK presented by usergenerated content present on the service
+3.36 The Act requires providers to implement age assurance to prevent children of any age from encountering primary priority content because such content is considered particularly harmful to children. Ofcom’s Children’s Register of Risks57 sets out some of the harmful impacts that encountering pornographic content can have on children.
+56 Overview of regulated services, published 16 December 2024. 57 See Ofcom’s Children’s Register of Risks, published 24 April 2025, particularly the ‘impacts’ section, pp.3841.
+17
+
+3.37 During the Relevant Period, motherless.com was capable of being used by users in the UK58 and did not implement any form of age assurance to ensure that such users were not children. As a result, there was a material risk that UK children could have experienced significant harm from encountering pornographic content on Kick Online’s service.
+3.38 Therefore, in addition, or in the alternative, Ofcom also considers there are reasonable grounds to believe that motherless.com presented a material risk of significant harm to individuals in the UK, specifically UK child users, due to the user-generated content on the service.
+Application of the Section 12 duties to motherless.com
+3.39 As noted at paragraphs 3.12 and 3.13 above, Ofcom has reasonable grounds to believe that Kick Online has not completed the first required CAA.
+3.40 In the absence of a completed CAA, motherless.com is to be treated as “likely to be accessed by children” from 16 April 2025, in accordance with sections 37(4) and (5) of the Act.
+3.41 Section 12 of the Act sets out the duties that apply to regulated user-to-user services that are likely to be accessed by children. Accordingly, the section 12 duties apply to motherless.com from 25 July 2025.
+C: Kick Online’s compliance with its duties under Part 3, section 12 of the Act
+3.42 For the following reasons, Ofcom has determined that there are reasonable grounds to believe that Kick Online failed to comply with the duty set out within section 12 of the Act to implement highly effective age assurance to prevent children from encountering pornographic content on its service, motherless.com.
+3.43 In making this determination, Ofcom has had regard to the relevant measures in the Protection of Children Code of Practice59 (including measures B2 and B4).60
+3.44 Ofcom makes this finding in respect of the period from 25 July 2025 to 29 December 2025 (the Relevant Period).
+Pornographic content was available on the service
+Content warning – explicit descriptions of sexual activity included in this section
+3.45 As noted at paragraphs 3.22 to 3.26 of this Confirmation Decision, Ofcom’s reviews of the service found that motherless.com is marketed and operated as a dedicated pornographic service. In particular, the initial review on 28 July 2025,61 and the additional reviews
+58 Ofcom’s reviews demonstrated that motherless.com was freely accessible on the open web from a UK IP address. 59 Protection of Children Code of Practice for user-to-user services 60 It is not necessary to determine which measure applies in this case. Regardless of whether a service has a principal purpose of disseminating pornographic content, section 12 of the Act requires providers of services that are likely to be accessed by children and that allow such content to implement highly effective age assurance. 61 See Annex 1.
+18
+
+conducted between August and November 2025,62 showed that pornographic content was available on the service. A summary of Ofcom’s findings is set out in the rest of this section.
+Motherless.com is marketed and operated as a dedicated pornographic service
+3.46 The landing page of motherless.com displays an ‘RTA’ (Restricted to Adults) label, a voluntary tag used by website providers to indicate that their service is inappropriate for children.63
+3.47 The site also includes a 2257 Statement page,64 available as Annex 16, that motherless.com may contain ‘actual or simulated sexually explicit conduct’ on the site. The statement further states that ‘we label motherless.com using available labelling standard to represent ourselves as an adult website for mature audiences only.’
+3.48 The terms of use agreement65 reinforces this positioning by:
+a) Referring to motherless.com as a ‘website that allows adult content’;
+b) Including a ‘notice of explicit content’ stating that ‘the website contains content that may be offensive, indecent, or objectionable, including heterosexual, bisexual, homosexual, and transsexual situations of a sexual nature’;
+c) Confirming that motherless.com ‘allows visual media of consenting adults for consenting adults’ and that ‘the Website allows users to upload, share, and view user generated pornographic content, including sexually explicit images and videos’; and
+d) Stating that ‘the website contains uncensored sexually explicit material unsuitable for minors’ and that, by accessing the service, users are confirming that they are ‘aware of the adult nature of the content available’ and ‘are not offended by visual images, verbal descriptions, and audio sounds of a sexually oriented nature, which may include graphic visual depictions and descriptions of nudity and sexual activity’.
+Actual pornographic content observed on motherless.com
+3.49 On accessing the landing page of the site, many of the thumbnails of the videos on the website are of explicit sexual activity, such as []. Annex 1, p.3.
+3.50 The titles of multiple videos reference pornographic content, such as ‘[]’, ‘[]’, and ‘[]’. Annex 1, p.4.
+3.51 Multiple categories of content, listed down the left-hand side of the landing page, also indicate the presence of pornographic content, such as ‘[]’, ‘[]’, and ‘[]’. Annex 1, pp.4-5.
+Final determinations
+3.52 The user-generated content that is allowed and can be encountered on motherless.com by other users of the service is sexually explicit and constitutes pornographic content, in that
+62 See Annex 2. 63 See Annex 1, p.10. 64 It is noted that a ‘2257 Statement’ is a legal declaration under U.S law (18 U.S.C. § 2257) to confirm that models in sexually explicit visual material were over the age of 18 when the content was produced. 65 See Annex 12.
+19
+
+the content is of such a nature that it is reasonable to assume that it was produced solely or principally for the purpose of sexual arousal.66
+3.53 For these reasons, Ofcom has determined that pornographic content was available on motherless.com during the Relevant Period.
+The service did not use highly effective age verification or age estimation to identify children and prevent them from encountering pornographic content
+3.54 To comply with section 12 of the Act, providers of Part 3 services that allow pornographic content, and are likely to be accessed by children, must use age verification or age estimation (or both) to ensure that children are prevented from encountering usergenerated pornographic content on its services. The age verification or age estimation used must be of such a kind, and used in such a way, that it is highly effective at correctly determining whether or not a particular user is a child.
+3.55 Paragraphs 3.7-3.13 of the Guidance67 sets out the kinds of age verification or age estimation that may be capable of being highly effective at determining whether or not a particular user is a child, as well as kinds of age assurance that are not capable of being highly effective. The Guidance states that general contractual restrictions, including conditions in the terms of service prohibiting users who are under 18, general disclaimers that users should be over 18, and warnings on specific content that the content is only suitable for over 18s, are not capable of being highly effective if used in isolation.
+3.56 Ofcom’s user journey reviews of motherless.com on 28 July 2025,68 and throughout August to November 2025,69 demonstrated that at no stage while accessing the service were Ofcom’s reviewers required to complete any form of age verification or age estimation. The only reference to age-related access observed was a statement in the service’s terms of use agreement that ‘only adults (1) who are at least 18-years old and (2) who have reached the age of majority where they live may access the Website.’70
+3.57 Ofcom notes that, between 29 December 2025 and 5 January 2026, Kick Online appears to have implemented a form of age assurance that is capable of being highly effective within the meaning of the Act on motherless.com. Annex 20 evidences this change: the site check conducted on 29 December 2025 showed that no age assurance was in place, while the subsequent check conducted on 5 January 2026 showed that age assurance had been implemented. Ofcom has therefore determined that the Relevant Period for this Confirmation Decision is 25 July 2025 to 29 December 2025, being the last date on which Ofcom observed a failure to implement age assurance.
+Final determinations
+3.58 Ofcom has determined that, from 25 July 2025, Kick Online was required to have implemented age assurance of a kind that is highly effective at determining whether or not a user is under the age of 18, prior to pornographic material being displayed to its users.
+3.59 Ofcom has determined that, for the duration of the Relevant Period, no age verification or age estimation was in place on the service motherless.com. As such, Ofcom concludes that
+66 Section 236. 67 Guidance on highly effective age assurance for part 3 services, published 24 April 2025. 68 See Annex 1. 69 See Annex 2. 70 See Annex 12.
+20
+
+Kick Online has failed to comply with the duties under section 12(3)(a), section 12(4) and section 12(6) of the Act in respect of its service motherless.com for the period from 25 July 2025 to 29 December 2025.
+D: Kick Online’s compliance with section 102(8) of the Act
+The Notice
+3.60 As noted at paragraph 3.7, as part of its investigation, Ofcom issued a formal request for information to Kick Online on 30 July 2025 (‘the Notice’). The Notice sought information regarding Kick Online’s qualifying worldwide revenue (‘QWR’) and a complete list of all services – in addition to motherless.com – operated by Kick Online.71
+3.61 Ofcom sent the Notice on 30 July 2025 via email to the email addresses dmca@motherless.com and []@motherless.com.72
+3.62 Ofcom did not receive any delivery failure notifications for the email addresses for any of the correspondence sent between 30 July 2025 and 27 August 2025. Ofcom received a ‘successful mail delivery report’ for both email addresses used to correspond with Kick Online, for each email sent to Kick Online. Please see Annex 17 for the delivery status of the correspondence sent to Kick Online on 30 July, 19 August, and 27 August 2025. Both email addresses have also been used previously by Kick Online to communicate with Ofcom.73
+3.63 Therefore, Ofcom considers that serving the Notice through these email addresses enabled the Notice to come to the attention of Kick Online, as the provider of motherless.com, within the meaning of section 226 of the Act.
+3.64 Ofcom also considers that service of the Notice on Kick Online was effective through these communications 48 hours after the Notice was issued to these email addresses, in accordance with section 208 of the Act.
+3.65 As Ofcom did not receive a response to the Notice by the deadline of 14 August 2025, on 27 August 2025 Ofcom extended its investigation to consider whether Kick Online had failed to respond to a statutory information request.74
+Kick Online has failed to comply with its duties under section 102(8)(a)
+3.66 Kick Online was required to act in accordance with the requirements of the Notice by providing the requested information by 14 August 2025. Kick Online did not provide the information by that deadline and, as at the date of this Confirmation Decision, Ofcom has still not received the required information from Kick Online.
+3.67 For these reasons, Ofcom therefore finds that there are reasonable grounds for believing that Kick Online has failed to comply with the duty set out within section 102(8)(a) of the Act in respect of the Notice.
+71 See Annex 8. 72 See Annex 7. 73 See Annex 5 for a copy of the correspondence sent from dmca@motherless.com and Annex 6 for a copy of the correspondence sent from []@motherless.com. 74 See Annex 10.
+21
+
+E: Confirmation Decision on Kick Online’s compliance with section 12 and section 102(8) of the Act
+Failure to comply with Section 12 of the Act 3.68 From 25 July 2025, Kick Online was required to comply with the duties in section 12 of the
+Act, in order to ensure that children were prevented from encountering pornographic content on motherless.com. 3.69 Ofcom has determined that, for the duration of the Relevant Period, no age verification or age estimation was in place on motherless.com. As such Ofcom concludes that Kick Online failed to comply with the following duties under section 12 of the Act in respect of motherless.com for the period from 25 July 2025 until 29 December 2025: a) Section 12(3)(a): a duty to operate a service using proportionate systems and processes
+designed to prevent children of any age from encountering, by means of the service, primary priority content that is harmful to children. b) Section 12(4): a duty to use age verification or age estimation (or both) to prevent children from encountering primary priority content that is harmful to children which the provider identifies on the service. c) Section 12(6): a duty to ensure that any age verification or age estimation used is highly effective at correctly determining whether or not a particular user is a child. Failure to comply with Section 102(8) of the Act 3.70 On 30 July 2025, Ofcom issued a Notice to Kick Online in connection with Ofcom’s investigation, with a deadline of 14 August 2025, requiring Kick Online to provide information regarding its QWR and a complete list of all services operated by Kick Online. To date, Kick Online has not responded to the Notice. 3.71 Ofcom has determined that Kick Online has contravened its duty under section 102(8) of the Act to act in accordance with the requirements of the Notice issued under section 100 of the Act.
+22
+
+4. Remedy and Penalty
+Remedy
+4.0 Section 133 of the Act gives Ofcom the power to require that the provider of a regulated service takes steps to comply with a notified requirement or remedy the failure to comply with a notified requirement – in this case, sections 12 and 102(8)(a) of the Act.
+Representations by Kick Online on remedy and penalty
+4.1 As noted in paragraph 3.11, Kick Online did not make any representations about the remedy or penalty proposed in the Provisional Decision.
+4.2 Taking into account all relevant evidence, Ofcom considers it appropriate to confirm the remedy and penalty proposed in the Provisional Decision. This is set out in more detail below.
+Confirmation Decision on remedy
+Complying with an information duty
+4.3 Where a confirmation decision requires a person to take steps for the purpose of complying with an information duty, under section 133(5) of the Act Ofcom may require the person to take those steps immediately.
+4.4 Given that Ofcom’s powers under section 100 of the Act are crucial to Ofcom’s ability to effectively regulate the online sector, it is important that providers of regulated services submit required information to allow Ofcom to fulfil its duties.
+4.5 As such, Ofcom requires Kick Online to immediately take steps to provide Ofcom with a complete list of all sites operated by Kick Online aside from motherless.com. This requirement will come into effect from 11 February 2026 (the date of issue of this Confirmation Decision).
+Penalty
+4.6 Under the Act, Ofcom can, in a Confirmation Decision, impose a single penalty amount and/or a daily rate penalty (or a combination of both), depending on what is proposed in the provisional notice of contravention.75
+4.7 A single penalty amount is one amount covering the specified breaches.76 A daily rate penalty may be imposed where the contravention that Ofcom has identified is continuing and the Confirmation Decision requires the subject of the decision to take action to bring itself into compliance. A daily penalty will be payable for the period specified in the decision, which will generally be until the date on which the subject takes the action required in the decision to bring it into compliance.77
+75 Section 137(1). 76 Section 130(7)(b) and 137(1)(a). 77 See section 130(7)(b), section 137(1)(b), (2) and (8) and Online Safety Enforcement Guidance, para 6.43.
+23
+
+4.8 Section 143 of the Act and Schedule 13 to the Act set out the principles that apply when determining the amount of any penalties to be imposed upon a person. In particular, paragraph 2(4) of Schedule 13 to the Act requires that a penalty must be of an amount that Ofcom considers to be appropriate and proportionate to the failure (or failures) in respect of which it is imposed.
+4.9 Paragraph 2(1) of Schedule 13 to the Act requires that in determining the amount of a penalty to be imposed on a person, Ofcom must take into account any representations made, and evidence provided, by the person, and the effects of the failure (or failures) in respect of which the penalty is imposed.78
+4.10 As set out in Ofcom’s Enforcement Guidance,79 Ofcom may impose a financial penalty in respect of a contravention if it considers that appropriate and proportionate, taking account of the circumstances in the round. In considering the appropriate level of penalty, Ofcom will also take into account the principles set out in its Penalty Guidelines80 published under section 392 of the Communications Act 2003.81
+4.11 The maximum penalty Ofcom can impose on a person in respect of a regulated service is £18 million or 10% of the person’s QWR for the person’s most recent complete accounting period, whichever is greater.82 Ofcom’s Online Safety Fees & Penalties Statement83 defines a provider’s QWR as the total amount of revenue the provider receives during the qualifying period that is referable to the regulated service.84 Revenue is treated as referable to a regulated U2U service only if and so far as it arises in connection with the provision of those parts of the regulated service where regulated user-generated content may be encountered.85
+Penalty considerations
+It is appropriate to impose a financial penalty in this case
+4.12 Ofcom finds it is appropriate to impose a penalty for Kick Online’s failure to comply with section 12 because:
+78 Schedule 13, para 2(1). Where the penalty is imposed in a Confirmation Decision, Ofcom must also take into account any steps taken by the person towards complying with the duty or requirement specified in the provisional notice of contravention or to remedy the failure (Schedule 13, para 2(3)). 79 Online Safety Enforcement Guidance. 80 Penalty Guidelines. 81 Schedule 13, para 2(5) and Online Safety Enforcement Guidance, para 6.43. 82 Schedule 13, para 4(1). Under section 85(1)(a) of the Act Ofcom has a power to make regulations for the purposes of determining the qualifying worldwide revenue of a provider of a regulated service for an accounting period. Ofcom will also make regulations determining the qualifying worldwide revenue for the purposes of considering financial penalties for group entities, see ss 85(1)(a) and (6) and paragraph 5(9), Schedule 13 to the Act. On 26 June 2025, Ofcom published its Statement on the implementation of the fees and penalties regime under the Act. The Online Safety Act 2023 (Qualifying Worldwide Revenue) Regulations 2025 were laid before Parliament on 26 June 2025 and are now in force. 83 Online Safety Fees & Penalties Statement. 84 Online Safety Act 2023 (Qualifying Worldwide Revenue) Regulations 2025, para 6(2), read with Schedule 13, para 4(9) of the Act. 85 “Regulated user-generated content” is defined in section 55(2) of the Act to mean user-generated content, except emails, SMS messages, MMS messages, one-to-one live aural communications, comments and reviews on provider content, identifying content that accompanies such content, and news publisher content. Online Safety Act 2023 (Qualifying Worldwide Revenue) Regulations 2025, para 4(2).
+24
+
+a) Preventing children from encountering pornographic content is a priority outcome for the UK’s online safety regime: One of the strategic priorities of the Act is to ensure that children do not encounter harmful content online, including pornographic content. Imposing a financial penalty would send a strong message to the industry that noncompliance in this space will not be tolerated.
+b) Kick Online was made aware of the requirements in advance of the implementation date: Prior to the opening of this investigation, Ofcom sought to engage with Kick Online on 30 June86 and 16 July 2025.87 These efforts included offering support and requesting information about the age assurance measures that Kick Online intended to implement to comply with its duties under section 12 of the Act. Despite Ofcom’s repeated contact via published and established email addresses, Kick Online did not respond to Ofcom’s queries regarding the age assurance measures that it intended to implement.
+c) Imposing a penalty would deter Kick Online, and the wider sector, from future contraventions: As set out in Ofcom’s Penalty Guidelines,88 the central objective for imposing a financial penalty is to effectively deter contraventions of regulatory requirements. Ofcom considers that imposing a financial penalty in this case would incentivise Kick Online’s management to take appropriate steps to ensure that it complies in future. It would also send out a broader message to the industry to demonstrate that Ofcom takes compliance with the highly effective age assurance duties extremely seriously and is willing to take action should providers fail to comply.
+4.13 Additionally, Ofcom finds it is appropriate to impose a penalty for Kick Online’s failure to comply with its duties under section 102(8) of the Act for the following reasons:
+a) Gathering accurate and timely information is critical to Ofcom’s functions: Ofcom’s powers under section 100 of the Act are crucial to Ofcom’s ability to effectively regulate the online sector and protect UK users from primary priority content. A contravention of a requirement to provide information in the manner and form required under section 102(8) is inherently a serious matter as it materially hinders Ofcom’s ability to carry out its functions, including Ofcom’s ability to assess Kick Online’s compliance with its duties under the Act.
+b) Imposing a penalty would deter Kick Online - and the wider sector - from future contraventions: As set out in Ofcom’s Penalty Guidelines,89 the central objective for imposing a financial penalty is to effectively deter contraventions of regulatory requirements. Ofcom considers that imposing a financial penalty in this case would incentivise Kick Online’s management to take appropriate steps to ensure that it complies in future. It would also ensure that both Kick Online and the wider sector understand how seriously Ofcom takes compliance with these duties.
+Amount of penalty
+4.14 Ofcom has published Penalty Guidelines90 which set out the factors it may take into account when determining the appropriate amount of a financial penalty. In accordance with
+86 See Annex 3 and Annex 3a. 87 See Annex 4. 88 Penalty Guidelines. 89 Penalty Guidelines. 90 Penalty Guidelines.
+25
+
+paragraph 2(5) of Schedule 13 to the Act, section 392 of the Communications Act 2003, and Ofcom’s Online Safety Enforcement Guidance,91 Ofcom has had regard to the Penalty Guidelines and has set out below its consideration of these factors, to the extent that they are relevant to this case.
+4.15 Ofcom has also considered whether there are any relevant precedents, noting that while past decisions may be relevant, they are not binding and Ofcom may, considering the circumstances of each case, impose higher penalties in future cases than in previous ones to secure effective deterrence.92 On the basis of the various elements considered in this section of this Confirmation Decision, Ofcom considers that the penalties proposed in this case are both appropriate and proportionate, while being sufficiently high to effectively deter future breaches.
+Deterrence
+4.16 As set out in Ofcom’s Penalty Guidelines, the central objective of imposing a penalty is deterrence.93
+4.17 Any penalty Ofcom imposes should be sufficiently high to both deter a provider of a regulated service from contravening regulatory requirements, and to deter the wider industry from doing so. The level of the penalty should be high enough that the provider recognises that it is not more profitable for a business to break the law and pay the consequences than it is to comply with the law in the first instance, therefore encouraging good practice and a culture of compliance across the organisation.94
+4.18 In relation to the breach of section 12 of the Act, deterrence is a particularly important objective as the adult sector is large and dispersed, with many hundreds of thousands of services potentially caught by the Act. The introduction of age assurance to prevent children from encountering pornographic content has been strongly resisted by the providers of adult services across the world, and there are obvious incentives for providers to refuse to comply with their duties. It is therefore essential that penalties imposed for a breach of these duties under the Act, act as a strong message both to the provider under investigation and the wider adult sector, to show that Ofcom will not tolerate providers of such services putting profit above the safety of children.
+4.19 In addition, as a general matter, Ofcom is of the view that the need for deterrence in any penalty set for a contravention of information requirements is important, as information notices are fundamental to Ofcom’s regulatory functions, including in the context of online safety regulation.
+Seriousness, harm and culpability
+Seriousness
+4.20 The requirement of providers to implement highly effective age assurance on their services under section 12 of the Act is key in achieving the Act’s primary objective of making
+91 Ofcom is required to have regard to these penalty guidelines when determining the amount of any penalty under s. 392(6) Communications Act 2003; see also paragraph 6.42 of Ofcom’s Online Safety Enforcement Guidance. 92 See paragraph 1.3 of Penalty Guidelines. 93 See paragraph 1.11 of Penalty Guidelines. 94 See paragraph 1.5 of Penalty Guidelines.
+26
+
+regulated internet services safer for UK users, and particularly for children. Where providers contravene these requirements, children are at risk of encountering harmful95 content online. In Ofcom’s view, this is therefore a serious contravention of the Act.
+4.21 In addition, under section 3(2)(g) of the Communications Act 2003, Ofcom is required to secure the adequate protection of citizens from harm presented by content on regulated services, through the appropriate use by providers of systems and processes designed to reduce the risk of such harm. Under section 3(4A) of the Communications Act, in undertaking this provision, Ofcom must have regard to, in part, the need for a higher level of protection for children than for adults. As such, it may be appropriate to impose higher penalties for infringements that expose children to risks of harmful content than contraventions of other duties, but this will necessarily be considered on a case-by-case basis.
+4.22 Kick Online was in contravention of its duties under section 12 of the Act from 25 July 2025 to 29 December 2025. Throughout this period, any user, including children, could view pornographic content on motherless.com without highly effective age assurance being in place to prevent child users from encountering such content. Ofcom considers that is particularly serious that this failure continued for over five months after the statutory deadline to implement highly effective age assurance came into effect.
+4.23 In respect of Kick Online’s duties under section 102 of the Act, Ofcom’s powers under section 100 of the Act are crucial to Ofcom’s ability to effectively perform its functions under the Act. A contravention of a requirement to provide information in the manner and form required under section 102(8) is therefore inherently a ‘serious’ matter as it materially hinders Ofcom’s ability to carry out its functions.96
+4.24 Ofcom considers that the continuing failure to provide the specified information in the Notice materially hinders its ability to assess Kick Online’s compliance with its duties under the Act, and therefore to ensure that UK children are prevented from normally encountering pornographic content. This is a serious failure.
+Harm
+4.25 Ofcom has also considered the degree of harm, whether actual or potential, caused by the alleged contravention.97
+4.26 The protection of children from normally encountering pornographic content is a cornerstone of the online safety regime in the UK, as provided for in the Act, and is therefore a fundamental priority for Ofcom in exercising its functions under the Act. Ensuring that providers comply with their duties under the Act to prevent children from normally encountering pornographic content from their services is central to securing Parliament’s intention to create a safer life online for UK children.
+4.27 Further, Kick Online’s failure to provide the information requested in the Notice has made it difficult for Ofcom to identify with certainty all sites that Kick Online operates and, therefore, prevented Ofcom from being able to efficiently assess Kick Online’s compliance with the Act. This has had an impact on Ofcom’s ability to effectively regulate the online sector in line with its statutory duty to ensure the adequate protection of citizens from
+95 As defined under section 60(2)(a) of the Act, in accordance with section 61(2). 96 See section 1.12 of Penalty Guidelines. 97 See section 1.12 of Penalty Guidelines.
+27
+
+harm presented by content on regulated services, through the appropriate use by providers of such services of systems and processes designed to reduce the risk of such harm.98
+Culpability
+4.28 In line with Ofcom’s Penalty Guidelines, Ofcom has considered the extent to which the contraventions occurred deliberately or recklessly, including the extent to which senior management knew, or ought to have known, that a contravention was occurring or would occur.99
+4.29 Given the wide-ranging publicity and communications designed to raise industry awareness of the new duties under the Act, as well as the notifications sent directly to Kick Online on 30 June100 and 16 July 2025101 by Ofcom in relation to its duties under Part 3, Ofcom considers that Kick Online was aware of the need to implement highly effective age assurance on its service and had sufficient opportunity to do so. Ofcom also considers that Kick Online was aware of the potential consequences if it did not comply with the requirements of the Act or the Notice.
+4.30 The Notice issued to Kick Online on 30 July 2025 explained the potential consequences if Kick Online did not respond to the request for information. Following Kick Online’s failure to respond within the deadline, Ofcom issued a final warning on 19 August 2025 and subsequently expanded the scope of the investigation on 27 August 2025. Despite all these communications, as at the date of this Confirmation Decision, Kick Online has failed to respond. Kick Online also did not submit any representations to Ofcom on the matters contained in the Provisional Decision, nor did it respond to Ofcom’s letter of 12 December 2025, nor provide a copy of a completed CAA for motherless.com.
+The size and financial position of Kick Online
+4.31 In line with Ofcom’s Penalty Guidelines,102 Ofcom considers the size and turnover of the regulated body to ensure that the overall amount of the penalty is appropriate and proportionate to the contravention in respect of which it is imposed.
+4.32 Ofcom requested financial information from Kick Online in the Notice103 but received no response. Ofcom was not able to find reliable revenue information for Kick Online. Absent this information, Ofcom has therefore been unable to consider Kick Online’s financial position when determining the penalty amount.
+4.33 However, Ofcom notes that Kick Online’s website reaches a large number of UK users, displays advertising, and offers subscriptions to its users, indicating that Kick Online may have significant financial size and strength.
+98 See section 3(2)(g) of the Communications Act 2003. 99 By ‘culpability’ Ofcom means ‘the extent to which the contravention occurred deliberately or recklessly, including the extent to which senior management knew, or ought to have known, that a contravention was occurring or would occur’, taken from Penalty Guidelines. 100 Annex 3 and Annex 3a. 101 Annex 4. 102 Penalty Guidelines. 103 Annex 8.
+28
+
+Precedent
+4.34 Ofcom has previously imposed penalties under the Act for breaches of section 12 and 102(8) and those penalties have been taken into account when assessing an appropriate penalty amount.
+4.35 While Ofcom has imposed penalties for breaches of sections 12 and 102(8) in previous decisions, those penalties are not determinative. Ofcom may depart from earlier penalty levels where necessary to secure effective deterrence, in accordance with the Penalty Guidelines.104
+4.36 Regarding the contravention of section 12, to secure effective deterrence across the adult sector, Ofcom has taken into account the nature of the contraventions identified, including:
+a) the scale and reach of the service and the number of UK users affected; b) the ease of access to pornographic content; c) the extended duration of non-compliance despite clear opportunities to implement
+measures; and d) the nature of the content and associated risks of harm to children.
+4.37 Ofcom considers that the penalties are proportionate and appropriate in the facts and context of this case for the reasons set out in this section.
+Additional considerations
+Co-operation with investigation
+4.38 As noted in paragraphs 3.8 and 4.12, Kick Online has not responded to any of Ofcom’s correspondence in relation to the investigation and has not co-operated with Ofcom throughout the investigation process. Ofcom has therefore considered Kick Online’s lack of engagement and its lack of co-operation with the investigation as an aggravating factor when determining what it considers to be an appropriate penalty.
+4.39 Ofcom has taken into account that after the Provisional Decision was issued Kick Online implemented an age assurance method that is capable of being highly effective within the meaning of the Act. However, the failure to implement such measures before the deadline remains a serious breach. The penalty reflects the extended period of non-compliance after the 25 July 2025 deadline.
+Gain
+4.40 By failing to comply with the requirements under section 12 of the Act, Ofcom considers that Kick Online would have benefitted from significant financial gain through the alleged contravention, both by initially avoiding the costs associated with implementing highly effective age assurance, and also potentially by attracting additional UK users to its service, who may have wished to avoid age assurance measures in place on services complying with their duties under Part 3 of the Act.
+4.41 When determining the penalty, Ofcom has also considered the potential harm caused to other businesses that have complied with their duties under the Act. Providers of compliant services invested time and resources to meet these duties, which may have caused them to lose users and business to non-compliant competitors. If not complying with the Act allows
+104 Penalty Guidelines. 29
+
+providers to benefit, it discourages compliance. In addition to any potential gain made by Kick Online, the penalty therefore also reflects the unfair disadvantage placed on providers in the sector who have implemented the required measures.
+4.42 As such, and while Ofcom does not consider it necessary to quantify these amounts, Ofcom considers that any penalty imposed should be set at a level to at least remove any financial benefit gained through non-compliance, and ensure that regulated providers recognise that it is not more profitable for a business to break the law and pay the consequences, than it is to comply with the law in the first place.
+Previous breaches
+4.43 Ofcom has not previously found Kick Online to be in breach of the Act.
+Confirmation Decision on penalty
+4.44 Ofcom has determined that Kick Online has failed to comply with both section 12 and section 102(8) of the Act. As such, Ofcom finds it appropriate to impose a penalty for each breach within a single Confirmation Decision. This approach reflects the fact that the Notice was issued to (1) understand Kick Online’s QWR for the purpose of assessing a penalty in relation to its non-compliance with section 12 and (2) assess the age assurance measures in place on any other services operated by Kick Online that allow pornographic content.
+4.45 Regarding the failure to comply with the requirements of the Notice, Ofcom has decided to impose a financial penalty that has both a single and daily rate element. The daily rate aims to incentivise Kick Online to comply with its duties under the Act as soon as possible. Regarding the failure to comply with both section 12 and section 102(8), Ofcom considers the single penalties to be appropriate to the seriousness of the failure to comply, as well as incentivising Kick Online to comply with its duties under the Act in the future.
+4.46 Taking into consideration the factors set out above, Ofcom has therefore decided to impose a single penalty of:
+a) £800,000 in respect of Kick Online’s contravention of section 12 of the Act during the Relevant Period, by failing to implement age verification or age estimation (or both) to ensure that children are prevented from encountering pornographic content; and
+b) £30,000 in respect of its contravention of section 102(8) of the Act, by failing to provide information requested under section 100(1).
+4.47 In respect of the contravention of section 12 of the Act, Ofcom also proposed a daily rate penalty in the Provisional Decision. However, having considered evidence that a form of age assurance that is capable of being highly effective within the meaning in the Act has since been implemented on motherless.com, Ofcom considers a daily rate penalty is no longer necessary at this stage. The single penalty of £800,000 is appropriate to reflect the duration and seriousness of the contravention, deter future non-compliance, and ensure wider deterrence.
+4.48 In respect of the contravention of section 102(8) of the Act, in the event of continuing noncompliance, Ofcom will also impose a daily rate penalty at a rate of £200 per day starting from the Information Notice Compliance date,105 until whichever is the sooner of:
+105 This is the day after the date of issue of the Confirmation Decision. 30
+
+i) the date the section 102(8)(a) duty is complied with; or ii) 13 April 2026 (60 days starting from the Information Notice Compliance Date). 4.49 Ofcom requires Kick Online to pay the single penalties by no later than 11 April 2026, and to pay the total daily rate penalty by no later than two calendar months from the final day on which the daily rate penalty is incurred in accordance with paragraph 4.48 above. 4.50 In the event that Kick Online fails to pay any of the penalties specified above, Ofcom may seek recovery of those penalties in accordance with paragraph 6 of Schedule 13 to the Act. 4.51 Under section 168 of the Act, if Kick Online wishes to challenge this Confirmation Decision, it has a right to appeal to the Upper Tribunal. The Upper Tribunal will decide such an appeal by applying judicial review principles and has the power to quash the Confirmation Decision. Further information about the Upper Tribunal, including guidance about the appeal process, is available on its website: https://www.judiciary.uk/courts-andtribunals/tribunals/upper-tribunal.
+31
+
+5. Annex index
+
+Annex reference Annex 1 Content warning: explicit content
+Annex 2 Content warning: explicit content
+Annex 3 Annex 3a Annex 4 Annex 5 Annex 6 Annex 7
+
+Summary of contents
+
+Name of document
+
+A document containing screenshots showing the user journey on motherless.com and the steps required to access content, including instances where no age‑assurance step was encountered.
+
+Annex 1 20250728 Motherless.com user mapping and contact details evidence capture
+
+The document also contains a screenshot of the DMCA page from motherless.com, accessed on 28 July 2025, which lists the email address dmca@motherless.com.
+
+A document containing screenshots showing the user journey on motherless.com and the steps required to access content, including instances where no age‑assurance step was encountered, after the investigation was opened on 30 July 2025.
+
+Annex 2 Motherless.com additional user journey reviews Aug to Nov 25
+
+Screenshots were taken on 12, 18, and 26 August 2025, 1, 8, 15, 23, and 29 September 2025, 6, 13, 20, and 27 October 2025, and 3, 12, and 17 November 2025.
+
+An email from Ofcom to []@motherless.com on 30 June 2025 attaching a letter regarding the age assurance duties.
+
+Annex 3 20250630 Ofcom to Kick Online AA letter cover email
+
+A letter from Ofcom to []@motherless.com regarding the age
+assurance duties, dated 30 June 2025.
+
+Annex 3a 20250630 email attachment - Open letter to Part 3 services that allow pornography - Motherless Kick
+
+An email from Ofcom to []@motherless.com on 16 July 2025 requesting a response regarding plans for age assurance.
+
+Annex 4 20250716 Ofcom to Kick Online AA chaser email
+
+An email from dmca@motherless.com to
+Ofcom on 13 May 2025 asking for Ofcom to contact []@motherless.com.
+
+Annex 5 20250513 Kick Online DMCA email to Ofcom
+
+An email from []@motherless.com to Ofcom on 15 May 2025 which is signed off from ‘Legal Department’ for Motherless.com.
+
+Annex 6 20250515 Kick Online [] email to Ofcom
+
+Email from Ofcom to
+dmca@motherless.com and []@motherless.com on 30 July 2025
+
+Annex 7 20250730 Ofcom to Kick Online case opening cover email
+
+32
+
+Annex 7a Annex 8 Annex 9
+Annex 9a
+Annex 10
+Annex 10a
+Annex 11 Annex 12 Annex 13 Annex 14 Annex 15
+
+providing an investigation opening letter and final legal notice.
+
+Investigation opening letter regarding compliance with section 12 duties addressed to Kick Online Entertainment SA, dated 30 July 2025.
+
+Annex 7a Kick Online Entertainment SA investigation opening letter - CW013150725
+
+Final Legal Notice requesting information addressed to Kick Online Entertainment SA, dated 30 July 2025.
+
+Annex 8 02053063 Kick Online Entertainment SA s100 Legal Notice
+
+Email from Ofcom to dmca@motherless.com and []@motherless.com on 19 August 2025 providing a final warning chaser letter regarding the final legal notice.
+
+Annex 9 20250819 Ofcom to Kick Online final warning cover email
+
+Letter addressed to Kick Online Entertainment SA chasing a response to the final legal notice and explaining the next steps if there is no response, dated 19 August 2025.
+
+Annex 9a 02053063 Kick Online Entertainment S.A. final warning duty to comply with legal notice
+
+Email from Ofcom to Kick Online Entertainment SA on 27 August 2025 providing a letter regarding expanding the scope of the investigation to include failure to comply with the final legal notice.
+
+Annex 10 20250827 Ofcom to Kick Online case scope expansion cover email
+
+Letter addressed to Kick Online Entertainment SA advising that the scope of the investigation is being expanded to include failure to comply with the final legal notice, dated 27 August 2025.
+
+Annex 10a CW013150715 Kick Online Entertainment SA investigation update 20250827
+
+A copy of the search results for Kick Online Entertainment SA on the Costa Rica company registry accessed 4 November 2025.
+
+Annex 11 Kick Online entry in Costa Rica company registry
+
+The terms of use agreement for motherless.com accessed 29 July 2025.
+
+Annex 12 20250729 motherless.com terms of use agreement
+
+The privacy policy for motherless.com, accessed 3 September 2025.
+
+Annex 13 20250903 motherless.com privacy policy
+
+A print screen of the results of searching the term ‘British’ on motherless.com, searched on 24 October 2025.
+
+Annex 14 20251024 motherless.com British search results
+
+The Motherless Help page, accessed 3 September 2025.
+
+Annex 15 20250903 motherless.com Help page can I earn credits with my uploads
+
+33
+
+Annex 16 Annex 17
+Annex 18
+Annex 18a Annex 19
+Annex 19a Annex 20 Content warning: explicit content
+
+The 2257 Statement for motherless.com, accessed 3 September 2025.
+
+Annex 16 20250903 motherless.com 2257 Statement
+
+A document containing screenshots of the delivery receipts received for Ofcom’s correspondence with Kick Online on 30 July 2025, 19 August 2025, and 27 August 2025.
+
+Annex 17 Kick Online investigation correspondence delivery status
+
+Email from Ofcom to dmca@motherless.com and []@motherless.com on 19 November 2025 providing the Provisional Decision and a cover letter for the Provisional Decision.
+
+Annex 18 Ofcom to Kick Online Provisional Decision cover email
+
+Cover letter to accompany the Provisional Annex 18a Provisional decision
+
+Decision, dated 19 November 2025.
+
+cover letter Kick Online
+
+Entertainment SA 20251119
+
+Email from Ofcom to dmca@motherless.com and []@motherless.com on 12 December 2025 providing a letter regarding the Children’s Access Assessment duty.
+
+Annex 19 Ofcom to Kick Online CAA duty cover email
+
+Letter addressed to Kick Online Entertainment SA regarding the Children’s Access Assessment duty, dated 12 December 2025.
+
+Annex 19a 20251212 Letter to Kick re CAA
+
+A document containing screenshots of motherless.com from 29 December 2025, in which no age assurance was observed, and 5 January 2026, in which age assurance was observed.
+
+Annex 20 Motherless.com additional user journey reviews Dec 25 and Jan 26
+
+34
+
+

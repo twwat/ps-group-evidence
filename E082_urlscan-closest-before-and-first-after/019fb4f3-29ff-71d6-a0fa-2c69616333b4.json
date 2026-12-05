@@ -1,0 +1,762 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "72AA9A6A3F13B525872201628D6F6718",
+          "loaderId": "72AA9A6A3F13B525872201628D6F6718",
+          "documentURL": "https://imgbox.com/",
+          "request": {
+            "url": "https://imgbox.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 2449105.369799,
+          "wallTime": 1785447262.791617,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://imgbox.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "https://imgbox.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "15EACA9D0FF10205C7C153320B473D45",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "72AA9A6A3F13B525872201628D6F6718",
+            "loaderId": "72AA9A6A3F13B525872201628D6F6718",
+            "documentURL": "http://imgbox.com/",
+            "request": {
+              "url": "http://imgbox.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 2449105.367634,
+            "wallTime": 1785447262.789447,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "15EACA9D0FF10205C7C153320B473D45",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "72AA9A6A3F13B525872201628D6F6718",
+            "loaderId": "72AA9A6A3F13B525872201628D6F6718",
+            "documentURL": "https://imgbox.com/",
+            "request": {
+              "url": "https://imgbox.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 2449105.369799,
+            "wallTime": 1785447262.791617,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://imgbox.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://imgbox.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "15EACA9D0FF10205C7C153320B473D45",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 1319,
+          "dataLength": 1146,
+          "requestId": "72AA9A6A3F13B525872201628D6F6718",
+          "type": "Document",
+          "response": {
+            "url": "https://imgbox.com/",
+            "status": 502,
+            "statusText": "Bad Gateway",
+            "headers": {
+              "Connection": "keep-alive",
+              "Content-Length": "1146",
+              "Content-Type": "text/html",
+              "Date": "Thu, 30 Jul 2026 21:34:22 GMT",
+              "ETag": "\"6a64b40e-47a\"",
+              "Server": "nginx"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.248",
+            "remotePort": 443,
+            "encodedDataLength": 173,
+            "timing": {
+              "requestTime": 2449105.370425,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.166,
+              "dnsEnd": 7.76,
+              "connectStart": 7.846,
+              "connectEnd": 92.675,
+              "sslStart": 34.556,
+              "sslEnd": 92.662,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 92.789,
+              "sendEnd": 92.843,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 146.893,
+              "receiveHeadersEnd": 148.037
+            },
+            "responseTime": 1785447262939.123,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "imagebam.com",
+              "sanList": [
+                "imagebam.com",
+                "imagevenue.com",
+                "imgbox.com",
+                "www.imagebam.com",
+                "www.imagevenue.com",
+                "www.imgbox.com"
+              ],
+              "issuer": "YE1",
+              "validFrom": 1785145497,
+              "validTo": 1792921496,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1785149007814,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402203D7CF683A1A40EE6F900AAC1918D60FADF4603E27AB6D0C1050C043A4448BFB6022040C075925C32EE5C76DE9E4D83FD2D841B835914644A234F5EDE04C1B9BEBAD6"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Willow2026h2'",
+                  "logId": "A826CBE30AC6351246533FE065F14F19D96E190813C41DD96D7900B3123C5527",
+                  "timestamp": 1785149008287,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402201BB0E3B39D24DC530B66561EF861F621BFDD5FCEB366457DD55E2C22F315E1D7022048AB364B79781C3FA46C60AA46D0155AECDC13DC7DB83A0A863DDA4145FEBB4C"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "4d69a08623a983e9fae7a88949feccea37202aa00381e2d1e751a6053baf2a61",
+          "size": 1146,
+          "asn": {
+            "ip": "88.80.24.248",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "245566.2",
+          "loaderId": "72AA9A6A3F13B525872201628D6F6718",
+          "documentURL": "https://imgbox.com/",
+          "request": {
+            "url": "https://imgbox.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://imgbox.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"151\", \"Google Chrome\";v=\"151\", \"Not=A?Brand\";v=\"99\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 2449105.554149,
+          "wallTime": 1785447262.975977,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "15EACA9D0FF10205C7C153320B473D45",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 360,
+          "dataLength": 548,
+          "requestId": "245566.2",
+          "type": "Other",
+          "response": {
+            "url": "https://imgbox.com/favicon.ico",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Transfer-Encoding": "chunked",
+              "Content-Encoding": "gzip",
+              "Date": "Thu, 30 Jul 2026 21:34:22 GMT",
+              "Content-Type": "text/html",
+              "Server": "nginx",
+              "Connection": "keep-alive"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.248",
+            "remotePort": 443,
+            "encodedDataLength": 179,
+            "timing": {
+              "requestTime": 2449105.554601,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.216,
+              "sendEnd": 0.271,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 27.771,
+              "receiveHeadersEnd": 29.983
+            },
+            "responseTime": 1785447263004.177,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "imagebam.com",
+              "sanList": [
+                "imagebam.com",
+                "imagevenue.com",
+                "imgbox.com",
+                "www.imagebam.com",
+                "www.imagevenue.com",
+                "www.imgbox.com"
+              ],
+              "issuer": "YE1",
+              "validFrom": 1785145497,
+              "validTo": 1792921496,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1785149007814,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402203D7CF683A1A40EE6F900AAC1918D60FADF4603E27AB6D0C1050C043A4448BFB6022040C075925C32EE5C76DE9E4D83FD2D841B835914644A234F5EDE04C1B9BEBAD6"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Willow2026h2'",
+                  "logId": "A826CBE30AC6351246533FE065F14F19D96E190813C41DD96D7900B3123C5527",
+                  "timestamp": 1785149008287,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402201BB0E3B39D24DC530B66561EF861F621BFDD5FCEB366457DD55E2C22F315E1D7022048AB364B79781C3FA46C60AA46D0155AECDC13DC7DB83A0A863DDA4145FEBB4C"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+          "size": 548,
+          "asn": {
+            "ip": "88.80.24.248",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+          "timestamp": 1785447262961.6,
+          "url": "https://imgbox.com/"
+        }
+      },
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1785447263006.87,
+          "url": "https://imgbox.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-07-30T21:34:22.785Z",
+      "frameStartedLoading": "2026-07-30T21:34:22.789Z",
+      "frameNavigated": "2026-07-30T21:34:22.962Z",
+      "domContentEventFired": "2026-07-30T21:34:22.974Z",
+      "frameStoppedLoading": "2026-07-30T21:34:22.975Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://imgbox.com/",
+        "to": "https://imgbox.com/",
+        "status": 307
+      }
+    ],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "88.80.24.248"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "asns": [
+      "33837"
+    ],
+    "domains": [
+      "imgbox.com"
+    ],
+    "servers": [
+      "nginx"
+    ],
+    "urls": [
+      "https://imgbox.com/",
+      "https://imgbox.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "imagebam.com",
+        "issuer": "YE1",
+        "validFrom": 1785145497,
+        "validTo": 1792921496
+      }
+    ],
+    "hashes": [
+      "4d69a08623a983e9fae7a88949feccea37202aa00381e2d1e751a6053baf2a61",
+      "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "imgbox.com",
+            "rank": 56824
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "88.80.24.248",
+            "geoip": {
+              "country": "SE",
+              "region": "",
+              "timezone": "Europe/Stockholm",
+              "city": "",
+              "ll": [
+                59.3247,
+                18.056
+              ],
+              "country_name": "Sweden",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "88.80.24.248",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS33837",
+    "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+    "city": "",
+    "country": "SE",
+    "domain": "imgbox.com",
+    "ip": "88.80.24.248",
+    "server": "nginx",
+    "url": "https://imgbox.com/",
+    "redirected": "https-only",
+    "apexDomainAgeDays": 4874,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "Technical Difficulties",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 3,
+    "domainAgeDays": 4874,
+    "tlsValidFrom": "2026-07-27T09:44:57.000Z",
+    "umbrellaRank": 56824,
+    "apexDomain": "imgbox.com",
+    "tlsIssuer": "YE1",
+    "status": "502"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.248"
+        ],
+        "domain": "imgbox.com",
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "imgbox.com"
+        ],
+        "ip": "88.80.24.248",
+        "asn": {
+          "ip": "88.80.24.248",
+          "asn": "33837",
+          "country": "SE",
+          "description": "PRQ-AS Fredrik Holmqvist, SE",
+          "name": "PRQ-AS Fredrik Holmqvist",
+          "route": "88.80.16.0/20"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "SE",
+          "region": "",
+          "timezone": "Europe/Stockholm",
+          "city": "",
+          "ll": [
+            59.3247,
+            18.056
+          ],
+          "country_name": "Sweden",
+          "metro": 0
+        },
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.248"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.248"
+        ],
+        "regDomain": "imgbox.com",
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": "SE"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 548,
+        "encodedSize": 360,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.248"
+        ],
+        "type": "Other",
+        "compression": "1.5",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 1146,
+        "encodedSize": 1319,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.248"
+        ],
+        "type": "Document",
+        "compression": "0.9",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.248"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "server": "nginx"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.248"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_128_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "ID"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-07-30T21:34:29.317Z",
+    "url": "http://imgbox.com/",
+    "uuid": "019fb4f3-29ff-71d6-a0fa-2c69616333b4",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019fb4f3-29ff-71d6-a0fa-2c69616333b4/",
+    "screenshotURL": "https://urlscan.io/screenshots/019fb4f3-29ff-71d6-a0fa-2c69616333b4.png",
+    "domURL": "https://urlscan.io/dom/019fb4f3-29ff-71d6-a0fa-2c69616333b4/",
+    "domain": "imgbox.com",
+    "apexDomain": "imgbox.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -98,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}

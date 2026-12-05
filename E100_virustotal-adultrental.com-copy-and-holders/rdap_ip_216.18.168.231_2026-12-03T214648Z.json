@@ -1,0 +1,553 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "216.18.160.0",
+      "length": 19
+    }
+  ],
+  "endAddress": "216.18.191.255",
+  "entities": [
+    {
+      "entities": [
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-09-15T14:29:00-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2004-07-20T15:00:12-04:00"
+            }
+          ],
+          "handle": "ABUSE671-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/ABUSE671-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/ABUSE671-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "abuse"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "738 Main St PMB 195\nWaltham\nMA\n02451\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Abuse"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Reflected Networks"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "support@reflected.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-877-888-3800;extOption 4"
+              ]
+            ]
+          ]
+        },
+        {
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-09-15T14:29:52-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2003-04-17T18:08:50-04:00"
+            }
+          ],
+          "handle": "NETWO226-ARIN",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/NETWO226-ARIN",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+            },
+            {
+              "href": "https://whois.arin.net/rest/poc/NETWO226-ARIN",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "administrative",
+            "noc",
+            "technical"
+          ],
+          "status": [
+            "validated"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "adr",
+                {
+                  "label": "738 Main St PMB 140\nWaltham\nMA\n02451\nUnited States"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Network Operations"
+              ],
+              [
+                "org",
+                {},
+                "text",
+                "Reflected Networks, Inc."
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "noc@reflected.net"
+              ],
+              [
+                "tel",
+                {
+                  "type": [
+                    "work",
+                    "voice"
+                  ]
+                },
+                "text",
+                "+1-877-888-3800;ext3"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2024-11-25T11:09:46-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2003-04-17T18:08:50-04:00"
+        }
+      ],
+      "handle": "REFLE-2",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/REFLE-2",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        },
+        {
+          "href": "https://whois.arin.net/rest/org/REFLE-2",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Reflected Networks, Inc."
+          ],
+          [
+            "adr",
+            {
+              "label": "738 Main St PMB 140\nWaltham\nMA\n02451\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    },
+    {
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-09-15T14:29:00-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2004-07-20T15:00:12-04:00"
+        }
+      ],
+      "handle": "ABUSE671-ARIN",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/ABUSE671-ARIN",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        },
+        {
+          "href": "https://whois.arin.net/rest/poc/ABUSE671-ARIN",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "abuse"
+      ],
+      "status": [
+        "validated"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "adr",
+            {
+              "label": "738 Main St PMB 195\nWaltham\nMA\n02451\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Abuse"
+          ],
+          [
+            "org",
+            {},
+            "text",
+            "Reflected Networks"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "support@reflected.net"
+          ],
+          [
+            "tel",
+            {
+              "type": [
+                "work",
+                "voice"
+              ]
+            },
+            "text",
+            "+1-877-888-3800;extOption 4"
+          ]
+        ]
+      ]
+    },
+    {
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-09-15T14:29:52-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2003-04-17T18:08:50-04:00"
+        }
+      ],
+      "handle": "NETWO226-ARIN",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/NETWO226-ARIN",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        },
+        {
+          "href": "https://whois.arin.net/rest/poc/NETWO226-ARIN",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "noc",
+        "technical"
+      ],
+      "status": [
+        "validated"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "adr",
+            {
+              "label": "738 Main St PMB 140\nWaltham\nMA\n02451\nUnited States"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Network Operations"
+          ],
+          [
+            "org",
+            {},
+            "text",
+            "Reflected Networks, Inc."
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "noc@reflected.net"
+          ],
+          [
+            "tel",
+            {
+              "type": [
+                "work",
+                "voice"
+              ]
+            },
+            "text",
+            "+1-877-888-3800;ext3"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2012-02-24T09:44:34-05:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2009-08-31T11:49:57-04:00"
+    }
+  ],
+  "handle": "NET-216-18-160-0-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/216.18.160.0",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-216-18-160-0-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+    }
+  ],
+  "name": "REFLECTED-5",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/216.18.168.231"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-216-0-0-0-0",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "216.18.160.0",
+  "status": [
+    "active"
+  ],
+  "type": "DIRECT ALLOCATION"
+}

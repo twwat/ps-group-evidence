@@ -1,0 +1,453 @@
+{
+  "arin_originas0_originautnums": [],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "67.205.102.64",
+      "length": 27
+    }
+  ],
+  "endAddress": "67.205.102.95",
+  "entities": [
+    {
+      "entities": [
+        {
+          "entities": [
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-02-16T04:45:54-05:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2008-03-28T19:06:07-04:00"
+                }
+              ],
+              "handle": "ABUSE1906-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/ABUSE1906-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/ABUSE1906-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "Please use abuse@ca.leaseweb.com for abuse issues."
+                  ],
+                  "title": "Registration Comments"
+                }
+              ],
+              "roles": [
+                "abuse"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "20, place du Commerce\nMontreal\nQC\nH3E-1Z6\nCanada"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Abuse Coordinator"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "Leaseweb Canada"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "group"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "abuse@ca.leaseweb.com"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-514-286-4242"
+                  ]
+                ]
+              ]
+            },
+            {
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-07-28T03:31:19-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2008-03-28T19:06:07-04:00"
+                }
+              ],
+              "handle": "NETWO2356-ARIN",
+              "links": [
+                {
+                  "href": "https://rdap.arin.net/registry/entity/NETWO2356-ARIN",
+                  "rel": "self",
+                  "type": "application/rdap+json",
+                  "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+                },
+                {
+                  "href": "https://whois.arin.net/rest/poc/NETWO2356-ARIN",
+                  "rel": "alternate",
+                  "type": "application/xml",
+                  "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+                }
+              ],
+              "objectClassName": "entity",
+              "port43": "whois.arin.net",
+              "remarks": [
+                {
+                  "description": [
+                    "Please use abuse@ca.leaseweb.com for abuse issues."
+                  ],
+                  "title": "Registration Comments"
+                }
+              ],
+              "roles": [
+                "administrative",
+                "noc",
+                "technical"
+              ],
+              "status": [
+                "validated"
+              ],
+              "vcardArray": [
+                "vcard",
+                [
+                  [
+                    "version",
+                    {},
+                    "text",
+                    "4.0"
+                  ],
+                  [
+                    "adr",
+                    {
+                      "label": "20, place du Commerce\nMontreal\nQC\nH3E-1Z6\nCanada"
+                    },
+                    "text",
+                    [
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      "",
+                      ""
+                    ]
+                  ],
+                  [
+                    "fn",
+                    {},
+                    "text",
+                    "Network Administrator"
+                  ],
+                  [
+                    "org",
+                    {},
+                    "text",
+                    "Leaseweb Canada"
+                  ],
+                  [
+                    "kind",
+                    {},
+                    "text",
+                    "group"
+                  ],
+                  [
+                    "email",
+                    {},
+                    "text",
+                    "netops@ca.leaseweb.com"
+                  ],
+                  [
+                    "tel",
+                    {
+                      "type": [
+                        "work",
+                        "voice"
+                      ]
+                    },
+                    "text",
+                    "+1-514-286-4242"
+                  ]
+                ]
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2023-11-21T11:45:24-05:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2023-10-03T08:56:57-04:00"
+            }
+          ],
+          "handle": "LC-1193",
+          "links": [
+            {
+              "href": "https://rdap.arin.net/registry/entity/LC-1193",
+              "rel": "self",
+              "type": "application/rdap+json",
+              "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+            },
+            {
+              "href": "https://whois.arin.net/rest/org/LC-1193",
+              "rel": "alternate",
+              "type": "application/xml",
+              "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+            }
+          ],
+          "objectClassName": "entity",
+          "port43": "whois.arin.net",
+          "roles": [
+            "registrant"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Leaseweb Canada Inc."
+              ],
+              [
+                "adr",
+                {
+                  "label": "14 Place du Commerce\nMontreal\nQC\nH3E 1T5\nCanada"
+                },
+                "text",
+                [
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "org"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2011-03-19T09:10:17-04:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2008-05-15T12:36:40-04:00"
+        }
+      ],
+      "handle": "C01936886",
+      "links": [
+        {
+          "href": "https://rdap.arin.net/registry/entity/C01936886",
+          "rel": "self",
+          "type": "application/rdap+json",
+          "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+        },
+        {
+          "href": "https://whois.arin.net/rest/customer/C01936886",
+          "rel": "alternate",
+          "type": "application/xml",
+          "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+        }
+      ],
+      "objectClassName": "entity",
+      "port43": "whois.arin.net",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "iWeb Dedicated CL2"
+          ],
+          [
+            "adr",
+            {
+              "label": "5945, Couture\nMontreal\nQC\nH1P-1A8\nCanada"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "last changed",
+      "eventDate": "2008-06-05T18:12:28-04:00"
+    },
+    {
+      "eventAction": "registration",
+      "eventDate": "2008-05-15T12:36:40-04:00"
+    }
+  ],
+  "handle": "NET-67-205-102-64-1",
+  "ipVersion": "v4",
+  "links": [
+    {
+      "href": "https://rdap.arin.net/registry/ip/67.205.102.64",
+      "rel": "self",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+    },
+    {
+      "href": "https://whois.arin.net/rest/net/NET-67-205-102-64-1",
+      "rel": "alternate",
+      "type": "application/xml",
+      "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+    },
+    {
+      "href": "https://rdap.arin.net/registry/ip/67.205.64.0/18",
+      "rel": "up",
+      "type": "application/rdap+json",
+      "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+    }
+  ],
+  "name": "IWEB-CL-T076-02SH",
+  "notices": [
+    {
+      "description": [
+        "By using the ARIN RDAP/Whois service, you are agreeing to the RDAP/Whois Terms of Use"
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/tou/",
+          "rel": "terms-of-service",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+        }
+      ],
+      "title": "Terms of Service"
+    },
+    {
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "href": "https://www.arin.net/resources/registry/whois/inaccuracy_reporting/",
+          "rel": "inaccuracy-report",
+          "type": "text/html",
+          "value": "https://rdap.arin.net/registry/ip/67.205.102.72"
+        }
+      ],
+      "title": "Whois Inaccuracy Reporting"
+    },
+    {
+      "description": [
+        "Copyright 1997-2026, American Registry for Internet Numbers, Ltd."
+      ],
+      "title": "Copyright Notice"
+    }
+  ],
+  "objectClassName": "ip network",
+  "parentHandle": "NET-67-205-64-0-1",
+  "port43": "whois.arin.net",
+  "rdapConformance": [
+    "nro_rdap_profile_0",
+    "rdap_level_0",
+    "cidr0",
+    "arin_originas0"
+  ],
+  "startAddress": "67.205.102.64",
+  "status": [
+    "active"
+  ],
+  "type": "ASSIGNMENT"
+}

@@ -1,0 +1,52 @@
+Copy (pasted text) of VirusTotal's page for adreactor.com
+(https://www.virustotal.com/gui/domain/adreactor.com/relations), 2026-12-03 ~21:55 UTC. Passive DNS, subdomains,
+whois history (registrar lines) and certificates kept; the two file lists (about 150 files) dropped.
+
+adreactor.com | Registrar easyDNS Technologies Inc. | Creation Date 25 years ago | top-1M
+
+Passive DNS Replication
+2019-12-13 | 0/92 | VirusTotal | 46.166.179.117
+2019-12-13 | 0/92 | VirusTotal | 46.166.179.113
+2018-05-02 | 0/92 | VirusTotal | 46.166.179.118
+2013-10-10 | 0/92 | VirusTotal | 50.22.55.114
+
+Subdomains
+b.adreactor.com | 46.166.179.116
+static.adreactor.com | 46.166.179.115
+ptr1.adreactor.com | 46.166.179.113
+ptr2.adreactor.com | 46.166.179.114
+ptr3.adreactor.com | 46.166.179.115
+ptr4.adreactor.com | 46.166.179.116
+ptr5.adreactor.com | 46.166.179.117
+ptr6.adreactor.com | 46.166.179.118
+ptr7.adreactor.com | 46.166.179.119
+ptr8.adreactor.com | 46.166.179.120
+ptr9.adreactor.com | 46.166.179.121
+ptr10.adreactor.com | 46.166.179.122
+ptr11.adreactor.com | 46.166.179.123
+at1.adreactor.com | 46.166.179.121
+at2.adreactor.com | 46.166.179.121
+atx.adreactor.com | 35.241.192.116, 130.211.52.125
+mail.adreactor.com | 46.166.179.117, 46.166.179.115
+mail2.adreactor.com | 46.166.179.116
+ns1.adreactor.com | 82.80.253.10
+ns2.adreactor.com | 82.80.253.12
+login.adreactor.com | 46.166.179.113, 46.166.179.117, 46.166.179.118
+devel.adreactor.com | 46.166.179.117, 46.166.179.113
+exchange.adreactor.com | 89.187.171.46, 89.187.171.42, 89.187.180.101, ...
+cdn.adreactor.com | 72.21.91.19
+adreactor.com | 46.166.179.117, 46.166.179.113, 46.166.179.118, ...
+www.adreactor.com | 46.166.179.117, 46.166.179.113, 46.166.179.118, ...
+adserver.adreactor.com | 46.166.179.123, 46.166.179.121, 46.166.179.122, ...
+
+Historical Whois (Last Updated | Registrar)
+2026-11-02, 2026-02-24, 2025-12-29, 2025-06-11 | easyDNS Technologies Inc. (registrant REDACTED FOR PRIVACY)
+2024-05-14, 2023-06-15, 2022-07-21, 2022-07-19, 2022-06-02, 2021-04-02, 2020-09-14, 2020-07-12, 2020-07-08,
+2020-06-25, 2020-04-30, 2020-04-18, 2020-03-15, 2020-02-25, 2019-11-04, 2019-10-26, 2019-09-30, 2019-09-07 | GRANSY S.R.O D/B/A SUBREG.CZ | Gransy, s.r.o.
+
+Historical SSL Certificates (First seen | Subject | Thumbprint)
+2023-05-04 | adserver.adreactor.com | 156a618bb9248cd9e940e11d13891498a6a821d0
+2022-04-24 | adserver.adreactor.com | 58af7677c8f6f723019ea001300f20ad348ad7d5
+2021-04-30 | adserver.adreactor.com | cbb530aa868e7b8fafe14692f3ab1fc685301965
+2020-04-28 | adserver.adreactor.com | d4fbf03a5aaf00dc6cb34732caa5d803780ef42e
+2019-08-13 | *.adreactor.com | 04735fb99766510c59cfccc5574dddbb0526752d

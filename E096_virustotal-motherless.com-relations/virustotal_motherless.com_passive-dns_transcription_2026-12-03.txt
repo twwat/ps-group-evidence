@@ -1,0 +1,52 @@
+Transcription of a screenshot of https://www.virustotal.com/gui/domain/motherless.com/relations (2026-12-03 21:28 UTC),
+all sections expanded; the screenshot is in E185. The saved .htm beside this does not hold the tables (VirusTotal draws them
+in components a browser save does not keep). Transcribed by Claude, 2026-12-03.
+
+Header: motherless.com | Registrar Gransy, s.r.o. | Creation Date 21 years ago | tags top-1K, nxdomain
+
+Passive DNS Replication (32)
+Date resolved | Detections | Resolver | IP
+2024-08-07 | 1/92 | VirusTotal | 172.64.80.1
+2024-03-21 | 0/92 | SecneurX | 202.83.24.75
+2024-02-27 | 0/92 | VirusTotal | 172.64.104.21
+2024-02-27 | 0/92 | VirusTotal | 172.64.198.4
+2024-02-27 | 0/92 | VirusTotal | 172.64.199.4
+2024-02-22 | 1/92 | VirusTotal | 172.64.138.29
+2024-02-22 | 0/92 | VirusTotal | 172.64.139.29
+2024-02-21 | 0/92 | VirusTotal | 172.64.105.21
+2024-02-20 | 1/92 | VirusTotal | 172.67.129.190
+2024-02-20 | 1/92 | VirusTotal | 104.21.2.221
+2024-02-19 | 0/92 | VirusTotal | 172.64.162.10
+2024-02-19 | 0/92 | VirusTotal | 172.64.163.10
+2024-02-19 | 0/92 | VirusTotal | 172.67.169.15
+2024-02-19 | 0/92 | VirusTotal | 104.21.27.76
+2022-10-10 | 0/92 | SecneurX | 13.127.247.216
+2021-03-23 | 0/92 | VirusTotal | 185.107.81.234
+2021-02-10 | 0/92 | VirusTotal | 185.107.81.233
+2019-12-13 | 0/92 | VirusTotal | 46.166.188.35
+2019-12-13 | 0/92 | VirusTotal | 46.166.188.38
+2019-12-13 | 0/92 | VirusTotal | 46.166.188.37
+2019-12-13 | 0/92 | VirusTotal | 46.166.188.36
+2015-08-30 | 0/92 | VirusTotal | 46.166.189.33
+2015-08-30 | 0/92 | VirusTotal | 46.166.189.34
+2014-04-04 | 0/92 | VirusTotal | 198.72.6.50
+2014-04-03 | 0/92 | VirusTotal | 198.72.6.51
+2013-12-26 | 0/92 | VirusTotal | 4.34.200.211
+2013-12-24 | 0/92 | VirusTotal | 4.34.200.210
+2013-10-18 | 0/92 | VirusTotal | 4.34.200.209
+2013-10-17 | 0/92 | VirusTotal | 4.34.200.208
+2013-08-01 | 0/92 | VirusTotal | 198.64.4.17
+2013-07-31 | 0/92 | VirusTotal | 198.64.4.16
+2013-04-01 | 0/92 | VirusTotal | 208.94.147.153
+
+Subdomains (127), first ten as shown:
+ko.motherless.com | 185.107.81.233, 185.107.81.234
+av.motherless.com | 185.107.81.234, 185.107.81.233
+cdn5-videos.motherless.com | 185.107.81.234, 185.107.81.233
+coms.motherless.com | 185.107.81.234, 185.107.81.233
+lm2.motherless.com | 185.107.81.234, 185.107.81.233
+dev.motherless.com | 185.107.81.234, 185.107.81.233
+chat2.motherless.com | 185.107.68.43
+webjet.motherless.com | 104.21.2.221, 172.67.129.190
+im1.motherless.com | 185.107.81.233, 185.107.81.234, 104.21.2.221, ...
+emv3-hr.motherless.com | 185.107.81.233, 185.107.81.234

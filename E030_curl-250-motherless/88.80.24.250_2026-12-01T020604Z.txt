@@ -1,0 +1,12 @@
+PTR: 
+A motherless.xxx: 
+A www.motherless.xxx: 
+--- http://88.80.24.250/ (Host: motherless.xxx)
+HTTP/1.1 301 Moved Permanently
+Server: nginx
+Date: Tue, 01 Dec 2026 02:06:05 GMT
+Content-Type: text/html
+Content-Length: 162
+Connection: keep-alive
+Location: https://motherless.xxx/
+
