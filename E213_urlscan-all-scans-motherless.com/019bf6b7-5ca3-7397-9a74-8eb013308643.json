@@ -1,0 +1,178 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "3BF1A62E1F60CF2AD19F3186D6B4BDE7",
+          "loaderId": "3BF1A62E1F60CF2AD19F3186D6B4BDE7",
+          "documentURL": "https://motherless.com/677897F",
+          "request": {
+            "url": "https://motherless.com/677897F",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 36502943.940595,
+          "wallTime": 1769370770.637338,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "C16BC60F8C749439102F805451C9B1D7",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-01-25T19:52:50.635Z",
+      "frameStartedLoading": "2026-01-25T19:52:50.637Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [],
+    "countries": [],
+    "asns": [],
+    "domains": [
+      "motherless.com"
+    ],
+    "servers": [],
+    "urls": [
+      "https://motherless.com/677897F"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": []
+  },
+  "meta": {
+    "processors": {}
+  },
+  "page": {
+    "domain": "motherless.com",
+    "url": "https://motherless.com/677897F",
+    "domainAgeDays": 4688,
+    "apexDomainAgeDays": 4688,
+    "apexDomain": "motherless.com"
+  },
+  "scanner": {
+    "country": "fr"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "motherless.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "initiators": []
+      }
+    ],
+    "ipStats": [],
+    "malicious": 0,
+    "protocolStats": [],
+    "regDomainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "motherless.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [],
+    "tlsStats": [],
+    "totalLinks": 0,
+    "uniqCountries": 0
+  },
+  "submitter": {
+    "country": "CH"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-01-25T19:53:20.635Z",
+    "url": "https://motherless.com/677897F",
+    "uuid": "019bf6b7-5ca3-7397-9a74-8eb013308643",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019bf6b7-5ca3-7397-9a74-8eb013308643/",
+    "screenshotURL": "https://urlscan.io/screenshots/019bf6b7-5ca3-7397-9a74-8eb013308643.png",
+    "domURL": "https://urlscan.io/dom/019bf6b7-5ca3-7397-9a74-8eb013308643/",
+    "domain": "motherless.com",
+    "apexDomain": "motherless.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": 0,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": []
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
