@@ -1,0 +1,10 @@
+daftporn.com - VirusTotal relations page (as pasted by the user)
+
+Passive DNS Replication
+Date resolved | Detections | Resolver | IP
+2025-09-11 | 0/92 | VirusTotal | 185.107.91.237
+2019-12-09 | 0/92 | VirusTotal | 37.128.144.49
+2013-09-25 | 0/92 | VirusTotal | 85.158.254.111
+
+Subdomains
+Subdomain | Detections | IPs
