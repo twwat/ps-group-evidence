@@ -1,0 +1,3037 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729704.647279,
+          "wallTime": 1773338617.362165,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://mail.planetsuzy.org/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "https://mail.planetsuzy.org/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "2FBEA20CEB39BE3072DAB200379FB90F",
+            "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+            "documentURL": "http://mail.planetsuzy.org/",
+            "request": {
+              "url": "http://mail.planetsuzy.org/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 3729704.646682,
+            "wallTime": 1773338617.361565,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "2FBEA20CEB39BE3072DAB200379FB90F",
+            "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+            "documentURL": "https://mail.planetsuzy.org/",
+            "request": {
+              "url": "https://mail.planetsuzy.org/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 3729704.647279,
+            "wallTime": 1773338617.362165,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://mail.planetsuzy.org/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://mail.planetsuzy.org/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 7675,
+          "dataLength": 26481,
+          "requestId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "type": "Document",
+          "response": {
+            "url": "https://mail.planetsuzy.org/",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "no-store, no-cache, must-revalidate",
+              "content-encoding": "gzip",
+              "content-type": "text/html; charset=utf-8",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+              "pragma": "no-cache",
+              "referrer-policy": "strict-origin",
+              "server": "nginx",
+              "strict-transport-security": "max-age=15768000;",
+              "vary": "Accept-Encoding",
+              "x-content-type-options": "nosniff",
+              "x-download-options": "noopen",
+              "x-frame-options": "SAMEORIGIN",
+              "x-permitted-cross-domain-policies": "none",
+              "x-robots-tag": "none",
+              "x-xss-protection": "1; mode=block"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 7675,
+            "timing": {
+              "requestTime": 3729704.64753,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.131,
+              "dnsEnd": 11.271,
+              "connectStart": 11.323,
+              "connectEnd": 64.019,
+              "sslStart": 26.315,
+              "sslEnd": 64.011,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 64.127,
+              "sendEnd": 64.212,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 182.897,
+              "receiveHeadersEnd": 184.046
+            },
+            "responseTime": 1773338617545.325,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15768000;"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "1; mode=block"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "35a2d1d8ce0f269e09b94fae56286db4418d3ff53a151a79655ac52f503b3423",
+          "size": 26420,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.2",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729704.849282,
+          "wallTime": 1773338617.564188,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/",
+            "lineNumber": 10,
+            "columnNumber": 84
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Stylesheet",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "Blocking"
+        },
+        "response": {
+          "encodedDataLength": 176594,
+          "dataLength": 837285,
+          "requestId": "504902.2",
+          "type": "Stylesheet",
+          "response": {
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "x-robots-tag": "none",
+              "content-encoding": "gzip",
+              "x-permitted-cross-domain-policies": "none",
+              "x-content-type-options": "nosniff",
+              "expires": "Fri, 12 Mar 2027 18:03:37 GMT",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "text/css; charset=utf-8",
+              "vary": "Accept-Encoding",
+              "x-frame-options": "SAMEORIGIN",
+              "strict-transport-security": "max-age=15768000;",
+              "cache-control": "max-age=31536000",
+              "pragma": "cache",
+              "referrer-policy": "strict-origin",
+              "x-download-options": "noopen",
+              "x-xss-protection": "1; mode=block",
+              "server": "nginx"
+            },
+            "mimeType": "text/css",
+            "charset": "utf-8",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 348,
+            "timing": {
+              "requestTime": 3729704.849706,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.436,
+              "sendEnd": 0.616,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 60.045,
+              "receiveHeadersEnd": 61.016
+            },
+            "responseTime": 1773338617624.635,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15768000;"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "1; mode=block"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "56ab678aa3390991067a1f4fa6ed3cfb0ea36ac8c17ac7d7f0794724481ddc17",
+          "size": 837276,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.3",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/img/cow_mailcow.svg",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729704.849436,
+          "wallTime": 1773338617.564322,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/",
+            "lineNumber": 47,
+            "columnNumber": 74
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 5455,
+          "dataLength": 14552,
+          "requestId": "504902.3",
+          "type": "Image",
+          "response": {
+            "url": "https://mail.planetsuzy.org/img/cow_mailcow.svg",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=315360000, public",
+              "content-encoding": "gzip",
+              "etag": "W/\"65eef47a-38d8\"",
+              "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "image/svg+xml",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx",
+              "vary": "Accept-Encoding"
+            },
+            "mimeType": "image/svg+xml",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 5455,
+            "timing": {
+              "requestTime": 3729704.849932,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.259,
+              "sendEnd": 0.391,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 18.179,
+              "receiveHeadersEnd": 19.329
+            },
+            "responseTime": 1773338617583.004,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "86a8eab3a89e2fa7c65a068a93ed9b94536d58d77d8a931665d101f94bd70786",
+          "size": 19404,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.5",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729704.849475,
+          "wallTime": 1773338617.564363,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/",
+            "lineNumber": 272,
+            "columnNumber": 65
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "InBodyParserBlocking"
+        },
+        "response": {
+          "encodedDataLength": 262417,
+          "dataLength": 923588,
+          "requestId": "504902.5",
+          "type": "Script",
+          "response": {
+            "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "x-robots-tag": "none",
+              "content-encoding": "gzip",
+              "x-permitted-cross-domain-policies": "none",
+              "x-content-type-options": "nosniff",
+              "expires": "Fri, 12 Mar 2027 18:03:37 GMT",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "application/javascript; charset=utf-8",
+              "vary": "Accept-Encoding",
+              "x-frame-options": "SAMEORIGIN",
+              "strict-transport-security": "max-age=15768000;",
+              "cache-control": "max-age=31536000",
+              "pragma": "cache",
+              "referrer-policy": "strict-origin",
+              "x-download-options": "noopen",
+              "x-xss-protection": "1; mode=block",
+              "server": "nginx"
+            },
+            "mimeType": "application/javascript",
+            "charset": "utf-8",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 16036,
+            "timing": {
+              "requestTime": 3729704.850053,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.176,
+              "sendEnd": 0.271,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 59.641,
+              "receiveHeadersEnd": 60.31
+            },
+            "responseTime": 1773338617624.59,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15768000;"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "1; mode=block"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "2381139ba2eb74be91394d53cf9999f7c2639362c853b428f99b00557edc67a6",
+          "size": 923582,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.38",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": false
+          },
+          "timestamp": 3729705.010565,
+          "wallTime": 1773338617.725461,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 108,
+          "requestId": "504902.38",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/svg+xml"
+            },
+            "mimeType": "image/svg+xml",
+            "charset": "",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown"
+          },
+          "hasExtraInfo": false,
+          "hash": "8f27b2160255b0a3bbe960f0af6a1772a8514e2b3ba0acbeea1e622ebb5f3e4a",
+          "size": 144
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.39",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": false
+          },
+          "timestamp": 3729705.011387,
+          "wallTime": 1773338617.726275,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 224,
+          "requestId": "504902.39",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/svg+xml"
+            },
+            "mimeType": "image/svg+xml",
+            "charset": "",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown"
+          },
+          "hasExtraInfo": false,
+          "hash": "a91174a3cccd5ec66da2cc68e0cbf86a3ea73d2976dc303c72109198b2504b51",
+          "size": 300
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.28",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/fonts/bootstrap-icons.woff2?524846017b983fc8ded9325d94ed40f3",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Origin": "https://mail.planetsuzy.org",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.011625,
+          "wallTime": 1773338617.726514,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 102842,
+          "dataLength": 102536,
+          "requestId": "504902.28",
+          "type": "Font",
+          "response": {
+            "url": "https://mail.planetsuzy.org/fonts/bootstrap-icons.woff2?524846017b983fc8ded9325d94ed40f3",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=315360000, public",
+              "etag": "\"65eef47a-19088\"",
+              "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "102536",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "font/woff2",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 16384,
+            "timing": {
+              "requestTime": 3729705.021255,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.509,
+              "sendEnd": 0.737,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 17.926,
+              "receiveHeadersEnd": 18.086
+            },
+            "responseTime": 1773338617754.073,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "c874e14c63db86c4c5318c77cb557fce7036645edc7d690dcc1d23b389631b13",
+          "size": 136716,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.30",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-regular.woff2",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Origin": "https://mail.planetsuzy.org",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.011674,
+          "wallTime": 1773338617.726559,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 157253,
+          "dataLength": 156884,
+          "requestId": "504902.30",
+          "type": "Font",
+          "response": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-regular.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=315360000, public",
+              "etag": "\"65eef47a-264d4\"",
+              "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "156884",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "font/woff2",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 16384,
+            "timing": {
+              "requestTime": 3729705.021399,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.417,
+              "sendEnd": 0.594,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 20.72,
+              "receiveHeadersEnd": 20.924
+            },
+            "responseTime": 1773338617757.004,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "16bb3d8fb5c371c9e4fa6b5f313c0a5e2edd911c0ce6d0f9c3cee01e9560a2b3",
+          "size": 209180,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.32",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-700.woff2",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Origin": "https://mail.planetsuzy.org",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.011751,
+          "wallTime": 1773338617.726644,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 155512,
+          "dataLength": 155152,
+          "requestId": "504902.32",
+          "type": "Font",
+          "response": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-700.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=315360000, public",
+              "etag": "\"65eef47a-25e10\"",
+              "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "155152",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "font/woff2",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 32993,
+            "timing": {
+              "requestTime": 3729705.02148,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.362,
+              "sendEnd": 0.514,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 24.884,
+              "receiveHeadersEnd": 25.272
+            },
+            "responseTime": 1773338617761.25,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "6a2f4003a98a3d8b367702823291c5e43078623288deff831d9d83c8f2db9b16",
+          "size": 206872,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.34",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-italic.woff2",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Origin": "https://mail.planetsuzy.org",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.014612,
+          "wallTime": 1773338617.729524,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 119580,
+          "dataLength": 119256,
+          "requestId": "504902.34",
+          "type": "Font",
+          "response": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-italic.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=315360000, public",
+              "etag": "\"65eef47a-1d1d8\"",
+              "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "119256",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "font/woff2",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 24820,
+            "timing": {
+              "requestTime": 3729705.021568,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.299,
+              "sendEnd": 0.426,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 37.664,
+              "receiveHeadersEnd": 38.038
+            },
+            "responseTime": 1773338617774.123,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "a954c0a79c10d3b1bc92da8061a74c4bf99ade39a5f0b385de63e14e569a23db",
+          "size": 159008,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.36",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-700italic.woff2",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Origin": "https://mail.planetsuzy.org",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.01771,
+          "wallTime": 1773338617.732603,
+          "initiator": {
+            "type": "parser",
+            "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Font",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "NonBlocking"
+        },
+        "response": {
+          "encodedDataLength": 125577,
+          "dataLength": 125244,
+          "requestId": "504902.36",
+          "type": "Font",
+          "response": {
+            "url": "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-700italic.woff2",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=315360000, public",
+              "etag": "\"65eef47a-1e93c\"",
+              "expires": "Thu, 31 Dec 2037 23:55:55 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "125244",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "font/woff2",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "font/woff2",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 189,
+            "timing": {
+              "requestTime": 3729705.021671,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.224,
+              "sendEnd": 0.324,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 37.599,
+              "receiveHeadersEnd": 38.487
+            },
+            "responseTime": 1773338617774.153,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "0bc6089e574f4e86713e5c4911a09ed7766cdf6b6a23991a7d024ea3df16754d",
+          "size": 166992,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+          "host": "mail.planetsuzy.org",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.40",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/api/v1/get/passwordpolicy/html",
+            "method": "GET",
+            "headers": {
+              "Referer": "https://mail.planetsuzy.org/",
+              "X-Requested-With": "XMLHttpRequest",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Accept": "*/*"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.138805,
+          "wallTime": 1773338617.854552,
+          "initiator": {
+            "type": "script",
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "send",
+                  "scriptId": "241",
+                  "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+                  "lineNumber": 1,
+                  "columnNumber": 82713
+                },
+                {
+                  "functionName": "ajax",
+                  "scriptId": "241",
+                  "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+                  "lineNumber": 1,
+                  "columnNumber": 78290
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "241",
+                  "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+                  "lineNumber": 2703,
+                  "columnNumber": 581
+                },
+                {
+                  "functionName": "e",
+                  "scriptId": "241",
+                  "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+                  "lineNumber": 1,
+                  "columnNumber": 30037
+                },
+                {
+                  "functionName": "t",
+                  "scriptId": "241",
+                  "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+                  "lineNumber": 1,
+                  "columnNumber": 30339
+                }
+              ]
+            }
+          },
+          "redirectHasExtraInfo": false,
+          "type": "XHR",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 533,
+          "dataLength": 0,
+          "requestId": "504902.40",
+          "type": "XHR",
+          "response": {
+            "url": "https://mail.planetsuzy.org/api/v1/get/passwordpolicy/html",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "x-robots-tag": "none",
+              "content-encoding": "gzip",
+              "x-permitted-cross-domain-policies": "none",
+              "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTION, OPTIONS",
+              "x-content-type-options": "nosniff",
+              "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "application/json",
+              "vary": "Accept-Encoding",
+              "x-frame-options": "SAMEORIGIN",
+              "access-control-allow-headers": "Accept, Content-Type, X-Api-Key, Origin",
+              "strict-transport-security": "max-age=15768000;",
+              "cache-control": "no-store, no-cache, must-revalidate",
+              "pragma": "no-cache",
+              "referrer-policy": "strict-origin",
+              "x-download-options": "noopen",
+              "access-control-allow-origin": "mail.planetsuzy.org",
+              "x-xss-protection": "1; mode=block",
+              "server": "nginx"
+            },
+            "mimeType": "application/json",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 533,
+            "timing": {
+              "requestTime": 3729705.13995,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.224,
+              "sendEnd": 0.341,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 51.951,
+              "receiveHeadersEnd": 53.076
+            },
+            "responseTime": 1773338617906.794,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15768000;"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "1; mode=block"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size": 0,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+          "host": "mail.planetsuzy.org",
+          "type": "script"
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.41",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/favicon.png",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.143641,
+          "wallTime": 1773338617.858535,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 15753,
+          "dataLength": 15428,
+          "requestId": "504902.41",
+          "type": "Other",
+          "response": {
+            "url": "https://mail.planetsuzy.org/favicon.png",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "strict-transport-security": "max-age=15768000;",
+              "x-robots-tag": "none",
+              "etag": "\"65eef47a-3c44\"",
+              "x-permitted-cross-domain-policies": "none",
+              "x-content-type-options": "nosniff",
+              "x-download-options": "noopen",
+              "referrer-policy": "strict-origin",
+              "accept-ranges": "bytes",
+              "content-length": "15428",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "x-xss-protection": "1; mode=block",
+              "content-type": "image/png",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx",
+              "x-frame-options": "SAMEORIGIN"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 15753,
+            "timing": {
+              "requestTime": 3729705.143834,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.15,
+              "sendEnd": 0.225,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 16.608,
+              "receiveHeadersEnd": 17.775
+            },
+            "responseTime": 1773338617875.339,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert 'Sphinx2026h1'",
+                  "logId": "499C9B69DE1D7CECFC36DECD8764A6B85BAF0A878019D15552FBE9EB29DDF8C3",
+                  "timestamp": 1773232575266,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304502200DE4BB297C7815F5AD21D86429B073F49EB16EF00368BA817CDFAD3365DEA6BE022100F52D6CEDDF4C174A91EFB3501463F80C7048E8308647C6E47E5CD561D47A8D87"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1773232577283,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022012417B5E374C91E926BDECD2C4249724B52EB0E14CFE024D86497899282AEAD7022100F49073618452AAD9274843C21F3554D1C1E39F83825460DC378BDAE8564A21A0"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=15768000;"
+              },
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "1; mode=block"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "f07a34e9fb1ca9b35a3403ca35852910f097e95b2119d4ae2f5049259d866fcc",
+          "size": 20572,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "504902.42",
+          "loaderId": "2FBEA20CEB39BE3072DAB200379FB90F",
+          "documentURL": "https://mail.planetsuzy.org/",
+          "request": {
+            "url": "https://mail.planetsuzy.org/favicon.png",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": "https://mail.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin",
+            "isSameSite": true
+          },
+          "timestamp": 3729705.165149,
+          "wallTime": 1773338617.880039,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "B4B5636B7B16A91A1A02EDCFF78FA9E6",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 15428,
+          "requestId": "504902.42",
+          "type": "Other",
+          "response": {
+            "url": "https://mail.planetsuzy.org/favicon.png",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "x-robots-tag": "none",
+              "etag": "\"65eef47a-3c44\"",
+              "x-permitted-cross-domain-policies": "none",
+              "x-content-type-options": "nosniff",
+              "x-download-options": "noopen",
+              "referrer-policy": "strict-origin",
+              "accept-ranges": "bytes",
+              "content-length": "15428",
+              "x-xss-protection": "1; mode=block",
+              "date": "Thu, 12 Mar 2026 18:03:37 GMT",
+              "content-type": "image/png",
+              "last-modified": "Mon, 11 Mar 2024 12:09:30 GMT",
+              "server": "nginx",
+              "x-frame-options": "SAMEORIGIN"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "remoteIPAddress": "185.107.58.25",
+            "remotePort": 443,
+            "encodedDataLength": 0,
+            "timing": {
+              "requestTime": 3729705.165308,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.049,
+              "sendEnd": 0.049,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 0.06,
+              "receiveHeadersEnd": 0.08
+            },
+            "responseTime": 1773338617875.339,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "mail.planetsuzy.org",
+              "sanList": [
+                "autoconfig.babeforums.org",
+                "autoconfig.doolls.org",
+                "autoconfig.fritchy.com",
+                "autoconfig.gayheaven.org",
+                "autoconfig.nudecelebforum.com",
+                "autoconfig.planetsuzy.com",
+                "autoconfig.planetsuzy.org",
+                "autoconfig.topboard.org",
+                "autoconfig.vamateur.com",
+                "autoconfig.vintage-erotica-forum.com",
+                "autodiscover.babeforums.org",
+                "autodiscover.doolls.org",
+                "autodiscover.fritchy.com",
+                "autodiscover.gayheaven.org",
+                "autodiscover.nudecelebforum.com",
+                "autodiscover.planetsuzy.com",
+                "autodiscover.planetsuzy.org",
+                "autodiscover.topboard.org",
+                "autodiscover.vamateur.com",
+                "autodiscover.vintage-erotica-forum.com",
+                "mail.planetsuzy.org"
+              ],
+              "issuer": "R12",
+              "validFrom": 1773229065,
+              "validTo": 1781005064,
+              "signedCertificateTimestampList": [],
+              "certificateTransparencyCompliance": "unknown",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "X-Content-Type-Options",
+                "value": "nosniff"
+              },
+              {
+                "name": "X-Frame-Options",
+                "value": "SAMEORIGIN"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "1; mode=block"
+              }
+            ]
+          },
+          "hasExtraInfo": false,
+          "hash": "f07a34e9fb1ca9b35a3403ca35852910f097e95b2119d4ae2f5049259d866fcc",
+          "size": 20572,
+          "asn": {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          },
+          "geoip": {
+            "country": "NL",
+            "region": "",
+            "timezone": "Europe/Amsterdam",
+            "city": "",
+            "ll": [
+              52.3824,
+              4.8995
+            ],
+            "country_name": "Netherlands",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        }
+      }
+    ],
+    "cookies": [
+      {
+        "name": "PHPSESSID",
+        "value": "00ad72b4a34ecaff1b6bb037e9221845",
+        "domain": "mail.planetsuzy.org",
+        "path": "/",
+        "expires": -1,
+        "size": 41,
+        "httpOnly": true,
+        "secure": true,
+        "session": true,
+        "priority": "Medium",
+        "sameParty": false,
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      }
+    ],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-03-12T18:03:37.359Z",
+      "frameStartedLoading": "2026-03-12T18:03:37.361Z",
+      "frameNavigated": "2026-03-12T18:03:37.563Z",
+      "domContentEventFired": "2026-03-12T18:03:37.893Z",
+      "frameStoppedLoading": "2026-03-12T18:03:37.894Z"
+    },
+    "globals": [
+      {
+        "prop": "escapeHtml",
+        "type": "function"
+      },
+      {
+        "prop": "unescapeHtml",
+        "type": "function"
+      },
+      {
+        "prop": "addTag",
+        "type": "function"
+      },
+      {
+        "prop": "copyToClipboard",
+        "type": "function"
+      },
+      {
+        "prop": "$",
+        "type": "function"
+      },
+      {
+        "prop": "jQuery",
+        "type": "function"
+      },
+      {
+        "prop": "uidEvent",
+        "type": "number"
+      },
+      {
+        "prop": "bootstrap",
+        "type": "object"
+      },
+      {
+        "prop": "noUiSlider",
+        "type": "object"
+      },
+      {
+        "prop": "DataTable",
+        "type": "function"
+      },
+      {
+        "prop": "Chart",
+        "type": "function"
+      },
+      {
+        "prop": "ChartDataLabels",
+        "type": "object"
+      },
+      {
+        "prop": "markdownit",
+        "type": "function"
+      },
+      {
+        "prop": "lang_footer",
+        "type": "object"
+      },
+      {
+        "prop": "lang_acl",
+        "type": "object"
+      },
+      {
+        "prop": "lang_tfa",
+        "type": "object"
+      },
+      {
+        "prop": "lang_fido2",
+        "type": "object"
+      },
+      {
+        "prop": "docker_timeout",
+        "type": "number"
+      },
+      {
+        "prop": "mailcow_info",
+        "type": "object"
+      },
+      {
+        "prop": "setLang",
+        "type": "function"
+      },
+      {
+        "prop": "arrayBufferToBase64",
+        "type": "function"
+      },
+      {
+        "prop": "recursiveBase64StrToArrayBuffer",
+        "type": "function"
+      },
+      {
+        "prop": "mailcow_alert_box",
+        "type": "function"
+      },
+      {
+        "prop": "LOCALE",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "DATETIME_FORMAT",
+        "type": "unknown",
+        "source": "globalScope"
+      }
+    ],
+    "storages": [
+      {
+        "origin": "https://mail.planetsuzy.org",
+        "key": "theme",
+        "value": "null",
+        "isLocalStorage": true
+      }
+    ],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://mail.planetsuzy.org/",
+        "to": "https://mail.planetsuzy.org/",
+        "status": 307
+      }
+    ],
+    "identifiers": [
+      "html-id",
+      "html-id.logout",
+      "html-id.dark-mode-toggle",
+      "html-id.login_user",
+      "html-id.pass_user",
+      "html-id.fido2-login",
+      "html-id.fido2-alerts",
+      "html-id.collapse1",
+      "html-id.ConfirmDeleteModal",
+      "html-id.DeleteText",
+      "html-id.ItemsToDelete",
+      "html-id.IsConfirmed",
+      "html-id.isCanceled",
+      "html-id.showVersionModal"
+    ],
+    "inputNames": [
+      "logout",
+      "csrf_token",
+      "login_user",
+      "pass_user"
+    ],
+    "inputTypes": [
+      "hidden",
+      "checkbox",
+      "text",
+      "password"
+    ]
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "185.107.58.25"
+    ],
+    "countries": [
+      "NL"
+    ],
+    "asns": [
+      "43350"
+    ],
+    "domains": [
+      "mail.planetsuzy.org"
+    ],
+    "servers": [
+      "nginx"
+    ],
+    "urls": [
+      "https://mail.planetsuzy.org/",
+      "https://mail.planetsuzy.org/cache/e9d7abaa5bdece3e1bd297a0acd7d21041e36c05.css",
+      "https://mail.planetsuzy.org/img/cow_mailcow.svg",
+      "https://mail.planetsuzy.org/cache/e595c6fb15432764e19ab4fd52f7c67eca5bfbf4.js",
+      "https://mail.planetsuzy.org/fonts/bootstrap-icons.woff2?524846017b983fc8ded9325d94ed40f3",
+      "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-regular.woff2",
+      "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-700.woff2",
+      "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-italic.woff2",
+      "https://mail.planetsuzy.org/fonts/noto-sans-v12-latin_greek_cyrillic-700italic.woff2",
+      "https://mail.planetsuzy.org/api/v1/get/passwordpolicy/html",
+      "https://mail.planetsuzy.org/favicon.png"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "mail.planetsuzy.org",
+        "issuer": "R12",
+        "validFrom": 1773229065,
+        "validTo": 1781005064
+      }
+    ],
+    "hashes": [
+      "35a2d1d8ce0f269e09b94fae56286db4418d3ff53a151a79655ac52f503b3423",
+      "56ab678aa3390991067a1f4fa6ed3cfb0ea36ac8c17ac7d7f0794724481ddc17",
+      "86a8eab3a89e2fa7c65a068a93ed9b94536d58d77d8a931665d101f94bd70786",
+      "2381139ba2eb74be91394d53cf9999f7c2639362c853b428f99b00557edc67a6",
+      "8f27b2160255b0a3bbe960f0af6a1772a8514e2b3ba0acbeea1e622ebb5f3e4a",
+      "a91174a3cccd5ec66da2cc68e0cbf86a3ea73d2976dc303c72109198b2504b51",
+      "c874e14c63db86c4c5318c77cb557fce7036645edc7d690dcc1d23b389631b13",
+      "16bb3d8fb5c371c9e4fa6b5f313c0a5e2edd911c0ce6d0f9c3cee01e9560a2b3",
+      "6a2f4003a98a3d8b367702823291c5e43078623288deff831d9d83c8f2db9b16",
+      "a954c0a79c10d3b1bc92da8061a74c4bf99ade39a5f0b385de63e14e569a23db",
+      "0bc6089e574f4e86713e5c4911a09ed7766cdf6b6a23991a7d024ea3df16754d",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "f07a34e9fb1ca9b35a3403ca35852910f097e95b2119d4ae2f5049259d866fcc"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": []
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "185.107.58.25",
+            "geoip": {
+              "country": "NL",
+              "region": "",
+              "timezone": "Europe/Amsterdam",
+              "city": "",
+              "ll": [
+                52.3824,
+                4.8995
+              ],
+              "country_name": "Netherlands",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "185.107.58.25",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.56.0/22"
+          }
+        ]
+      },
+      "rdns": {
+        "data": [
+          {
+            "ip": "185.107.58.25",
+            "ptr": "mail.planetsuzy.org"
+          }
+        ]
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS43350",
+    "asnname": "NFORCE NForce Entertainment B.V., NL",
+    "city": "",
+    "country": "NL",
+    "domain": "mail.planetsuzy.org",
+    "ip": "185.107.58.25",
+    "ptr": "mail.planetsuzy.org",
+    "server": "nginx",
+    "url": "https://mail.planetsuzy.org/",
+    "redirected": "https-only",
+    "apexDomainAgeDays": 3192,
+    "mimeType": "text/html",
+    "title": "mailcow UI",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 1,
+    "domainAgeDays": 731,
+    "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+    "apexDomain": "planetsuzy.org",
+    "tlsIssuer": "R12",
+    "status": "200"
+  },
+  "scanner": {
+    "country": "nl"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 12,
+        "ips": [
+          "185.107.58.25"
+        ],
+        "domain": "mail.planetsuzy.org",
+        "size": 2491834,
+        "encodedSize": 1129191,
+        "countries": [
+          "NL"
+        ],
+        "index": 0,
+        "initiators": [
+          "mail.planetsuzy.org"
+        ],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 12,
+        "domains": [
+          "mail.planetsuzy.org"
+        ],
+        "ip": "185.107.58.25",
+        "asn": {
+          "ip": "185.107.58.25",
+          "asn": "43350",
+          "country": "NL",
+          "description": "NFORCE NForce Entertainment B.V., NL",
+          "name": "NFORCE NForce Entertainment B.V.",
+          "route": "185.107.56.0/22"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "NL",
+          "region": "",
+          "timezone": "Europe/Amsterdam",
+          "city": "",
+          "ll": [
+            52.3824,
+            4.8995
+          ],
+          "country_name": "Netherlands",
+          "metro": 0
+        },
+        "size": 2491834,
+        "encodedSize": 1129191,
+        "countries": [
+          "NL"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "185.107.58.25",
+          "ptr": "mail.planetsuzy.org"
+        }
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 12,
+        "size": 2491834,
+        "encodedSize": 1129191,
+        "ips": [
+          "185.107.58.25"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "securityState": {},
+        "protocol": "h2"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 12,
+        "ips": [
+          "185.107.58.25"
+        ],
+        "regDomain": "planetsuzy.org",
+        "size": 2491834,
+        "encodedSize": 1129191,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "mail",
+            "country": "NL"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 5,
+        "size": 659072,
+        "encodedSize": 660764,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "Font",
+        "compression": "1.0",
+        "percentage": 35
+      },
+      {
+        "count": 2,
+        "size": 30856,
+        "encodedSize": 15753,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "Other",
+        "compression": "2.0",
+        "percentage": 14
+      },
+      {
+        "count": 1,
+        "size": 0,
+        "encodedSize": 533,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "XHR",
+        "compression": "0.0",
+        "percentage": 7
+      },
+      {
+        "count": 1,
+        "size": 923588,
+        "encodedSize": 262417,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "Script",
+        "compression": "3.5",
+        "percentage": 7
+      },
+      {
+        "count": 1,
+        "size": 14552,
+        "encodedSize": 5455,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "Image",
+        "compression": "2.7",
+        "percentage": 7
+      },
+      {
+        "count": 1,
+        "size": 837285,
+        "encodedSize": 176594,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "Stylesheet",
+        "compression": "4.7",
+        "percentage": 7
+      },
+      {
+        "count": 1,
+        "size": 26481,
+        "encodedSize": 7675,
+        "latency": 0,
+        "countries": [
+          "NL"
+        ],
+        "ips": [
+          "185.107.58.25"
+        ],
+        "type": "Document",
+        "compression": "3.5",
+        "percentage": 7
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 12,
+    "serverStats": [
+      {
+        "count": 12,
+        "size": 2491834,
+        "encodedSize": 1129191,
+        "ips": [
+          "185.107.58.25"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "server": "nginx"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 12,
+        "size": 2491834,
+        "encodedSize": 1129191,
+        "ips": [
+          "185.107.58.25"
+        ],
+        "countries": [
+          "NL"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_256_GCM": 12
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "US"
+  },
+  "task": {
+    "method": "api",
+    "source": "fe09d7c8",
+    "tags": [],
+    "time": "2026-03-12T18:03:43.175Z",
+    "url": "http://mail.planetsuzy.org/",
+    "uuid": "019ce337-e5e6-730e-b343-dd22c5bafa1b",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019ce337-e5e6-730e-b343-dd22c5bafa1b/",
+    "screenshotURL": "https://urlscan.io/screenshots/019ce337-e5e6-730e-b343-dd22c5bafa1b.png",
+    "domURL": "https://urlscan.io/dom/019ce337-e5e6-730e-b343-dd22c5bafa1b/",
+    "domain": "mail.planetsuzy.org",
+    "apexDomain": "planetsuzy.org"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": 72,
+      "malicious": true,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  },
+  "visible": {
+    "brandname": "Mailcow"
+  }
+}
