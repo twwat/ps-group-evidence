@@ -1,0 +1,1482 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "3F92D42492DD701F58BC402B9321E479",
+          "loaderId": "3F92D42492DD701F58BC402B9321E479",
+          "documentURL": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+          "request": {
+            "url": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 25231748.37831,
+          "wallTime": 1794840661.093208,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": true,
+          "redirectResponse": {
+            "url": "https://www.terk.nl/top.php?id=43",
+            "status": 302,
+            "statusText": "",
+            "headers": {
+              "alt-svc": "h3=\":443\"; ma=86400",
+              "content-type": "text/html; charset=UTF-8",
+              "date": "Mon, 16 Nov 2026 14:51:01 GMT",
+              "location": "https://motherless.com?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+              "server": "nginx"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "37.128.144.49",
+            "remotePort": 443,
+            "encodedDataLength": 249,
+            "timing": {
+              "requestTime": 25231744.566835,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 92.735,
+              "connectStart": 92.818,
+              "connectEnd": 3735.75,
+              "sslStart": 105.654,
+              "sslEnd": 3735.742,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 3735.831,
+              "sendEnd": 3735.906,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 3809.592,
+              "receiveHeadersEnd": 3810.829
+            },
+            "responseTime": 1794840661091.321,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_256_GCM",
+              "certificateId": 0,
+              "subjectName": "terk.nl",
+              "sanList": [
+                "terk.nl",
+                "webmail.terk.nl",
+                "www.terk.nl"
+              ],
+              "issuer": "YR1",
+              "validFrom": 1793110193,
+              "validTo": 1800886192,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "DigiCert Sphinx2027h1",
+                  "logId": "46A23967C60DB64687C66F3DF999947693A6A611208457D555E7E3D0A1D9B646",
+                  "timestamp": 1793113703735,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100D407EE9F6002D3E22616E7C75C9431641D8F0A4F2F673F5D3139CDAA903EF41C022100E66E0BA676B422E28DB02B4ADF4A1DFB91C531BA2545FF0EC4FB01FBE3BAFAE6"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "IPng Networks Halloumi2027h1",
+                  "logId": "44E822FC2BAB0E92EED0E9FAD69664602776D01760E0890509C923A1B03FC37F",
+                  "timestamp": 1793113700506,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304602210082C86F1AB61D98B649680F1F884F3294669A30F13B5A8C604844C4E7E7FE6F5B022100E31DA772C17EDFD11DD92D9D5585D65A09B7D00B92EB3523B2D75D1282785163"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "type": "Document",
+          "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "3F92D42492DD701F58BC402B9321E479",
+            "loaderId": "3F92D42492DD701F58BC402B9321E479",
+            "documentURL": "https://www.terk.nl/top.php?id=43",
+            "request": {
+              "url": "https://www.terk.nl/top.php?id=43",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+                "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+                "sec-ch-ua-mobile": "?0",
+                "sec-ch-ua-platform": "\"Linux\""
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 25231744.566436,
+            "wallTime": 1794840657.28132,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "3F92D42492DD701F58BC402B9321E479",
+            "loaderId": "3F92D42492DD701F58BC402B9321E479",
+            "documentURL": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+            "request": {
+              "url": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+                "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+                "sec-ch-ua-mobile": "?0",
+                "sec-ch-ua-platform": "\"Linux\""
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 25231748.37831,
+            "wallTime": 1794840661.093208,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": true,
+            "redirectResponse": {
+              "url": "https://www.terk.nl/top.php?id=43",
+              "status": 302,
+              "statusText": "",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=86400",
+                "content-type": "text/html; charset=UTF-8",
+                "date": "Mon, 16 Nov 2026 14:51:01 GMT",
+                "location": "https://motherless.com?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+                "server": "nginx"
+              },
+              "mimeType": "text/html",
+              "charset": "utf-8",
+              "remoteIPAddress": "37.128.144.49",
+              "remotePort": 443,
+              "encodedDataLength": 249,
+              "timing": {
+                "requestTime": 25231744.566835,
+                "proxyStart": -1,
+                "proxyEnd": -1,
+                "dnsStart": 0,
+                "dnsEnd": 92.735,
+                "connectStart": 92.818,
+                "connectEnd": 3735.75,
+                "sslStart": 105.654,
+                "sslEnd": 3735.742,
+                "workerStart": -1,
+                "workerReady": -1,
+                "workerFetchStart": -1,
+                "workerRespondWithSettled": -1,
+                "sendStart": 3735.831,
+                "sendEnd": 3735.906,
+                "pushStart": 0,
+                "pushEnd": 0,
+                "receiveHeadersStart": 3809.592,
+                "receiveHeadersEnd": 3810.829
+              },
+              "responseTime": 1794840661091.321,
+              "protocol": "h2",
+              "alternateProtocolUsage": "unspecifiedReason",
+              "securityState": "secure",
+              "securityDetails": {
+                "protocol": "TLS 1.3",
+                "keyExchange": "",
+                "keyExchangeGroup": "X25519",
+                "cipher": "AES_256_GCM",
+                "certificateId": 0,
+                "subjectName": "terk.nl",
+                "sanList": [
+                  "terk.nl",
+                  "webmail.terk.nl",
+                  "www.terk.nl"
+                ],
+                "issuer": "YR1",
+                "validFrom": 1793110193,
+                "validTo": 1800886192,
+                "signedCertificateTimestampList": [
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "DigiCert Sphinx2027h1",
+                    "logId": "46A23967C60DB64687C66F3DF999947693A6A611208457D555E7E3D0A1D9B646",
+                    "timestamp": 1793113703735,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3046022100D407EE9F6002D3E22616E7C75C9431641D8F0A4F2F673F5D3139CDAA903EF41C022100E66E0BA676B422E28DB02B4ADF4A1DFB91C531BA2545FF0EC4FB01FBE3BAFAE6"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "IPng Networks Halloumi2027h1",
+                    "logId": "44E822FC2BAB0E92EED0E9FAD69664602776D01760E0890509C923A1B03FC37F",
+                    "timestamp": 1793113700506,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "304602210082C86F1AB61D98B649680F1F884F3294669A30F13B5A8C604844C4E7E7FE6F5B022100E31DA772C17EDFD11DD92D9D5585D65A09B7D00B92EB3523B2D75D1282785163"
+                  }
+                ],
+                "certificateTransparencyCompliance": "compliant",
+                "serverSignatureAlgorithm": 2052,
+                "encryptedClientHello": false
+              }
+            },
+            "type": "Document",
+            "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 184054,
+          "dataLength": 184054,
+          "failed": {
+            "requestId": "3F92D42492DD701F58BC402B9321E479",
+            "timestamp": 25231748.388334,
+            "type": "Document",
+            "errorText": "net::ERR_NAME_NOT_RESOLVED",
+            "canceled": false
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "100363.6",
+          "loaderId": "3F92D42492DD701F58BC402B9321E479",
+          "documentURL": "chrome-error://chromewebdata/",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 25231748.398217,
+          "wallTime": 1794840661.113115,
+          "initiator": {
+            "type": "parser",
+            "url": "chrome-error://chromewebdata/",
+            "lineNumber": 1504,
+            "columnNumber": 878
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 3002,
+          "requestId": "100363.6",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/png"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown"
+          },
+          "hasExtraInfo": false,
+          "hash": "04d05978fdb111358073ab0524e5c1fafc0826615c206987618416b8bd8a4747",
+          "size": 4004
+        }
+      },
+      {
+        "request": {
+          "requestId": "100363.7",
+          "loaderId": "3F92D42492DD701F58BC402B9321E479",
+          "documentURL": "chrome-error://chromewebdata/",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 25231748.398289,
+          "wallTime": 1794840661.113172,
+          "initiator": {
+            "type": "parser",
+            "url": "chrome-error://chromewebdata/",
+            "lineNumber": 1504,
+            "columnNumber": 878
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 4758,
+          "requestId": "100363.7",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/png"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown"
+          },
+          "hasExtraInfo": false,
+          "hash": "e4222715b556e7d99622c83e620d2f8e090047e56adb07923047f95828d561f2",
+          "size": 6344
+        }
+      },
+      {
+        "request": {
+          "requestId": "100363.8",
+          "loaderId": "3F92D42492DD701F58BC402B9321E479",
+          "documentURL": "chrome-error://chromewebdata/",
+          "request": {
+            "url": "data:truncated",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+              "Referer": ""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 25231748.3993,
+          "wallTime": 1794840661.114185,
+          "initiator": {
+            "type": "parser",
+            "url": "chrome-error://chromewebdata/",
+            "lineNumber": 1504,
+            "columnNumber": 879
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 155,
+          "requestId": "100363.8",
+          "type": "Image",
+          "response": {
+            "url": "data:truncated",
+            "status": 200,
+            "statusText": "OK",
+            "headers": {
+              "Content-Type": "image/png"
+            },
+            "mimeType": "image/png",
+            "charset": "",
+            "encodedDataLength": 0,
+            "protocol": "data",
+            "securityState": "unknown"
+          },
+          "hasExtraInfo": false,
+          "hash": "7808605ddd1f0eaa454aa444293d2f0260943e51e53838fca46506e6a69fe521",
+          "size": 208
+        }
+      },
+      {
+        "request": {
+          "requestId": "F35EA4106C83A6A1C606FAF83BBFAAFA",
+          "loaderId": "F35EA4106C83A6A1C606FAF83BBFAAFA",
+          "documentURL": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+          "request": {
+            "url": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 25231749.397082,
+          "wallTime": 1794840662.111965,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "B459E542673D06BCAAB1F6B39BB89651",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "failed": {
+            "requestId": "F35EA4106C83A6A1C606FAF83BBFAAFA",
+            "timestamp": 25231749.398864,
+            "type": "Document",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-11-16T14:50:57.279Z",
+      "frameStartedLoading": "2026-11-16T14:51:02.111Z",
+      "frameNavigated": "2026-11-16T14:51:01.107Z",
+      "domContentEventFired": "2026-11-16T14:51:01.114Z",
+      "frameStoppedLoading": "2026-11-16T14:51:02.114Z"
+    },
+    "globals": [
+      {
+        "prop": "assert",
+        "type": "function"
+      },
+      {
+        "prop": "getRequiredElement",
+        "type": "function"
+      },
+      {
+        "prop": "P",
+        "type": "function"
+      },
+      {
+        "prop": "S",
+        "type": "function"
+      },
+      {
+        "prop": "getRandomNum",
+        "type": "function"
+      },
+      {
+        "prop": "getTimeStamp",
+        "type": "function"
+      },
+      {
+        "prop": "Dimensions",
+        "type": "object"
+      },
+      {
+        "prop": "Config$2",
+        "type": "object"
+      },
+      {
+        "prop": "getGlobalConfig",
+        "type": "function"
+      },
+      {
+        "prop": "setGlobalConfig",
+        "type": "function"
+      },
+      {
+        "prop": "Config$1",
+        "type": "object"
+      },
+      {
+        "prop": "Config",
+        "type": "object"
+      },
+      {
+        "prop": "setMaxGapCoefficient",
+        "type": "function"
+      },
+      {
+        "prop": "setMaxObstacleLength",
+        "type": "function"
+      },
+      {
+        "prop": "Status",
+        "type": "object"
+      },
+      {
+        "prop": "A11yStrings",
+        "type": "object"
+      },
+      {
+        "prop": "RunnerClasses",
+        "type": "object"
+      },
+      {
+        "prop": "RunnerSounds",
+        "type": "object"
+      },
+      {
+        "prop": "RunnerEvents",
+        "type": "object"
+      },
+      {
+        "prop": "updateCanvasScaling",
+        "type": "function"
+      },
+      {
+        "prop": "getA11yString",
+        "type": "function"
+      },
+      {
+        "prop": "vibrate",
+        "type": "function"
+      },
+      {
+        "prop": "createCanvas",
+        "type": "function"
+      },
+      {
+        "prop": "decodeBase64ToArrayBuffer",
+        "type": "function"
+      },
+      {
+        "prop": "createAdjustedCollisionBox",
+        "type": "function"
+      },
+      {
+        "prop": "drawCollisionBoxes",
+        "type": "function"
+      },
+      {
+        "prop": "boxCompare",
+        "type": "function"
+      },
+      {
+        "prop": "toggleHelpBox",
+        "type": "function"
+      },
+      {
+        "prop": "diagnoseErrors",
+        "type": "function"
+      },
+      {
+        "prop": "portalSignin",
+        "type": "function"
+      },
+      {
+        "prop": "updateForDnsProbe",
+        "type": "function"
+      },
+      {
+        "prop": "getMainFrameErrorCssClass",
+        "type": "function"
+      },
+      {
+        "prop": "getMainFrameErrorIconCssClass",
+        "type": "function"
+      },
+      {
+        "prop": "getSubFrameErrorIconCssClass",
+        "type": "function"
+      },
+      {
+        "prop": "shouldShowSuggestionsSummaryList",
+        "type": "function"
+      },
+      {
+        "prop": "getSuggestionsSummaryItemCssClass",
+        "type": "function"
+      },
+      {
+        "prop": "reloadButtonClick",
+        "type": "function"
+      },
+      {
+        "prop": "downloadButtonClick",
+        "type": "function"
+      },
+      {
+        "prop": "detailsButtonClick",
+        "type": "function"
+      },
+      {
+        "prop": "setAutoFetchState",
+        "type": "function"
+      },
+      {
+        "prop": "savePageLaterClick",
+        "type": "function"
+      },
+      {
+        "prop": "cancelSavePageClick",
+        "type": "function"
+      },
+      {
+        "prop": "shouldShowControlButtons",
+        "type": "function"
+      },
+      {
+        "prop": "shouldShowDetailsButton",
+        "type": "function"
+      },
+      {
+        "prop": "getDetailsButtonCssClass",
+        "type": "function"
+      },
+      {
+        "prop": "getDetailsButtonText",
+        "type": "function"
+      },
+      {
+        "prop": "getButtonsCssClass",
+        "type": "function"
+      },
+      {
+        "prop": "updateInitialInstruction",
+        "type": "function"
+      },
+      {
+        "prop": "onDocumentLoad",
+        "type": "function"
+      },
+      {
+        "prop": "onTemplateDataReceived",
+        "type": "function"
+      },
+      {
+        "prop": "getHtml",
+        "type": "function"
+      },
+      {
+        "prop": "litPropertyMetadata",
+        "type": "object"
+      },
+      {
+        "prop": "reactiveElementVersions",
+        "type": "object"
+      },
+      {
+        "prop": "litHtmlVersions",
+        "type": "object"
+      },
+      {
+        "prop": "litElementVersions",
+        "type": "object"
+      },
+      {
+        "prop": "loadTimeDataRaw",
+        "type": "object"
+      },
+      {
+        "prop": "errorPageController",
+        "type": "object"
+      },
+      {
+        "prop": "certificateErrorPageController",
+        "type": "object"
+      },
+      {
+        "prop": "supervisedUserErrorPageController",
+        "type": "object"
+      },
+      {
+        "prop": "i$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "S$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "Trex",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "FLASH_ITERATIONS",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "normalJumpConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "c$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "l$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "i$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "NightMode",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "defaultTrexConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "r$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "animFrames",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "b",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "o$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "dinoGameInitialized",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "IS_HIDPI",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "PHASES",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "H",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "normalModeConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "d",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "n$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "DEFAULT_DIMENSIONS",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "o$4",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "BackgroundEl",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "showingDetails",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "e$4",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "T",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "o$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "N",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "DistanceMeter",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "g",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "Obstacle",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "e$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "A",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "LoadTimeData",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "k",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "FPS",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "f$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "CollisionBox",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "slowModeConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "u$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "h$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "v$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "h$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "maxGapCoefficient",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "spriteDefinitionByType",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "a",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "c$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "a$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "n$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "c$4",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "LOGO_PAUSE_DURATION",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "u$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "r$4",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "IS_RTL",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "maxObstacleLength",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "E",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "Cloud",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "l",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "m$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "collisionBoxes",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "s$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "HorizonLine",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "y$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "t$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "j",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "p$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "GameOverPanel",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "defaultPanelDimensions",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "GAME_TYPE",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "BLINK_TIMING",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "IS_MOBILE",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "RESTART_ANIM_DURATION",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "p$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "$",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "B",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "defaultBaseConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "runnerKeycodes",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "RESOURCE_POSTFIX",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "M$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "animConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "lastData",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "L",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "IS_IOS",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "e$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "s$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "globalConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "t$4",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "GeneratedSoundFx",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "n$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "slowJumpConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "loadTimeData",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "i$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "HIDDEN_CLASS",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "runnerInstance",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "Horizon",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "z",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "y",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "s$4",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "R",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "x",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "d$1",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "V",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "o$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "ARCADE_MODE_URL",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "I",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "horizonConfig",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "f$3",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "r$2",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "_",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "Runner",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "isSubFrame",
+        "type": "unknown",
+        "source": "globalScope"
+      },
+      {
+        "prop": "C",
+        "type": "unknown",
+        "source": "globalScope"
+      }
+    ],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "https://www.terk.nl/top.php?id=43",
+        "to": "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb",
+        "status": 302
+      }
+    ]
+  },
+  "labels": [],
+  "lists": {
+    "ips": [],
+    "countries": [],
+    "asns": [],
+    "domains": [
+      "motherless.com"
+    ],
+    "servers": [],
+    "urls": [
+      "https://motherless.com/?utm_source=terknl&utm_campaign=fr-1&utm_medium=thumb"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": [
+      "04d05978fdb111358073ab0524e5c1fafc0826615c206987618416b8bd8a4747",
+      "e4222715b556e7d99622c83e620d2f8e090047e56adb07923047f95828d561f2",
+      "7808605ddd1f0eaa454aa444293d2f0260943e51e53838fca46506e6a69fe521"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": []
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "37.128.144.49",
+            "geoip": {
+              "country": "NL",
+              "region": "",
+              "timezone": "Europe/Amsterdam",
+              "city": "",
+              "ll": [
+                52.3824,
+                4.8995
+              ],
+              "country_name": "Netherlands",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "37.128.144.49",
+            "asn": "197902",
+            "country": "NL",
+            "description": "HOSTNET Hostnet B.V., NL",
+            "name": "HOSTNET Hostnet B.V.",
+            "route": "37.128.144.0/21"
+          }
+        ]
+      },
+      "wappa": {
+        "data": []
+      },
+      "rdns": {
+        "data": [
+          {
+            "ip": "37.128.144.49",
+            "ptr": "vps-291216-5716.hosted.at.hostnet.nl"
+          }
+        ]
+      }
+    }
+  },
+  "page": {
+    "domain": "www.terk.nl",
+    "url": "https://www.terk.nl/top.php?id=43",
+    "domainAgeDays": 2852,
+    "apexDomainAgeDays": 2852,
+    "apexDomain": "terk.nl",
+    "title": "motherless.com"
+  },
+  "scanner": {
+    "country": "nl"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "motherless.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "initiators": []
+      }
+    ],
+    "ipStats": [],
+    "malicious": 0,
+    "protocolStats": [],
+    "regDomainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "motherless.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [],
+    "tlsStats": [],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "US"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-11-16T14:51:06.332Z",
+    "url": "https://www.terk.nl/top.php?id=43",
+    "uuid": "01a1e4d6-fd3a-70c7-8ad4-2580f1958c59",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/01a1e4d6-fd3a-70c7-8ad4-2580f1958c59/",
+    "screenshotURL": "https://urlscan.io/screenshots/01a1e4d6-fd3a-70c7-8ad4-2580f1958c59.png",
+    "domURL": "https://urlscan.io/dom/01a1e4d6-fd3a-70c7-8ad4-2580f1958c59/",
+    "domain": "www.terk.nl",
+    "apexDomain": "terk.nl"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -92,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-2aab354"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
