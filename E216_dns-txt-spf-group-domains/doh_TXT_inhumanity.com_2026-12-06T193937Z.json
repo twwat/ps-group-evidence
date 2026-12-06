@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"inhumanity.com.","type":16}],"Answer":[{"name":"inhumanity.com.","type":16,"TTL":300,"data":"v=spf1 include:spf.privateemail.com ~all"}],"Comment":"Response from 108.162.192.231."}
