@@ -15,18 +15,18 @@ Each folder is one item of evidence.
 |  | [E005](E005_wayback-cdx-10-sites-0715-0820/) | 2026-07-28 | Wayback Machine capture index for 10 group sites, 2026-07-15 to 2026-08-20 | [Link](https://web.archive.org/cdx/search/cdx) |
 | [95] | [E006](E006_pdns-motherless.xxx/) | 2026-06-28 | mnemonic passive-DNS records for motherless.xxx | [Link](https://api.mnemonic.no/pdns/v3/motherless.xxx) |
 | [1] | [E007](E007_om.nl-raid-announcement/) | 2026-07-21 | Dutch prosecution service (om.nl) announcement of the raids on Motherless, 2026-07-21 | [Link](https://www.om.nl/actueel/nieuws/2026/07/21/doorzoekingen-in-onderzoek-naar-website-motherless) |
-|  | [E008](E008_urlscan-019f852e/) | 2026-07-21 | urlscan.io scan of images2.imgbox.com, 2026-07-21 14:57 UTC: the last image the backend served before the raid | [Link](https://urlscan.io/result/019f852e-f211-704b-bcbb-fb624ea34e16/) |
-|  | [E009](E009_urlscan-019f8823/) | 2026-07-22 | urlscan.io scan of images2.imgbox.com, 2026-07-22 04:44 UTC: the front server answers 503 for files it has not cached | [Link](https://urlscan.io/result/019f8823-a9d3-7479-ba02-d3dcff19900b/) |
-|  | [E010](E010_urlscan-019f88f6/) | 2026-07-22 | urlscan.io scan of images2.imgbox.com, 2026-07-22 08:34 UTC: the last image served at all (a cached copy) | [Link](https://urlscan.io/result/019f88f6-2895-7690-9cbb-0f2137aa6df3/) |
+|  | [E008](E008_urlscan-019f852e/) | 2026-07-21 | urlscan.io scan of images2.imgbox.com, 2026-07-21 14:57Z: the last image the backend served before the raid | [Link](https://urlscan.io/result/019f852e-f211-704b-bcbb-fb624ea34e16/) |
+|  | [E009](E009_urlscan-019f8823/) | 2026-07-22 | urlscan.io scan of images2.imgbox.com, 2026-07-22 04:44Z: the front server answers 503 for files it has not cached | [Link](https://urlscan.io/result/019f8823-a9d3-7479-ba02-d3dcff19900b/) |
+|  | [E010](E010_urlscan-019f88f6/) | 2026-07-22 | urlscan.io scan of images2.imgbox.com, 2026-07-22 08:34Z: the last image served at all (a cached copy) | [Link](https://urlscan.io/result/019f88f6-2895-7690-9cbb-0f2137aa6df3/) |
 |  | [E011](E011_bgplay-212.63.223.0-24/) | 2026-07-22 | RIPEstat BGPlay routing history of 212.63.223.0/24 | [Link](https://stat.ripe.net/data/bgplay/data.json?resource=212.63.223.0/24&starttime=2026-07-15T00:00&endtime=2026-08-01T00:00) |
 |  | [E012](E012_virustotal-infrastructure-records/) | 2021-12-31 | VirusTotal relation pages for 88.80.24.244-.249 and adsmediabox.com | [Link](https://www.virustotal.com/) |
 |  | [E013](E013_certs-88.80.24.244-250/) |  | TLS certificates presented by 88.80.24.244-.250 | TLS certificates presented by 88.80.24.244 to .250 |
 |  | [E014](E014_crtsh-wildcard-imgbox.com/) | 2026-07-26 | crt.sh certificates for *.imgbox.com | [Link](https://crt.sh/) |
-|  | [E015](E015_urlscan-019fa161/) |  | urlscan.io scan of vintage-erotica-forum.com, 2026-07-27 02:23 UTC, answered from 88.80.24.246 (PRQ) | [Link](https://urlscan.io/result/019fa161-d95d-73bb-8135-03a92dc449e7/) |
+|  | [E015](E015_urlscan-019fa161/) |  | urlscan.io scan of vintage-erotica-forum.com, 2026-07-27 02:23Z, answered from 88.80.24.246 (PRQ) | [Link](https://urlscan.io/result/019fa161-d95d-73bb-8135-03a92dc449e7/) |
 |  | [E016](E016_crtsh-sendvid.com/) | 2026-07-27 | crt.sh certificates for sendvid.com | [Link](https://crt.sh/) |
 |  | [E017](E017_crtsh-wildcard-imagebam.com/) | 2026-07-27 | crt.sh certificates for *.imagebam.com | [Link](https://crt.sh/) |
 |  | [E018](E018_placeholder-checks/) | 2026-08-06 | Placeholder image checks (imgbox) | [Link](https://images2.imgbox.com/7c/3c/YVEIqA3T_o.png) |
-|  | [E019](E019_urlscan-019fda42/) | 2026-08-07 | urlscan.io scan of imgbox.com, 2026-08-07 03:27 UTC, answered from 88.80.24.248 | [Link](https://urlscan.io/result/019fda42-b7d2-7665-b6ac-f4225d4901eb/) |
+|  | [E019](E019_urlscan-019fda42/) | 2026-08-07 | urlscan.io scan of imgbox.com, 2026-08-07 03:27Z, answered from 88.80.24.248 | [Link](https://urlscan.io/result/019fda42-b7d2-7665-b6ac-f4225d4901eb/) |
 |  | [E020](E020_urlscan-adreactor-daily-0714-0731/) |  | urlscan.io daily searches for adreactor.com and its Customer 319 addresses, 2026-07-14 to 2026-07-31 | [Link](https://urlscan.io/api/v1/search/) |
 |  | [E021](E021_urlscan-019fc35a-javbangers/) |  | urlscan.io scan of javbangers.com | [Link](https://urlscan.io/result/019fc35a-ef8a-7058-bc1d-21b439844e5a/) |
 |  | [E022](E022_urlscan-019fc827-porntrex/) |  | urlscan.io scan of porntrex.com | [Link](https://urlscan.io/result/019fc827-356b-7154-a2d3-1c865f4b2dc0/) |
@@ -180,7 +180,7 @@ Each folder is one item of evidence.
 | [6] [88] | [E173](E173_ripe-se3315-blocks-nforce-org-as43350/) | 2026-12-05 | RIPE blocks of contact SE3315: NFOrce organisation, AS43350 | [Link](https://rest.db.ripe.net/search.json?query-string=SE3315-RIPE&inverse-attribute=admin-c&inverse-attribute=tech-c&flags=r&source=RIPE) |
 | [99] | [E174](E174_dailymail-2026-11-27-video-nforce-elimeleh/) | 2026-11-27 | Daily Mail video 2026-11-27 on NForce and Elimeleh | [Link](https://www.dailymail.com/video/news/video-3749953/Video-Finding-company-hosted-site-Sonia-met-killer-on.html) |
 | [98] | [E175](E175_dailymail-2026-11-28-guy-adams-nforce-elimeleh/) | 2026-11-28 | Daily Mail article 2026-11-28 (Guy Adams) on NForce and Elimeleh | [Link](https://www.dailymail.com/news/article-16327531/evil-company-hosted-Motherless-vile-website-sex-crimes-GUY-ADAMS-tracks-down.html) |
-|  | [E176](E176_ripe-nforce-2007-start-roles-versions/) | 2007-06-26 | RIPE records of NFOrce's 2007 start: roles and versions | RIPE REST API 2026-12-05 14:16-14:18 UTC: role/NFAB |
+|  | [E176](E176_ripe-nforce-2007-start-roles-versions/) | 2007-06-26 | RIPE records of NFOrce's 2007 start: roles and versions | RIPE REST API 2026-12-05 14:16-14:18Z: role/NFAB |
 | [6] [88] | [E177](E177_ripe-elimeleh-securest-fulltext-nayax/) | 2026-12-05 | RIPE full-text search for Elimeleh, Securest and Nayax | RIPE full-text search API |
 |  | [E178](E178_bg-directory-shlomi-elimeleh-paste/) | 2026-12-05 | Bulgarian company directory entry for Shlomi Elimeleh | paste in the session |
 |  | [E179](E179_papagal-vnet-eood-202033321/) | 2026-12-05 | papagal.bg page for VNET EOOD (EIK 202033321) | [Link](https://papagal.bg/eik/202033321/e0e0) |
