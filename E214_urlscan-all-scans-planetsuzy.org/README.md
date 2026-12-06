@@ -21,3 +21,12 @@
 - [019fe3ab-8c1b-7175-890f-e6a879d2e5dd.json](019fe3ab-8c1b-7175-890f-e6a879d2e5dd.json)
 - [01a23dad-2bb4-732f-b907-fdff6ee8b649.json](01a23dad-2bb4-732f-b907-fdff6ee8b649.json)
 - [urlscan\_search\_domain\_planetsuzy.org\_2026-12-06T190958Z.json](urlscan_search_domain_planetsuzy.org_2026-12-06T190958Z.json)
+
+## What it shows
+
+- **L495** (2026-03-11): In urlscan's scans of planetsuzy.org, it answered from 185.107.58.25 (NFORCE NForce Entertainment B.V., NL): 7 scan(s), 2026-03-11 to 2026-03-22
+  - Where: page.ip in 019cdd13-db38-748c-a1cc-3bfe37acd35d.json (first) and 019d1533-1359-755e-8bbc-ec439da5bd8c.json (last)
+  - Quote: `185.107.58.25`
+- **L496** (2026-07-30): In urlscan's scans of planetsuzy.org, it answered from 88.80.24.246 (PRQ-AS Fredrik Holmqvist, SE): 3 scan(s), 2026-07-30 to 2026-08-08
+  - Where: page.ip in 019fb257-cdb7-744a-ba16-fd824832d5dc.json (first) and 019fe3ab-8c1b-7175-890f-e6a879d2e5dd.json (last)
+  - Quote: `88.80.24.246`
