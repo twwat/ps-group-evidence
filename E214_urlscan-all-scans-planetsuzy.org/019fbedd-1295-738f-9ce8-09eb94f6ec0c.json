@@ -1,0 +1,186 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "719330D946039D3931CB52147BF75855",
+          "loaderId": "719330D946039D3931CB52147BF75855",
+          "documentURL": "https://planetsuzy.org/",
+          "request": {
+            "url": "https://planetsuzy.org/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"151\", \"Google Chrome\";v=\"151\", \"Not=A?Brand\";v=\"99\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Linux\""
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 16012180.445098,
+          "wallTime": 1785613587.137725,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Document",
+          "frameId": "0C0FD95FC9E915336ED204B20874BBED",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-08-01T19:46:27.135Z",
+      "frameStartedLoading": "2026-08-01T19:46:27.137Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [],
+    "countries": [],
+    "asns": [],
+    "domains": [
+      "planetsuzy.org"
+    ],
+    "servers": [],
+    "urls": [
+      "https://planetsuzy.org/"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": []
+  },
+  "meta": {
+    "processors": {}
+  },
+  "page": {
+    "domain": "planetsuzy.org",
+    "url": "https://planetsuzy.org/",
+    "domainAgeDays": 3334,
+    "apexDomainAgeDays": 3334,
+    "apexDomain": "planetsuzy.org"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "planetsuzy.org",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "initiators": []
+      }
+    ],
+    "ipStats": [],
+    "malicious": 0,
+    "protocolStats": [],
+    "regDomainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "planetsuzy.org",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [],
+    "tlsStats": [],
+    "totalLinks": 0,
+    "uniqCountries": 0
+  },
+  "submitter": {
+    "country": "US"
+  },
+  "task": {
+    "method": "api",
+    "source": "adfc8170",
+    "tags": [],
+    "time": "2026-08-01T19:46:57.135Z",
+    "url": "https://planetsuzy.org/",
+    "uuid": "019fbedd-1295-738f-9ce8-09eb94f6ec0c",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019fbedd-1295-738f-9ce8-09eb94f6ec0c/",
+    "screenshotURL": "https://urlscan.io/screenshots/019fbedd-1295-738f-9ce8-09eb94f6ec0c.png",
+    "domURL": "https://urlscan.io/dom/019fbedd-1295-738f-9ce8-09eb94f6ec0c/",
+    "domain": "planetsuzy.org",
+    "apexDomain": "planetsuzy.org"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": 14,
+      "malicious": true,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
