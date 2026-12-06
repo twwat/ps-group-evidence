@@ -1,6 +1,6 @@
 # Domains registered at Gransy
 
-**27 domains, one registrar.** Each row's registrar is taken from that domain's official registry (RDAP) record, fetched 2026-12-05.
+**27 domains, one registrar.** Each row's registrar is taken from that domain's official registry (RDAP) record, fetched 2026-12-05 and 2026-12-06.
 
 | Domain | Registrar | Registered | Proof |
 |---|---|---|---|
