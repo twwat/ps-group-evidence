@@ -1,0 +1,218 @@
+{
+  "handle" : "5.145.168.0 - 5.145.168.255",
+  "startAddress" : "5.145.168.0",
+  "endAddress" : "5.145.168.255",
+  "ipVersion" : "v4",
+  "name" : "COMVIVE-DS2",
+  "type" : "ASSIGNED PA",
+  "country" : "ES",
+  "parentHandle" : "5.145.168.0 - 5.145.175.255",
+  "cidr0_cidrs" : [ {
+    "v4prefix" : "5.145.168.0",
+    "length" : 24
+  } ],
+  "status" : [ "active" ],
+  "entities" : [ {
+    "handle" : "COMVIVE-MNT",
+    "vcardArray" : [ "vcard", [ [ "version", { }, "text", "4.0" ], [ "fn", { }, "text", "COMVIVE-MNT" ], [ "kind", { }, "text", "individual" ] ] ],
+    "roles" : [ "registrant" ],
+    "links" : [ {
+      "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+      "rel" : "self",
+      "href" : "https://rdap.db.ripe.net/entity/COMVIVE-MNT"
+    }, {
+      "value" : "http://www.ripe.net/data-tools/support/documentation/terms",
+      "rel" : "copyright",
+      "href" : "http://www.ripe.net/data-tools/support/documentation/terms"
+    } ],
+    "objectClassName" : "entity"
+  }, {
+    "handle" : "DS3842-RIPE",
+    "vcardArray" : [ "vcard", [ [ "version", { }, "text", "4.0" ], [ "fn", { }, "text", "Daniel Salamanca" ], [ "kind", { }, "text", "individual" ] ] ],
+    "roles" : [ "administrative", "technical" ],
+    "links" : [ {
+      "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+      "rel" : "self",
+      "href" : "https://rdap.db.ripe.net/entity/DS3842-RIPE"
+    }, {
+      "value" : "http://www.ripe.net/data-tools/support/documentation/terms",
+      "rel" : "copyright",
+      "href" : "http://www.ripe.net/data-tools/support/documentation/terms"
+    } ],
+    "objectClassName" : "entity"
+  }, {
+    "handle" : "AC24673-RIPE",
+    "vcardArray" : [ "vcard", [ [ "version", { }, "text", "4.0" ], [ "fn", { }, "text", "Abuse Comvive" ], [ "kind", { }, "text", "group" ], [ "email", {
+      "type" : "abuse"
+    }, "text", "abuse@comvive.com" ] ] ],
+    "roles" : [ "abuse" ],
+    "entities" : [ {
+      "handle" : "comvive-mnt",
+      "vcardArray" : [ "vcard", [ [ "version", { }, "text", "4.0" ], [ "fn", { }, "text", "COMVIVE-MNT" ], [ "kind", { }, "text", "individual" ] ] ],
+      "roles" : [ "registrant" ],
+      "links" : [ {
+        "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+        "rel" : "self",
+        "href" : "https://rdap.db.ripe.net/entity/comvive-mnt"
+      }, {
+        "value" : "http://www.ripe.net/data-tools/support/documentation/terms",
+        "rel" : "copyright",
+        "href" : "http://www.ripe.net/data-tools/support/documentation/terms"
+      } ],
+      "objectClassName" : "entity"
+    }, {
+      "handle" : "DS5630-RIPE",
+      "vcardArray" : [ "vcard", [ [ "version", { }, "text", "4.0" ], [ "fn", { }, "text", "Daniel Salamanca" ], [ "kind", { }, "text", "individual" ] ] ],
+      "roles" : [ "administrative" ],
+      "links" : [ {
+        "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+        "rel" : "self",
+        "href" : "https://rdap.db.ripe.net/entity/DS5630-RIPE"
+      }, {
+        "value" : "http://www.ripe.net/data-tools/support/documentation/terms",
+        "rel" : "copyright",
+        "href" : "http://www.ripe.net/data-tools/support/documentation/terms"
+      } ],
+      "objectClassName" : "entity"
+    } ],
+    "objectClassName" : "entity"
+  } ],
+  "remarks" : [ {
+    "description" : [ "Comvive Dedicated Server Net" ]
+  } ],
+  "links" : [ {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "geofeed",
+    "href" : "https://descargas.comvive.es/geoip/feed.csv",
+    "type" : "application/geofeed+csv"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "rdap-up",
+    "href" : "https://rdap.db.ripe.net/ips/rirSearch1/rdap-up/5.145.168.0%20-%205.145.168.255",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "rdap-up rdap-active",
+    "href" : "https://rdap.db.ripe.net/ips/rirSearch1/rdap-up/5.145.168.0%20-%205.145.168.255?status=active",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "rdap-down",
+    "href" : "https://rdap.db.ripe.net/ips/rirSearch1/rdap-down/5.145.168.0%20-%205.145.168.255",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "rdap-top",
+    "href" : "https://rdap.db.ripe.net/ips/rirSearch1/rdap-top/5.145.168.0%20-%205.145.168.255",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "rdap-top rdap-active",
+    "href" : "https://rdap.db.ripe.net/ips/rirSearch1/rdap-top/5.145.168.0%20-%205.145.168.255?status=active",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "rdap-bottom",
+    "href" : "https://rdap.db.ripe.net/ips/rirSearch1/rdap-bottom/5.145.168.0%20-%205.145.168.255",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "rel" : "self",
+    "href" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+    "type" : "application/rdap+json"
+  }, {
+    "value" : "http://www.ripe.net/data-tools/support/documentation/terms",
+    "rel" : "copyright",
+    "href" : "http://www.ripe.net/data-tools/support/documentation/terms"
+  } ],
+  "events" : [ {
+    "eventAction" : "registration",
+    "eventDate" : "2012-07-17T09:01:10Z"
+  }, {
+    "eventAction" : "last changed",
+    "eventDate" : "2024-08-16T14:05:47Z"
+  } ],
+  "rdapConformance" : [ "geofeed1", "rirSearch1", "ips", "cidr0", "rdap_level_0", "nro_rdap_profile_0", "redacted" ],
+  "notices" : [ {
+    "title" : "Filtered",
+    "description" : [ "This output has been filtered." ]
+  }, {
+    "title" : "Whois Inaccuracy Reporting",
+    "description" : [ "If you see inaccuracies in the results, please visit:" ],
+    "links" : [ {
+      "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+      "rel" : "inaccuracy-report",
+      "href" : "https://www.ripe.net/contact-form?topic=ripe_dbm&show_form=true",
+      "type" : "text/html"
+    } ]
+  }, {
+    "title" : "Source",
+    "description" : [ "Objects returned came from source", "RIPE" ]
+  }, {
+    "title" : "Terms and Conditions",
+    "description" : [ "This is the RIPE Database query service. The objects are in RDAP format." ],
+    "links" : [ {
+      "value" : "https://rdap.db.ripe.net/ip/5.145.168.0",
+      "rel" : "terms-of-service",
+      "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf",
+      "type" : "application/pdf"
+    } ]
+  } ],
+  "port43" : "whois.ripe.net",
+  "objectClassName" : "ip network",
+  "redacted" : [ {
+    "name" : {
+      "description" : "Personal e-mail information"
+    },
+    "reason" : {
+      "description" : "Personal data"
+    },
+    "prePath" : "$.entities[?(@.handle=='DS3842-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+    "method" : "removal"
+  }, {
+    "name" : {
+      "description" : "Personal phone information"
+    },
+    "reason" : {
+      "description" : "Personal data"
+    },
+    "prePath" : "$.entities[?(@.handle=='DS3842-RIPE')].vcardArray[1][?(@[0]=='phone')]",
+    "method" : "removal"
+  }, {
+    "name" : {
+      "description" : "Personal fax-no information"
+    },
+    "reason" : {
+      "description" : "Personal data"
+    },
+    "prePath" : "$.entities[?(@.handle=='DS3842-RIPE')].vcardArray[1][?(@[0]=='fax-no')]",
+    "method" : "removal"
+  }, {
+    "name" : {
+      "description" : "Personal address information"
+    },
+    "reason" : {
+      "description" : "Personal data"
+    },
+    "prePath" : "$.entities[?(@.handle=='DS3842-RIPE')].vcardArray[1][?(@[0]=='address')]",
+    "method" : "removal"
+  }, {
+    "name" : {
+      "description" : "Personal e-mail information"
+    },
+    "reason" : {
+      "description" : "Personal data"
+    },
+    "prePath" : "$.entities[?(@.handle=='AC24673-RIPE')].vcardArray[1][?(@[0]=='e-mail')]",
+    "method" : "removal"
+  }, {
+    "name" : {
+      "description" : "Personal address information"
+    },
+    "reason" : {
+      "description" : "Personal data"
+    },
+    "prePath" : "$.entities[?(@.handle=='AC24673-RIPE')].vcardArray[1][?(@[0]=='address')]",
+    "method" : "removal"
+  } ]
+}
