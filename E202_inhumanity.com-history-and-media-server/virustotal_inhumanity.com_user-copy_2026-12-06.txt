@@ -1,0 +1,8 @@
+inhumanity.com - VirusTotal relations page, Passive DNS Replication (the end of the list, as pasted by the user)
+Date resolved | Detections | Resolver | IP
+(date not in the copy) | | VirusTotal | 104.18.33.15
+2015-07-08 | 0/92 | VirusTotal | 104.18.32.15
+2015-03-31 | 0/92 | VirusTotal | 50.112.111.110
+2014-06-03 | 0/92 | VirusTotal | 74.82.53.20
+2013-09-04 | 0/92 | VirusTotal | 64.62.202.121
+2013-04-18 | 0/92 | VirusTotal | 64.62.202.105
