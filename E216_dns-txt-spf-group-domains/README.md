@@ -61,3 +61,12 @@
 - [rdap\_185.82.212.49\_2026-12-06T193937Z.json](rdap_185.82.212.49_2026-12-06T193937Z.json)
 - [rdap\_192.178.47.0\_2026-12-06T193937Z.json](rdap_192.178.47.0_2026-12-06T193937Z.json)
 - [rdap\_192.179.92.0\_2026-12-06T193937Z.json](rdap_192.179.92.0_2026-12-06T193937Z.json)
+
+## What it shows
+
+- **L489** (2026-12-06): securest.biz's SPF record allows mail from 185.82.212.49, an address in GRANSY-SERVERS (185.82.212.0 to .255, CZ), the registrar's own server range; yuvutu.com's record has the same shape (Google plus one address of its own: 185.107.82.205)
+  - Where: Answer, securest.biz TXT
+  - Quote: `v=spf1 include:_spf.google.com ip4:185.82.212.49 ~all`
+- **L490** (2026-12-06): The three leads share no mail setup with the group: inhumanity.com's SPF uses Namecheap's Private Email (spf.privateemail.com), alrincon.com's lists COMVIVE ranges (Spain), daftporn.com has no SPF record
+  - Where: Answer, inhumanity.com TXT
+  - Quote: `v=spf1 include:spf.privateemail.com ~all`
