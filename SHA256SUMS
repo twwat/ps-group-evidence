@@ -1,4 +1,4 @@
-072218dbdfed2da07c04e3d40452228c95efd6b2fbddc3758f1cf21507cbb1d3 *./E001_nltimes-2026-05-08/nltimes_2026-05-08.html_2026-12-01T014828Z.json
+072218dbdfed2da07c04e3d40452228c95efd6b2fbddc3758f1cf21507cbb1d3 *./E001_nltimes-2026-05-08/nltimes_2026-05-08_2026-12-01T014828Z.html
 0aa5f4922bc39bc79f4607853dc874c87186f24f446417c1f535be40506074ff *./E002_rdap-motherless.com/rdap_motherless.com_2026-12-01T114710Z.json
 006eeb385451cdc9f0c7098c0c346fffa4bf152f3390665c09d7e8ac708305ff *./E003_crtsh-motherless.xxx/crtsh_motherless.xxx_2026-12-01T020529Z.json
 529eac0065a748598c1b3765d9e36aeb301a91565253ffca809d10ebff020823 *./E004_wayback-cdx-motherless.xxx/cdx_motherless.xxx_2026-12-01T020532Z.json
@@ -13,7 +13,7 @@ a554b707126034f63725cd085a2e174457c0037d3936ded228f4ecfdc6d2456d *./E005_wayback
 5ead9d7ca7f601dd247fc4817cb164672267da59a88edb36ee1de279389763c3 *./E005_wayback-cdx-10-sites-0715-0820/cdx_vintage-erotica-forum.com_0715-0820_2026-12-01T020707Z.json
 0ef05cf8415eb00c8da2ab2e38bbcfa9c2368879d3ae71767efee87e5ee109e8 *./E005_wayback-cdx-10-sites-0715-0820/cdx_yuvutu.com_0715-0820_2026-12-01T020730Z.json
 8aa5e0c53a798aa99dc93b0d912555306a1eeb7c0a3bd5444ebb838960d7d765 *./E006_pdns-motherless.xxx/pdns_motherless.xxx_2026-12-01.json
-bdd3dc0a29102bfc330d078d39f46ce9bd38f577737405badd44532da3312f0c *./E007_om.nl-raid-announcement/om.nl_2026-07-21_motherless.html_2026-12-01T014820Z.json
+bdd3dc0a29102bfc330d078d39f46ce9bd38f577737405badd44532da3312f0c *./E007_om.nl-raid-announcement/om.nl_2026-07-21_motherless_2026-12-01T014820Z.html
 5c22e7640c279a26a869c19247141b34c1ab548c875969e53d12a70a493fec0a *./E008_urlscan-019f852e/019f852e-f211-704b-bcbb-fb624ea34e16.json
 3260b6c4298ee0916e998f9793a1dac8b7f4a7085402f50852e8114558a09adf *./E009_urlscan-019f8823/019f8823-a9d3-7479-ba02-d3dcff19900b.json
 b7f065c9586dd56b18eee86c479a164b38a839307d5798926090b367bd5dc193 *./E010_urlscan-019f88f6/019f88f6-2895-7690-9cbb-0f2137aa6df3.json
@@ -77,7 +77,7 @@ f12d7a5c2c39aeac1664053a8e11191cfd1f4a7d20cce07f6a235f56eec9493e *./E028_dns-gro
 4ffc764f66c230e25c4a36d9656d4a0a5d2b0a0f14c5839b6ca8a5d34056337e *./E031_urlscan-imgbox.com-019ad7f4/019ad7f4-b153-775c-90df-5aa8a9246238.json
 354d96b0a109b93b744d1ec99a5ed7937c05caa64a5f7eb391451ebb88c2323f *./E032_urlscan-sendvid.com-019ad86a/019ad86a-52f1-736d-9c6c-ca66179a1d6a.json
 cd3e88b088a0b53f7bd485d756376381436ea51ef8ef6923131ec755354717b9 *./E033_urlscan-www.imagevenue.com-019ad9e8/019ad9e8-50c0-727d-9a24-9f3d5fa500fb.json
-c3d17510781dd8675a8da4c82db4302518e2ee2822d86a4ff7c0adf6cb770a99 *./E034_texas-ag-release-motherless-domain-lock/texasag_release.html_2026-12-01T014830Z.json
+c3d17510781dd8675a8da4c82db4302518e2ee2822d86a4ff7c0adf6cb770a99 *./E034_texas-ag-release-motherless-domain-lock/texasag_release_2026-12-01T014830Z.html
 9c94bd8e71a2bc3eb45f9fc04f4d98f4410623b29d535698ffd49c77cdaf1736 *./E035_texas-court-order-motherless/State of Texas vs Kick Online Entertainmkent DBA motherless.com - dldGGGaOoKrA.pdf
 c9a9d11dd6a242ea51b63e89c79cb1a8b951f107373cd3e5838a667ab3d234e0 *./E036_urlscan-www.fritchy.com-019ae756/019ae756-0536-7297-95b1-bd58befe6885.json
 ab981ad28b019f35eb9c530831618ad2bb53245df92ad2e75db01edb5a7102f3 *./E037_urlscan-vintage-erotica-forum.com-01a1f433/01a1f433-7333-71da-a6f7-ea6600666ea4.json
@@ -542,7 +542,7 @@ d016e28237d22d0a616c4733b13719e545ee78efc3b7f851e032b582d1dfc3f6 *./E152_motherl
 caa5c71db6565ba9c3cb2e4117044aae8c58b3c42beaf6ddda1e7e366b0be9e4 *./E153_wikipedia-motherless-website/wikipedia_Motherless_(website)_raw_2026-12-04T013310Z.wiki
 549c5b3ff071a22e2e71cb2c58ded9f4df3c619f188026aac9a5510be2d08134 *./E154_dulotech-lookups/arin_rdap_entities_dulotech.json
 452f0f4d7bb24b16b8d712beb58a88e4d9c29f817340e14ea23c5a84ffaeac31 *./E154_dulotech-lookups/arin_rdap_entities_motherless.json
-c45207b2601e1be4afe53f6feec258fca4e40fd5ffe9d4afe47b3b1fd650ed8b *./E154_dulotech-lookups/arin_whois_org_dulotech.json
+c45207b2601e1be4afe53f6feec258fca4e40fd5ffe9d4afe47b3b1fd650ed8b *./E154_dulotech-lookups/arin_whois_org_dulotech.html
 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570 *./E154_dulotech-lookups/crtsh_dulotech.json
 b620c5c2b9fd7f2225d7ca6eae33b7ae507c16f8765f601d792b4d44332069cc *./E154_dulotech-lookups/doh_dulotech.com_A.json
 2021fa446558020c5f3c476a40a37c4ae7256252905daf4b945ea9ece79632a5 *./E154_dulotech-lookups/doh_dulotech.com_MX.json

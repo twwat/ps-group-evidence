@@ -1,0 +1,40 @@
+# E045 ripe-customer-319-all-blocks
+
+[Back to the index](../README.md)
+
+- Date of the content: 2026-12-01 01:39:26Z
+- Online: [https://apps.db.ripe.net/db-web-ui/fulltextsearch?searchtext=%22Customer%20319%22](https://apps.db.ripe.net/db-web-ui/fulltextsearch?searchtext=%22Customer%20319%22)
+
+## Files
+
+- [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml)
+
+## What it shows
+
+- **L140** (2026-12-01 01:39:26Z): RIPE full-text search for 'Customer 319' returns 72 address blocks (1,651 addresses), all maintained by NFOrce (MNT-NFORCE)
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "numFound="72""
+- **L141** (2026-12-01 01:39:26Z): RIPE: block 185.107.58.0-31 (the nine forums' NFOrce addresses 185.107.58.1-2) is registered to NFOrce as 'Customer 319'
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "\<str name="inetnum"\>185.107.58.0 - 185.107.58.31\</str\>\<str name="netname"\>NFORCE\_ENTERTAINMENT\</str\>\<str name="descr"\>Customer 319\</str\>"
+- **L142** (2026-12-01 01:39:26Z): RIPE: block 185.107.81.232-239 (motherless.com's 185.107.81.233, where motherless.xxx also ran before the raid) is registered to NFOrce as 'Customer 319'
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "\<str name="inetnum"\>185.107.81.232 - 185.107.81.239\</str\>\<str name="netname"\>NFORCE\_ENTERTAINMENT\</str\>\<str name="descr"\>Customer 319\</str\>"
+- **L143** (2026-12-01 01:39:26Z): RIPE: block 185.107.68.32-63 (adsmediabox's pre-raid address 185.107.68.57) is registered to NFOrce as 'Customer 319'
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "\<str name="inetnum"\>185.107.68.32 - 185.107.68.63\</str\>\<str name="netname"\>NFORCE\_ENTERTAINMENT\</str\>\<str name="descr"\>Customer 319\</str\>"
+- **L144** (2026-12-01 01:39:26Z): RIPE: block 46.166.189.32-39 (motherless.com's 2015 addresses) is registered as 'Customer 319 / Securest LTD'
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "\<str name="inetnum"\>46.166.189.32 - 46.166.189.39\</str\>\<str name="netname"\>SECUREST\_LTD\</str\>\<str name="descr"\>Customer 319 / Securest LTD\</str\>"
+- **L145** (2026-12-01 01:39:26Z): RIPE: block 109.201.152.96-127 (planetsuzy's 2015 address) is registered as 'Customer 319 / Securest LTD'
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "\<str name="inetnum"\>109.201.152.96 - 109.201.152.127\</str\>\<str name="netname"\>SECUREST\_LTD\</str\>\<str name="descr"\>Customer 319 / Securest LTD\</str\>"
+- **L279** (2026-12-01): 46.166.189.8 - 46.166.189.11 is one of Customer 319's blocks (NFOrce)
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "46.166.189.8 - 46.166.189.11"
+- **L291** (2026-12-01): 46.166.188.32 - 46.166.188.47 is one of Customer 319's blocks (NFOrce)
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result
+  - Quote: "46.166.188.32 - 46.166.188.47"
+- **L292** (2012-12-14): Creation dates of Customer 319's blocks used by the group (RIPE): 109.201.152.96/27 (forums 2013-2019) 2012-12-14; 46.166.189.32/29 2015-07-02; 46.166.188.32/28 (adsmediabox 2019-2021) 2015-09-07; 46.166.136.0/28 (forums 2019-2023) 2018-10-09; 185.107.81.232/29 (motherless.com) 2019-01-23; 46.166.189.8/30 (image servers 2019-2021) 2019-10-14, the day before adsmediabox.com was registered; 185.107.68.32/27 (adsmediabox 2021-2026) 2020-12-01
+  - Where: [ripe\_fulltext\_customer319\_2026-12-01T013926Z.xml](ripe_fulltext_customer319_2026-12-01T013926Z.xml), RIPE full-text result, created fields
+  - Quote: "46.166.189.32 - 46.166.189.39"

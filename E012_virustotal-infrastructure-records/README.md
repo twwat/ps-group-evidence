@@ -1,0 +1,108 @@
+# E012 virustotal-infrastructure-records
+
+[Back to the index](../README.md)
+
+- Online: [https://www.virustotal.com/](https://www.virustotal.com/)
+
+## Files
+
+- [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv)
+
+## What it shows
+
+- **L001** **lead** (from a compiled table, not an original record) (2026-07-24 18:45:20Z): VirusTotal-derived table row: date\_utc 2026-07-24T18:45:20Z, type cert\_not\_before, domain kaotic.com, ip 88.80.24.244, value EC
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), infrastructure-records\_virustotal.csv line 164
+  - Quote: "2026-07-24T18:45:20Z,cert\_not\_before,virustotal,kaotic.com,88.80.24.244,cert,EC"
+- **L002** **lead** (from a compiled table, not an original record) (2026-07-24 19:12:28Z): VirusTotal-derived table row: date\_utc 2026-07-24T19:12:28Z, type cert\_not\_before, domain crazyshit.com, ip 88.80.24.245, value EC
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), infrastructure-records\_virustotal.csv line 165
+  - Quote: "2026-07-24T19:12:28Z,cert\_not\_before,virustotal,crazyshit.com,88.80.24.245,cert,EC"
+- **L096** **lead** (from a compiled table, not an original record) (2026-07-25): VirusTotal (compiled table): imagebam.com first observed on PRQ 88.80.24.248 on 2026-07-25
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-25 imagebam.com
+  - Quote: "2026-07-25,first\_observed,virustotal,imagebam.com,88.80.24.248,A,"
+- **L097** **lead** (from a compiled table, not an original record) (2026-07-25): VirusTotal (compiled table): imgbox.com first observed on PRQ 88.80.24.248 on 2026-07-25
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-25 imgbox.com
+  - Quote: "2026-07-25,first\_observed,virustotal,imgbox.com,88.80.24.248,A,"
+- **L098** **lead** (from a compiled table, not an original record) (2026-07-25): VirusTotal (compiled table): motherless.xxx first observed on PRQ 88.80.24.250 on 2026-07-25
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-25 motherless.xxx
+  - Quote: "2026-07-25,first\_observed,virustotal,motherless.xxx,88.80.24.250,A,"
+- **L099** **lead** (from a compiled table, not an original record) (2026-07-25): VirusTotal (compiled table): planetsuzy.org first observed on PRQ 88.80.24.246 on 2026-07-25
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-25 planetsuzy.org
+  - Quote: "2026-07-25,first\_observed,virustotal,planetsuzy.org,88.80.24.246,A,"
+- **L100** **lead** (from a compiled table, not an original record) (2026-07-25): VirusTotal (compiled table): sendvid.com first observed on PRQ 88.80.24.247 on 2026-07-25
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-25 sendvid.com
+  - Quote: "2026-07-25,first\_observed,virustotal,sendvid.com,88.80.24.247,A,"
+- **L101** **lead** (from a compiled table, not an original record) (2026-07-25): VirusTotal (compiled table): www.imagevenue.com first observed on PRQ 88.80.24.248 on 2026-07-25
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-25 www.imagevenue.com
+  - Quote: "2026-07-25,first\_observed,virustotal,www.imagevenue.com,88.80.24.248,A,www seen two days before apex"
+- **L102** **lead** (from a compiled table, not an original record) (2026-07-26): VirusTotal (compiled table): topboard.org first observed on PRQ 88.80.24.246 on 2026-07-26
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-26 topboard.org
+  - Quote: "2026-07-26,first\_observed,virustotal,topboard.org,88.80.24.246,A,"
+- **L103** **lead** (from a compiled table, not an original record) (2026-07-26): VirusTotal (compiled table): vintage-erotica-forum.com first observed on PRQ 88.80.24.246 on 2026-07-26
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-26 vintage-erotica-forum.com
+  - Quote: "2026-07-26,first\_observed,virustotal,vintage-erotica-forum.com,88.80.24.246,A,"
+- **L104** **lead** (from a compiled table, not an original record) (2026-07-27): VirusTotal (compiled table): collectionofbestporn.com first observed on PRQ 88.80.24.247 on 2026-07-27
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-27 collectionofbestporn.com
+  - Quote: "2026-07-27,first\_observed,virustotal,collectionofbestporn.com,88.80.24.247,A,"
+- **L105** **lead** (from a compiled table, not an original record) (2026-07-27): VirusTotal (compiled table): fritchy.com first observed on PRQ 88.80.24.246 on 2026-07-27
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-27 fritchy.com
+  - Quote: "2026-07-27,first\_observed,virustotal,fritchy.com,88.80.24.246,A,"
+- **L106** **lead** (from a compiled table, not an original record) (2026-07-27): VirusTotal (compiled table): imagevenue.com first observed on PRQ 88.80.24.248 on 2026-07-27
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-27 imagevenue.com
+  - Quote: "2026-07-27,first\_observed,virustotal,imagevenue.com,88.80.24.248,A,"
+- **L107** **lead** (from a compiled table, not an original record) (2026-07-27): VirusTotal (compiled table): nudecelebforum.com first observed on PRQ 88.80.24.246 on 2026-07-27
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-27 nudecelebforum.com
+  - Quote: "2026-07-27,first\_observed,virustotal,nudecelebforum.com,88.80.24.246,A,"
+- **L108** **lead** (from a compiled table, not an original record) (2026-07-27): VirusTotal (compiled table): vamateur.com first observed on PRQ 88.80.24.246 on 2026-07-27
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-27 vamateur.com
+  - Quote: "2026-07-27,first\_observed,virustotal,vamateur.com,88.80.24.246,A,"
+- **L109** **lead** (from a compiled table, not an original record) (2026-07-27): VirusTotal (compiled table): yuvutu.com first observed on PRQ 88.80.24.247 on 2026-07-27
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-27 yuvutu.com
+  - Quote: "2026-07-27,first\_observed,virustotal,yuvutu.com,88.80.24.247,A,"
+- **L110** **lead** (from a compiled table, not an original record) (2026-07-28): VirusTotal (compiled table): doolls.org first observed on PRQ 88.80.24.246 on 2026-07-28
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-28 doolls.org
+  - Quote: "2026-07-28,first\_observed,virustotal,doolls.org,88.80.24.246,A,"
+- **L111** **lead** (from a compiled table, not an original record) (2026-07-28): VirusTotal (compiled table): gayheaven.org first observed on PRQ 88.80.24.246 on 2026-07-28
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-07-28 gayheaven.org
+  - Quote: "2026-07-28,first\_observed,virustotal,gayheaven.org,88.80.24.246,A,"
+- **L112** **lead** (from a compiled table, not an original record) (2026-08-05): VirusTotal (compiled table): babeforums.org first observed on PRQ 88.80.24.246 on 2026-08-05
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-08-05 babeforums.org
+  - Quote: "2026-08-05,first\_observed,virustotal,babeforums.org,88.80.24.246,A,"
+- **L113** **lead** (from a compiled table, not an original record) (2026-08-08): VirusTotal (compiled table): adsmediabox.com first observed on PRQ 88.80.24.249 on 2026-08-08
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-08-08 adsmediabox.com
+  - Quote: "2026-08-08,first\_observed,virustotal,adsmediabox.com,88.80.24.249,A,"
+- **L114** **lead** (from a compiled table, not an original record) (2026-09-23): VirusTotal (compiled table): loonervideo.com first observed on PRQ 88.80.24.246 on 2026-09-23
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2026-09-23 loonervideo.com
+  - Quote: "2026-09-23,first\_observed,virustotal,loonervideo.com,88.80.24.246,A,"
+- **L157** **lead** (from a compiled table, not an original record) (2021-12-31 01:35:05Z): VirusTotal (compiled table): script file jrt-fr.php contains adsmediabox.com, scanned 2021-12-31T01:35:05Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2021-12-31T01:35:05Z jrt-fr.php
+  - Quote: "2021-12-31T01:35:05Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-fr.php (JavaScript; body contains adsmediabox.com)"
+- **L158** **lead** (from a compiled table, not an original record) (2021-12-31 01:41:20Z): VirusTotal (compiled table): script file jrt-va.php contains adsmediabox.com, scanned 2021-12-31T01:41:20Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2021-12-31T01:41:20Z jrt-va.php
+  - Quote: "2021-12-31T01:41:20Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-va.php (JavaScript; body contains adsmediabox.com)"
+- **L159** **lead** (from a compiled table, not an original record) (2021-12-31 05:13:21Z): VirusTotal (compiled table): script file jrt-box.php contains adsmediabox.com, scanned 2021-12-31T05:13:21Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2021-12-31T05:13:21Z jrt-box.php
+  - Quote: "2021-12-31T05:13:21Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-box.php (JavaScript; body contains adsmediabox.com)"
+- **L160** **lead** (from a compiled table, not an original record) (2021-12-31 08:32:53Z): VirusTotal (compiled table): script file jrt-yuvu.php contains adsmediabox.com, scanned 2021-12-31T08:32:53Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2021-12-31T08:32:53Z jrt-yuvu.php
+  - Quote: "2021-12-31T08:32:53Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-yuvu.php (JavaScript; body contains adsmediabox.com)"
+- **L161** **lead** (from a compiled table, not an original record) (2022-07-21 22:45:03Z): VirusTotal (compiled table): script file jrt-ve.php contains adsmediabox.com, scanned 2022-07-21T22:45:03Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2022-07-21T22:45:03Z jrt-ve.php
+  - Quote: "2022-07-21T22:45:03Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-ve.php (JavaScript; body contains adsmediabox.com)"
+- **L162** **lead** (from a compiled table, not an original record) (2022-08-01 21:41:02Z): VirusTotal (compiled table): script file jrt-sz.php contains adsmediabox.com, scanned 2022-08-01T21:41:02Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2022-08-01T21:41:02Z jrt-sz.php
+  - Quote: "2022-08-01T21:41:02Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-sz.php (JavaScript; body contains adsmediabox.com)"
+- **L163** **lead** (from a compiled table, not an original record) (2022-08-01 21:42:04Z): VirusTotal (compiled table): script file jrt-nb.php contains adsmediabox.com, scanned 2022-08-01T21:42:04Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2022-08-01T21:42:04Z jrt-nb.php
+  - Quote: "2022-08-01T21:42:04Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-nb.php (JavaScript; body contains adsmediabox.com)"
+- **L164** **lead** (from a compiled table, not an original record) (2022-08-09 08:57:04Z): VirusTotal (compiled table): script file jrt-bam.php contains adsmediabox.com, scanned 2022-08-09T08:57:04Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2022-08-09T08:57:04Z jrt-bam.php
+  - Quote: "2022-08-09T08:57:04Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-bam.php (JavaScript; body contains adsmediabox.com)"
+- **L165** **lead** (from a compiled table, not an original record) (2023-08-28 09:08:57Z): VirusTotal (compiled table): script file jrt-ve.php contains adsmediabox.com, scanned 2023-08-28T09:08:57Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2023-08-28T09:08:57Z jrt-ve.php
+  - Quote: "2023-08-28T09:08:57Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-ve.php (JavaScript; body contains adsmediabox.com)"
+- **L166** **lead** (from a compiled table, not an original record) (2023-09-01 17:33:13Z): VirusTotal (compiled table): script file jrt-sz.php contains adsmediabox.com, scanned 2023-09-01T17:33:13Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2023-09-01T17:33:13Z jrt-sz.php
+  - Quote: "2023-09-01T17:33:13Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-sz.php (JavaScript; body contains adsmediabox.com)"
+- **L167** **lead** (from a compiled table, not an original record) (2023-09-05 02:36:10Z): VirusTotal (compiled table): script file jrt-bam.php contains adsmediabox.com, scanned 2023-09-05T02:36:10Z
+  - Where: [infrastructure-records\_virustotal.csv](infrastructure-records_virustotal.csv), row 2023-09-05T02:36:10Z jrt-bam.php
+  - Quote: "2023-09-05T02:36:10Z,file\_scanned,virustotal,adsmediabox.com,,file\_referring,jrt-bam.php (JavaScript; body contains adsmediabox.com)"
