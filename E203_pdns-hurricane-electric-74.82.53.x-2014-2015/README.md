@@ -23,3 +23,15 @@
 - [mnemonic\_ip\_74.82.53.7\_2026-12-06T181327Z.json](mnemonic_ip_74.82.53.7_2026-12-06T181327Z.json)
 - [mnemonic\_ip\_74.82.53.8\_2026-12-06T181328Z.json](mnemonic_ip_74.82.53.8_2026-12-06T181328Z.json)
 - [mnemonic\_ip\_74.82.53.98\_2026-12-06T181626Z.json](mnemonic_ip_74.82.53.98_2026-12-06T181626Z.json)
+
+## What it shows
+
+- **L476** (2014-03-13): www.viralporn.com was on 74.82.53.228, kaotic.com's own address, from 2014-03-13 to 2015-03-17 (passive DNS); kaotic.com was there 2014-03-03 to 2015-03-13. Only kaotic.com, www.kaotic.com, www.viralporn.com and stiffnetwork.com were ever seen on that address
+  - Where: mnemonic\_ip\_74.82.53.228 record
+  - Quote: `"query":"www.viralporn.com","answer":"74.82.53.228"`
+- **L477** (2015-02-03): stiffnetwork.com was on 74.82.53.228, kaotic.com's own address, from 2015-02-03 to 2015-03-12 (passive DNS); kaotic.com was there 2014-03-03 to 2015-03-13. Only kaotic.com, www.kaotic.com, www.viralporn.com and stiffnetwork.com were ever seen on that address
+  - Where: mnemonic\_ip\_74.82.53.228 record
+  - Quote: `"query":"stiffnetwork.com","answer":"74.82.53.228"`
+- **L478** (2015-03-31): 74.82.53.x was shared hosting with many unrelated sites (games, adult, other), and most were last seen between March and April 2015, so the block as a whole emptied then: 'same block' and 'left at the same time' do not by themselves tie kaotic.com to inhumanity.com
+  - Where: mnemonic\_ip\_74.82.53.4 record (one of 15 names on that address)
+  - Quote: `"query":"playpink.com","answer":"74.82.53.4"`
