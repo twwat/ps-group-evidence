@@ -1,22 +1,26 @@
-# Registered at Gransy, s.r.o.
+# Domains registered at Gransy
 
-- [adsmediabox.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_adsmediabox.com_2026-12-05T213143Z.json)
-- [babeforums.org](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_babeforums.org_2026-12-05T213126Z.json)
-- [collectionofbestporn.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_collectionofbestporn.com_2026-12-05T213126Z.json)
-- [crazyshit.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_crazyshit.com_2026-12-05T213126Z.json)
-- [doolls.org](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_doolls.org_2026-12-05T213126Z.json)
-- [fritchy.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_fritchy.com_2026-12-05T213126Z.json)
-- [gayheaven.org](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_gayheaven.org_2026-12-05T213126Z.json)
-- [imagebam.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_imagebam.com_2026-12-05T213143Z.json)
-- [imagevenue.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_imagevenue.com_2026-12-05T213143Z.json)
-- [imgbox.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_imgbox.com_2026-12-05T213143Z.json)
-- [motherless.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_motherless.com_2026-12-05T213143Z.json)
-- [motherless.xxx](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_motherless.xxx_2026-12-05T213143Z.json)
-- [nudecelebforum.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_nudecelebforum.com_2026-12-05T213126Z.json)
-- [planetsuzy.org](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_planetsuzy.org_2026-12-05T213126Z.json)
-- [securest.org](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_securest.org_2026-12-05T213143Z.json)
-- [sendvid.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_sendvid.com_2026-12-05T213143Z.json)
-- [topboard.org](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_topboard.org_2026-12-05T213126Z.json)
-- [vamateur.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_vamateur.com_2026-12-05T213126Z.json)
-- [vintage-erotica-forum.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_vintage-erotica-forum.com_2026-12-05T213126Z.json)
-- [yuvutu.com](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_yuvutu.com_2026-12-05T213126Z.json)
+**20 domains, one registrar.** Each row's registrar is taken from that domain's official registry (RDAP) record, fetched 2026-12-05.
+
+| Domain | Registrar | Registered | Proof |
+|---|---|---|---|
+| adsmediabox.com | **Gransy, s.r.o.** | 2019-10-15 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_adsmediabox.com_2026-12-05T213143Z.json) · [live](https://rdap.verisign.com/com/v1/domain/adsmediabox.com) |
+| babeforums.org | **Gransy, s.r.o.** | 2006-11-19 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_babeforums.org_2026-12-05T213126Z.json) · [live](https://rdap.publicinterestregistry.org/rdap/domain/babeforums.org) |
+| collectionofbestporn.com | **Gransy, s.r.o.** | 2013-03-07 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_collectionofbestporn.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/collectionofbestporn.com) |
+| crazyshit.com | **Gransy, s.r.o.** | 1999-02-20 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_crazyshit.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/crazyshit.com) |
+| doolls.org | **Gransy, s.r.o.** | 2011-05-05 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_doolls.org_2026-12-05T213126Z.json) · [live](https://rdap.publicinterestregistry.org/rdap/domain/doolls.org) |
+| fritchy.com | **Gransy, s.r.o.** | 2005-03-15 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_fritchy.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/fritchy.com) |
+| gayheaven.org | **Gransy, s.r.o.** | 2009-04-22 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_gayheaven.org_2026-12-05T213126Z.json) · [live](https://rdap.publicinterestregistry.org/rdap/domain/gayheaven.org) |
+| imagebam.com | **Gransy, s.r.o.** | 2006-09-22 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_imagebam.com_2026-12-05T213143Z.json) · [live](https://rdap.verisign.com/com/v1/domain/imagebam.com) |
+| imagevenue.com | **Gransy, s.r.o.** | 2004-08-11 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_imagevenue.com_2026-12-05T213143Z.json) · [live](https://rdap.verisign.com/com/v1/domain/imagevenue.com) |
+| imgbox.com | **Gransy, s.r.o.** | 2009-02-09 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_imgbox.com_2026-12-05T213143Z.json) · [live](https://rdap.verisign.com/com/v1/domain/imgbox.com) |
+| motherless.com | **Gransy, s.r.o.** | 2005-11-19 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_motherless.com_2026-12-05T213143Z.json) · [live](https://rdap.verisign.com/com/v1/domain/motherless.com) |
+| motherless.xxx | **Gransy, s.r.o.** | 2016-03-22 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_motherless.xxx_2026-12-05T213143Z.json) · [live](https://rdap.nic.xxx/domain/motherless.xxx) |
+| nudecelebforum.com | **Gransy, s.r.o.** | 2006-06-02 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_nudecelebforum.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/nudecelebforum.com) |
+| planetsuzy.org | **Gransy, s.r.o.** | 2006-04-08 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_planetsuzy.org_2026-12-05T213126Z.json) · [live](https://rdap.publicinterestregistry.org/rdap/domain/planetsuzy.org) |
+| securest.org | **Gransy, s.r.o.** | 2006-03-13 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_securest.org_2026-12-05T213143Z.json) · [live](https://rdap.publicinterestregistry.org/rdap/domain/securest.org) |
+| sendvid.com | **Gransy, s.r.o.** | 2009-07-04 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_sendvid.com_2026-12-05T213143Z.json) · [live](https://rdap.verisign.com/com/v1/domain/sendvid.com) |
+| topboard.org | **Gransy, s.r.o.** | 2010-04-29 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_topboard.org_2026-12-05T213126Z.json) · [live](https://rdap.publicinterestregistry.org/rdap/domain/topboard.org) |
+| vamateur.com | **Gransy, s.r.o.** | 2006-10-07 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_vamateur.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/vamateur.com) |
+| vintage-erotica-forum.com | **Gransy, s.r.o.** | 2005-05-25 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_vintage-erotica-forum.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/vintage-erotica-forum.com) |
+| yuvutu.com | **Gransy, s.r.o.** | 2006-05-25 | [stored](https://github.com/twwat/ps-group-evidence/blob/main/E200_rdap-registrars-of-table-1-domains-2026-12-05/rdap_yuvutu.com_2026-12-05T213126Z.json) · [live](https://rdap.verisign.com/com/v1/domain/yuvutu.com) |
