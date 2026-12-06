@@ -1,0 +1,2141 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "documentURL": "https://motherless.com/",
+          "request": {
+            "url": "https://motherless.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 9122729.314394,
+          "wallTime": 1778731457.428929,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://motherless.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "https://motherless.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "33ED79710C768A7EE9FAC42287BF2CB1",
+            "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+            "documentURL": "http://motherless.com/",
+            "request": {
+              "url": "http://motherless.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 9122729.313637,
+            "wallTime": 1778731457.42817,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "33ED79710C768A7EE9FAC42287BF2CB1",
+            "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+            "documentURL": "https://motherless.com/",
+            "request": {
+              "url": "https://motherless.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 9122729.314394,
+            "wallTime": 1778731457.428929,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://motherless.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://motherless.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 7094,
+          "dataLength": 6993,
+          "requestId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "type": "Document",
+          "response": {
+            "url": "https://motherless.com/",
+            "status": 503,
+            "statusText": "",
+            "headers": {
+              "content-length": "6993",
+              "content-type": "text/html",
+              "date": "Thu, 14 May 2026 04:04:17 GMT",
+              "etag": "\"6a0451e4-1b51\"",
+              "retry-after": "3600",
+              "server": "nginx"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "185.107.81.233",
+            "remotePort": 443,
+            "encodedDataLength": 92,
+            "timing": {
+              "requestTime": 9122729.314702,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.125,
+              "dnsEnd": 8.352,
+              "connectStart": 8.407,
+              "connectEnd": 80.123,
+              "sslStart": 22.251,
+              "sslEnd": 80.114,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 80.209,
+              "sendEnd": 80.29,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 122.597,
+              "receiveHeadersEnd": 122.967
+            },
+            "responseTime": 1778731457551.835,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.2",
+              "keyExchange": "ECDHE_RSA",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.motherless.com",
+              "sanList": [
+                "*.motherless.com",
+                "motherless.com"
+              ],
+              "issuer": "GoGetSSL RSA DV CA",
+              "validFrom": 1777507200,
+              "validTo": 1794700799,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1777545363647,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100D1EFFF1DFD0B694835205F26EFC46B985058F430228B1B8C0CDCFA70938FA842022100E959862C162D03FCBE09DD1F2125DB55E6EFFA9919AC89E1E99D4BE34D87B6B2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1777545363715,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100ABCB4BAB2CD21B84AACBE9BE21E9CD22A21D04D3D2C675BFE3E0236602715927022100E5D3A2848D9BD24B213A411FD501A2322D4642E4024B67A8E4D9E284040F56F7"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1777545364150,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304602210087A34D23CC37A7673B2C9B35EC0F1DEF36D894D12E686051D8C8CF5E2804BC81022100D734C685C794E8774D613921C9872A3463CF9A91C7F378B36DDC4C1CD491993B"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "e3d3a3443fdc5612a74d60b00b5b5a3653f243d2ee8865f94a13c002e82ce757",
+          "size": 6993,
+          "asn": {
+            "ip": "185.107.81.233",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.80.0/22"
+          },
+          "geoip": {
+            "country": "FR",
+            "region": "NOR",
+            "timezone": "Europe/Paris",
+            "city": "Ouistreham",
+            "ll": [
+              49.2754,
+              -0.2502
+            ],
+            "country_name": "France",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "167130.2",
+          "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "documentURL": "https://motherless.com/",
+          "request": {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://motherless.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Low",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 9122729.454877,
+          "wallTime": 1778731457.569427,
+          "initiator": {
+            "type": "parser",
+            "url": "https://motherless.com/",
+            "lineNumber": 171,
+            "columnNumber": 81
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Script",
+          "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+          "hasUserGesture": false,
+          "renderBlockingBehavior": "PotentiallyBlocking"
+        },
+        "response": {
+          "encodedDataLength": 162227,
+          "dataLength": 478745,
+          "requestId": "167130.2",
+          "type": "Script",
+          "response": {
+            "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "strict-transport-security": "max-age=31536000; includeSubDomains",
+              "cache-control": "private, max-age=900",
+              "content-encoding": "zstd",
+              "cross-origin-resource-policy": "cross-origin",
+              "access-control-allow-credentials": "true",
+              "expires": "Thu, 14 May 2026 04:04:17 GMT",
+              "access-control-allow-origin": "*",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "content-length": "161796",
+              "date": "Thu, 14 May 2026 04:04:17 GMT",
+              "x-xss-protection": "0",
+              "content-type": "application/javascript; charset=UTF-8",
+              "vary": "Accept-Encoding",
+              "server": "Google Tag Manager",
+              "access-control-allow-headers": "Cache-Control"
+            },
+            "mimeType": "application/javascript",
+            "charset": "utf-8",
+            "remoteIPAddress": "142.251.14.97",
+            "remotePort": 443,
+            "encodedDataLength": 3088,
+            "timing": {
+              "requestTime": 9122729.455266,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.06,
+              "dnsEnd": 5.677,
+              "connectStart": 5.793,
+              "connectEnd": 81.446,
+              "sslStart": 19.674,
+              "sslEnd": 81.44,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 81.549,
+              "sendEnd": 81.597,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 132.016,
+              "receiveHeadersEnd": 132.409
+            },
+            "responseTime": 1778731457701.83,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.google-analytics.com",
+              "sanList": [
+                "*.google-analytics.com",
+                "region1.app-measurement.com",
+                "app-measurement.com",
+                "region1.att.app-measurement.com",
+                "att.app-measurement.com",
+                "region1.analytics.app-measurement.com",
+                "analytics.app-measurement.com",
+                "region1.app-analytics-services-att.com",
+                "app-analytics-services-att.com",
+                "region1.app-analytics-services.com",
+                "app-analytics-services.com",
+                "google-analytics.com",
+                "region1.google-analytics.com",
+                "ssl.google-analytics.com",
+                "www.google-analytics.com",
+                "region1.analytics.google.com",
+                "googletagmanager.com",
+                "www.googletagmanager.com",
+                "urchin.com",
+                "service.urchin.com",
+                "fps.goog",
+                "*.fps.goog",
+                "googleoptimize.com",
+                "www.googleoptimize.com"
+              ],
+              "issuer": "WE2",
+              "validFrom": 1776674112,
+              "validTo": 1783931711,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h2' log",
+                  "logId": "D809553B944F7AFFC816196F944F85ABB0F8FC5E8755260F15D12E72BB454B14",
+                  "timestamp": 1776677713574,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100F2A458ED6BC08151AC8247ABD1B66BE04EF3651DCC6F9AE10D6E90AEA6298DEE022100A1267D018D80D11A3E5F14840D95F7492094D7B05B3F3CB261E830135A0A120D"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1776677713549,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3044021F1C70A6D73F73F599841811667F76C15DF325E2168F620ECC53D611108BD683022100A31BBB5318A848A261848DC7AC92514D89AE9102BB920928C99BB4E451B444EE"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=31536000; includeSubDomains"
+              },
+              {
+                "name": "X-Xss-Protection",
+                "value": "0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "1bc764403d224e77cc23eed5466855fab0a9e30915421deac69ad0d07e52f66d",
+          "size": 478745,
+          "asn": {
+            "ip": "142.251.14.97",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          },
+          "rdns": {
+            "ip": "142.251.14.97",
+            "ptr": "pm-in-f97.1e100.net"
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://motherless.com/",
+          "host": "motherless.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "167130.3",
+          "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "documentURL": "https://motherless.com/",
+          "request": {
+            "url": "https://motherless.com/logo.svg",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://motherless.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "Medium",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 9122729.455013,
+          "wallTime": 1778731457.569551,
+          "initiator": {
+            "type": "parser",
+            "url": "https://motherless.com/",
+            "lineNumber": 185,
+            "columnNumber": 72
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Image",
+          "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 7446,
+          "dataLength": 7255,
+          "requestId": "167130.3",
+          "type": "Image",
+          "response": {
+            "url": "https://motherless.com/logo.svg",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=3600",
+              "etag": "\"69ff1832-1c57\"",
+              "expires": "Thu, 14 May 2026 05:04:17 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "7255",
+              "date": "Thu, 14 May 2026 04:04:17 GMT",
+              "x-server-l": "lb01",
+              "content-type": "image/svg+xml",
+              "last-modified": "Sat, 09 May 2026 11:19:14 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "image/svg+xml",
+            "charset": "",
+            "remoteIPAddress": "185.107.81.233",
+            "remotePort": 443,
+            "encodedDataLength": 7446,
+            "timing": {
+              "requestTime": 9122729.455499,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.113,
+              "sendEnd": 0.177,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 69.399,
+              "receiveHeadersEnd": 70.538
+            },
+            "responseTime": 1778731457639.437,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.2",
+              "keyExchange": "ECDHE_RSA",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.motherless.com",
+              "sanList": [
+                "*.motherless.com",
+                "motherless.com"
+              ],
+              "issuer": "GoGetSSL RSA DV CA",
+              "validFrom": 1777507200,
+              "validTo": 1794700799,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1777545363647,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100D1EFFF1DFD0B694835205F26EFC46B985058F430228B1B8C0CDCFA70938FA842022100E959862C162D03FCBE09DD1F2125DB55E6EFFA9919AC89E1E99D4BE34D87B6B2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1777545363715,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100ABCB4BAB2CD21B84AACBE9BE21E9CD22A21D04D3D2C675BFE3E0236602715927022100E5D3A2848D9BD24B213A411FD501A2322D4642E4024B67A8E4D9E284040F56F7"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1777545364150,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304602210087A34D23CC37A7673B2C9B35EC0F1DEF36D894D12E686051D8C8CF5E2804BC81022100D734C685C794E8774D613921C9872A3463CF9A91C7F378B36DDC4C1CD491993B"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "e7ef3508bef365be99588d7ed1ad03584bf8eaf6c893603455787a51d0821ff3",
+          "size": 9676,
+          "asn": {
+            "ip": "185.107.81.233",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.80.0/22"
+          },
+          "geoip": {
+            "country": "FR",
+            "region": "NOR",
+            "timezone": "Europe/Paris",
+            "city": "Ouistreham",
+            "ll": [
+              49.2754,
+              -0.2502
+            ],
+            "country_name": "France",
+            "metro": 0
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://motherless.com/",
+          "host": "motherless.com",
+          "type": "parser"
+        }
+      },
+      {
+        "request": {
+          "requestId": "167130.6",
+          "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "documentURL": "https://motherless.com/",
+          "request": {
+            "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-C3G1MJG4ER&gtm=45je65c0v9251914462za200zd9251914462&_p=1778731457577&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&are=1&cid=13623113.1778731458&frm=0&pscdl=noapi&rcb=15&sr=1600x1200&uaa=x86&uab=64&uafvl=Chromium%3B148.0.0.0%7CGoogle%2520Chrome%3B148.0.0.0%7CNot-A.Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=fr-fr&_s=1&tag_exp=0~115938466~115938469&sid=1778731457&sct=1&seg=0&dl=https%3A%2F%2Fmotherless.com%2F&dt=Site%20Announcement%20%3A%20MOTHERLESS.COM&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=393",
+            "method": "POST",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://motherless.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 9122729.70621,
+          "wallTime": 1778731457.820781,
+          "initiator": {
+            "type": "script",
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "pd",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 237,
+                  "columnNumber": 390
+                },
+                {
+                  "functionName": "cl",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 391,
+                  "columnNumber": 1286
+                },
+                {
+                  "functionName": "LP",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 909,
+                  "columnNumber": 107
+                },
+                {
+                  "functionName": "NP",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 909,
+                  "columnNumber": 375
+                },
+                {
+                  "functionName": "TP.O",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 915,
+                  "columnNumber": 403
+                },
+                {
+                  "functionName": "TP.add",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 916,
+                  "columnNumber": 455
+                },
+                {
+                  "functionName": "k.ho",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 934,
+                  "columnNumber": 259
+                },
+                {
+                  "functionName": "k.Et",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 934,
+                  "columnNumber": 181
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 932,
+                  "columnNumber": 78
+                },
+                {
+                  "functionName": "bm",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 411,
+                  "columnNumber": 75
+                },
+                {
+                  "functionName": "Eo",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 433,
+                  "columnNumber": 240
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 932,
+                  "columnNumber": 62
+                },
+                {
+                  "functionName": "c",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 862,
+                  "columnNumber": 400
+                },
+                {
+                  "functionName": "UL",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 862,
+                  "columnNumber": 436
+                },
+                {
+                  "functionName": "k.Dt",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 932,
+                  "columnNumber": 48
+                },
+                {
+                  "functionName": "b",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 936,
+                  "columnNumber": 613
+                },
+                {
+                  "functionName": "u",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 457,
+                  "columnNumber": 192
+                },
+                {
+                  "functionName": "hm",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 413,
+                  "columnNumber": 647
+                },
+                {
+                  "functionName": "pq",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 457,
+                  "columnNumber": 289
+                },
+                {
+                  "functionName": "oq.flush",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 461,
+                  "columnNumber": 42
+                },
+                {
+                  "functionName": "oq.push",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 459,
+                  "columnNumber": 378
+                },
+                {
+                  "functionName": "eq",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 453,
+                  "columnNumber": 800
+                },
+                {
+                  "functionName": "FC.config",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 693,
+                  "columnNumber": 44
+                },
+                {
+                  "functionName": "WC",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 701,
+                  "columnNumber": 355
+                },
+                {
+                  "functionName": "XC",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 703,
+                  "columnNumber": 105
+                },
+                {
+                  "functionName": "aD",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 708,
+                  "columnNumber": 128
+                }
+              ]
+            }
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Fetch",
+          "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "requestId": "167130.6",
+          "type": "Fetch",
+          "response": {
+            "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-C3G1MJG4ER&gtm=45je65c0v9251914462za200zd9251914462&_p=1778731457577&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&are=1&cid=13623113.1778731458&frm=0&pscdl=noapi&rcb=15&sr=1600x1200&uaa=x86&uab=64&uafvl=Chromium%3B148.0.0.0%7CGoogle%2520Chrome%3B148.0.0.0%7CNot-A.Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=fr-fr&_s=1&tag_exp=0~115938466~115938469&sid=1778731457&sct=1&seg=0&dl=https%3A%2F%2Fmotherless.com%2F&dt=Site%20Announcement%20%3A%20MOTHERLESS.COM&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=393",
+            "status": 204,
+            "statusText": "",
+            "headers": {
+              "cache-control": "no-cache, no-store, must-revalidate",
+              "pragma": "no-cache",
+              "cross-origin-resource-policy": "cross-origin",
+              "access-control-allow-credentials": "true",
+              "content-security-policy-report-only": "script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/scaffolding/ascnsrsggc:138:0",
+              "report-to": "{\"group\":\"ascnsrsggc:138:0\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/scaffolding/ascnsrsggc:138:0\"}],}",
+              "expires": "Fri, 01 Jan 1990 00:00:00 GMT",
+              "access-control-allow-origin": "https://motherless.com",
+              "cross-origin-opener-policy-report-only": "same-origin; report-to=ascnsrsggc:138:0",
+              "content-length": "0",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Thu, 14 May 2026 04:04:17 GMT",
+              "content-type": "text/plain",
+              "server": "Golfe2"
+            },
+            "mimeType": "text/plain",
+            "charset": "",
+            "remoteIPAddress": "216.239.34.36",
+            "remotePort": 443,
+            "encodedDataLength": 557,
+            "timing": {
+              "requestTime": 9122729.70662,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.068,
+              "dnsEnd": 0.284,
+              "connectStart": 0.338,
+              "connectEnd": 49.976,
+              "sslStart": 14.369,
+              "sslEnd": 49.967,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 50.139,
+              "sendEnd": 50.218,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 78.87,
+              "receiveHeadersEnd": 79.032
+            },
+            "responseTime": 1778731457900.042,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.google-analytics.com",
+              "sanList": [
+                "*.google-analytics.com",
+                "region1.app-measurement.com",
+                "app-measurement.com",
+                "region1.att.app-measurement.com",
+                "att.app-measurement.com",
+                "region1.analytics.app-measurement.com",
+                "analytics.app-measurement.com",
+                "region1.app-analytics-services-att.com",
+                "app-analytics-services-att.com",
+                "region1.app-analytics-services.com",
+                "app-analytics-services.com",
+                "google-analytics.com",
+                "region1.google-analytics.com",
+                "ssl.google-analytics.com",
+                "www.google-analytics.com",
+                "region1.analytics.google.com",
+                "googletagmanager.com",
+                "www.googletagmanager.com",
+                "urchin.com",
+                "service.urchin.com",
+                "fps.goog",
+                "*.fps.goog",
+                "googleoptimize.com",
+                "www.googleoptimize.com"
+              ],
+              "issuer": "WR2",
+              "validFrom": 1776674105,
+              "validTo": 1783931704,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1776677706591,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100BD89024C46DC2A4645294CA782F4D07770187588AE2B8DDD5A2DED39251A147F02203F1EB6D40101127F892DDE647CA55A7AB2CA0CE29BFC1E82A04F883FC2034239"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1776677706641,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402204EECA5EB427737C9A62B6477849548BA5B573CAE91D059EA922D312A0A2ADADD02207321727EB9B2A667630F05492DC8F2AB108898B46A8DEA85766AE16B8E5B6EA7"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "failed": {
+            "requestId": "167130.6",
+            "timestamp": 9122729.786889,
+            "type": "Fetch",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          },
+          "asn": {
+            "ip": "216.239.34.36",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "216.239.32.0/20"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+          "host": "www.googletagmanager.com",
+          "type": "script"
+        }
+      },
+      {
+        "request": {
+          "requestId": "167130.7",
+          "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "documentURL": "https://motherless.com/",
+          "request": {
+            "url": "https://motherless.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://motherless.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 9122729.712056,
+          "wallTime": 1778731457.826598,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 1338,
+          "dataLength": 1150,
+          "requestId": "167130.7",
+          "type": "Other",
+          "response": {
+            "url": "https://motherless.com/favicon.ico",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "cache-control": "max-age=3600",
+              "etag": "\"6a00db01-47e\"",
+              "expires": "Thu, 14 May 2026 05:04:17 GMT",
+              "accept-ranges": "bytes",
+              "content-length": "1150",
+              "date": "Thu, 14 May 2026 04:04:17 GMT",
+              "x-server-l": "lb01",
+              "content-type": "image/x-icon",
+              "last-modified": "Sun, 10 May 2026 19:22:41 GMT",
+              "server": "nginx"
+            },
+            "mimeType": "image/x-icon",
+            "charset": "",
+            "remoteIPAddress": "185.107.81.233",
+            "remotePort": 443,
+            "encodedDataLength": 1338,
+            "timing": {
+              "requestTime": 9122729.712258,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.165,
+              "sendEnd": 0.271,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 28.622,
+              "receiveHeadersEnd": 28.712
+            },
+            "responseTime": 1778731457855.42,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.2",
+              "keyExchange": "ECDHE_RSA",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.motherless.com",
+              "sanList": [
+                "*.motherless.com",
+                "motherless.com"
+              ],
+              "issuer": "GoGetSSL RSA DV CA",
+              "validFrom": 1777507200,
+              "validTo": 1794700799,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1777545363647,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100D1EFFF1DFD0B694835205F26EFC46B985058F430228B1B8C0CDCFA70938FA842022100E959862C162D03FCBE09DD1F2125DB55E6EFFA9919AC89E1E99D4BE34D87B6B2"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h2'",
+                  "logId": "C8A3C47FC7B3ADB9356B013F6A7A126DE33A4E43A5C646F997AD3975991DCF9A",
+                  "timestamp": 1777545363715,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3046022100ABCB4BAB2CD21B84AACBE9BE21E9CD22A21D04D3D2C675BFE3E0236602715927022100E5D3A2848D9BD24B213A411FD501A2322D4642E4024B67A8E4D9E284040F56F7"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Sycamore2026h2'",
+                  "logId": "6CFE501943A85EA916BC52D133E4DCC91EF1411C7D258420D173809E1818EB3A",
+                  "timestamp": 1777545364150,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304602210087A34D23CC37A7673B2C9B35EC0F1DEF36D894D12E686051D8C8CF5E2804BC81022100D734C685C794E8774D613921C9872A3463CF9A91C7F378B36DDC4C1CD491993B"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "18f6675d329e6cb3bb7d7d1e546a1c68c5cc599f1b3ae98c2abbd21a53dc42c2",
+          "size": 1536,
+          "asn": {
+            "ip": "185.107.81.233",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.80.0/22"
+          },
+          "geoip": {
+            "country": "FR",
+            "region": "NOR",
+            "timezone": "Europe/Paris",
+            "city": "Ouistreham",
+            "ll": [
+              49.2754,
+              -0.2502
+            ],
+            "country_name": "France",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "167130.8",
+          "loaderId": "33ED79710C768A7EE9FAC42287BF2CB1",
+          "documentURL": "https://motherless.com/",
+          "request": {
+            "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-C3G1MJG4ER&gtm=45je65c0v9251914462za200zd9251914462&_p=1778731457577&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AEAAAAQ&ae=a&are=1&cid=13623113.1778731458&frm=0&pscdl=noapi&rcb=15&sr=1600x1200&uaa=x86&uab=64&uafvl=Chromium%3B148.0.0.0%7CGoogle%2520Chrome%3B148.0.0.0%7CNot-A.Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=fr-fr&_s=2&tag_exp=0~115938466~115938469&sid=1778731457&sct=1&seg=0&dl=https%3A%2F%2Fmotherless.com%2F&dt=Site%20Announcement%20%3A%20MOTHERLESS.COM&en=scroll&epn.percent_scrolled=90&_et=3&tfd=5398",
+            "method": "POST",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://motherless.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": false
+          },
+          "timestamp": 9122734.711947,
+          "wallTime": 1778731462.826515,
+          "initiator": {
+            "type": "script",
+            "stack": {
+              "callFrames": [
+                {
+                  "functionName": "pd",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 237,
+                  "columnNumber": 390
+                },
+                {
+                  "functionName": "cl",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 391,
+                  "columnNumber": 1286
+                },
+                {
+                  "functionName": "LP",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 909,
+                  "columnNumber": 107
+                },
+                {
+                  "functionName": "NP",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 909,
+                  "columnNumber": 375
+                },
+                {
+                  "functionName": "TP.flush",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 917,
+                  "columnNumber": 20
+                },
+                {
+                  "functionName": "",
+                  "scriptId": "173",
+                  "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+                  "lineNumber": 915,
+                  "columnNumber": 318
+                }
+              ]
+            }
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Fetch",
+          "frameId": "14D7A9F977F39F2669AF0DCA6F656159",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0,
+          "requestId": "167130.8",
+          "type": "Fetch",
+          "response": {
+            "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-C3G1MJG4ER&gtm=45je65c0v9251914462za200zd9251914462&_p=1778731457577&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AEAAAAQ&ae=a&are=1&cid=13623113.1778731458&frm=0&pscdl=noapi&rcb=15&sr=1600x1200&uaa=x86&uab=64&uafvl=Chromium%3B148.0.0.0%7CGoogle%2520Chrome%3B148.0.0.0%7CNot-A.Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=fr-fr&_s=2&tag_exp=0~115938466~115938469&sid=1778731457&sct=1&seg=0&dl=https%3A%2F%2Fmotherless.com%2F&dt=Site%20Announcement%20%3A%20MOTHERLESS.COM&en=scroll&epn.percent_scrolled=90&_et=3&tfd=5398",
+            "status": 204,
+            "statusText": "",
+            "headers": {
+              "cache-control": "no-cache, no-store, must-revalidate",
+              "pragma": "no-cache",
+              "cross-origin-resource-policy": "cross-origin",
+              "access-control-allow-credentials": "true",
+              "content-security-policy-report-only": "script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/scaffolding/ascnsrsggc:138:0",
+              "report-to": "{\"group\":\"ascnsrsggc:138:0\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://csp.withgoogle.com/csp/report-to/scaffolding/ascnsrsggc:138:0\"}],}",
+              "expires": "Fri, 01 Jan 1990 00:00:00 GMT",
+              "access-control-allow-origin": "https://motherless.com",
+              "cross-origin-opener-policy-report-only": "same-origin; report-to=ascnsrsggc:138:0",
+              "content-length": "0",
+              "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+              "date": "Thu, 14 May 2026 04:04:22 GMT",
+              "content-type": "text/plain",
+              "server": "Golfe2"
+            },
+            "mimeType": "text/plain",
+            "charset": "",
+            "remoteIPAddress": "216.239.34.36",
+            "remotePort": 443,
+            "encodedDataLength": 48,
+            "timing": {
+              "requestTime": 9122734.712452,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.535,
+              "sendEnd": 0.641,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 21.574,
+              "receiveHeadersEnd": 22.249
+            },
+            "responseTime": 1778731462848.569,
+            "protocol": "h2",
+            "alternateProtocolUsage": "mainJobWonRace",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519MLKEM768",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.google-analytics.com",
+              "sanList": [
+                "*.google-analytics.com",
+                "region1.app-measurement.com",
+                "app-measurement.com",
+                "region1.att.app-measurement.com",
+                "att.app-measurement.com",
+                "region1.analytics.app-measurement.com",
+                "analytics.app-measurement.com",
+                "region1.app-analytics-services-att.com",
+                "app-analytics-services-att.com",
+                "region1.app-analytics-services.com",
+                "app-analytics-services.com",
+                "google-analytics.com",
+                "region1.google-analytics.com",
+                "ssl.google-analytics.com",
+                "www.google-analytics.com",
+                "region1.analytics.google.com",
+                "googletagmanager.com",
+                "www.googletagmanager.com",
+                "urchin.com",
+                "service.urchin.com",
+                "fps.goog",
+                "*.fps.goog",
+                "googleoptimize.com",
+                "www.googleoptimize.com"
+              ],
+              "issuer": "WR2",
+              "validFrom": 1776674105,
+              "validTo": 1783931704,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h2' log",
+                  "logId": "D76D7D10D1A7F577C2C7E95FD700BFF982C9335A65E1D0B3017317C0C8C56977",
+                  "timestamp": 1776677706591,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100BD89024C46DC2A4645294CA782F4D07770187588AE2B8DDD5A2DED39251A147F02203F1EB6D40101127F892DDE647CA55A7AB2CA0CE29BFC1E82A04F883FC2034239"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Cloudflare 'Nimbus2026'",
+                  "logId": "CB38F715897C84A1445F5BC1DDFBC96EF29A59CD470A690585B0CB14C31458E7",
+                  "timestamp": 1776677706641,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402204EECA5EB427737C9A62B6477849548BA5B573CAE91D059EA922D312A0A2ADADD02207321727EB9B2A667630F05492DC8F2AB108898B46A8DEA85766AE16B8E5B6EA7"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "failed": {
+            "requestId": "167130.8",
+            "timestamp": 9122734.788948,
+            "type": "Fetch",
+            "errorText": "net::ERR_ABORTED",
+            "canceled": true
+          },
+          "asn": {
+            "ip": "216.239.34.36",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "216.239.32.0/20"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          }
+        },
+        "initiatorInfo": {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+          "host": "www.googletagmanager.com",
+          "type": "script"
+        }
+      }
+    ],
+    "cookies": [
+      {
+        "name": "_ga",
+        "value": "GA1.1.13623113.1778731458",
+        "domain": ".motherless.com",
+        "path": "/",
+        "expires": 1813291457.819092,
+        "size": 28,
+        "httpOnly": false,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      },
+      {
+        "name": "_ga_C3G1MJG4ER",
+        "value": "GS2.1.s1778731457$o1$g0$t1778731457$j60$l0$h0",
+        "domain": ".motherless.com",
+        "path": "/",
+        "expires": 1813291457.825594,
+        "size": 59,
+        "httpOnly": false,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      }
+    ],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 503 ()",
+          "timestamp": 1778731457568.91,
+          "url": "https://motherless.com/"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-05-14T04:04:17.426Z",
+      "frameStartedLoading": "2026-05-14T04:04:17.427Z",
+      "frameNavigated": "2026-05-14T04:04:17.568Z",
+      "domContentEventFired": "2026-05-14T04:04:17.579Z",
+      "frameStoppedLoading": "2026-05-14T04:04:17.829Z"
+    },
+    "globals": [
+      {
+        "prop": "gtag",
+        "type": "function"
+      },
+      {
+        "prop": "dataLayer",
+        "type": "object"
+      },
+      {
+        "prop": "google_tag_data",
+        "type": "object"
+      },
+      {
+        "prop": "google_tag_manager",
+        "type": "object"
+      },
+      {
+        "prop": "onYouTubeIframeAPIReady",
+        "type": "function"
+      },
+      {
+        "prop": "gaGlobal",
+        "type": "object"
+      }
+    ],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://motherless.com/",
+        "to": "https://motherless.com/",
+        "status": 307
+      }
+    ],
+    "identifiers": [
+      "google.gtag-id",
+      "google.gtag-id.G-C3G1MJG4ER"
+    ],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "216.239.34.36",
+      "142.251.14.97",
+      "185.107.81.233"
+    ],
+    "countries": [
+      "US",
+      "FR"
+    ],
+    "asns": [
+      "15169",
+      "43350"
+    ],
+    "domains": [
+      "motherless.com",
+      "region1.google-analytics.com",
+      "www.googletagmanager.com"
+    ],
+    "servers": [
+      "nginx",
+      "Golfe2",
+      "Google Tag Manager"
+    ],
+    "urls": [
+      "https://motherless.com/",
+      "https://www.googletagmanager.com/gtag/js?id=G-C3G1MJG4ER",
+      "https://motherless.com/logo.svg",
+      "https://region1.google-analytics.com/g/collect?v=2&tid=G-C3G1MJG4ER&gtm=45je65c0v9251914462za200zd9251914462&_p=1778731457577&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&are=1&cid=13623113.1778731458&frm=0&pscdl=noapi&rcb=15&sr=1600x1200&uaa=x86&uab=64&uafvl=Chromium%3B148.0.0.0%7CGoogle%2520Chrome%3B148.0.0.0%7CNot-A.Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=fr-fr&_s=1&tag_exp=0~115938466~115938469&sid=1778731457&sct=1&seg=0&dl=https%3A%2F%2Fmotherless.com%2F&dt=Site%20Announcement%20%3A%20MOTHERLESS.COM&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=393",
+      "https://motherless.com/favicon.ico",
+      "https://region1.google-analytics.com/g/collect?v=2&tid=G-C3G1MJG4ER&gtm=45je65c0v9251914462za200zd9251914462&_p=1778731457577&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AEAAAAQ&ae=a&are=1&cid=13623113.1778731458&frm=0&pscdl=noapi&rcb=15&sr=1600x1200&uaa=x86&uab=64&uafvl=Chromium%3B148.0.0.0%7CGoogle%2520Chrome%3B148.0.0.0%7CNot-A.Brand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=fr-fr&_s=2&tag_exp=0~115938466~115938469&sid=1778731457&sct=1&seg=0&dl=https%3A%2F%2Fmotherless.com%2F&dt=Site%20Announcement%20%3A%20MOTHERLESS.COM&en=scroll&epn.percent_scrolled=90&_et=3&tfd=5398"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "*.motherless.com",
+        "issuer": "GoGetSSL RSA DV CA",
+        "validFrom": 1777507200,
+        "validTo": 1794700799
+      },
+      {
+        "subjectName": "*.google-analytics.com",
+        "issuer": "WE2",
+        "validFrom": 1776674112,
+        "validTo": 1783931711
+      }
+    ],
+    "hashes": [
+      "e3d3a3443fdc5612a74d60b00b5b5a3653f243d2ee8865f94a13c002e82ce757",
+      "1bc764403d224e77cc23eed5466855fab0a9e30915421deac69ad0d07e52f66d",
+      "e7ef3508bef365be99588d7ed1ad03584bf8eaf6c893603455787a51d0821ff3",
+      "18f6675d329e6cb3bb7d7d1e546a1c68c5cc599f1b3ae98c2abbd21a53dc42c2"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "motherless.com",
+            "rank": 240768
+          },
+          {
+            "hostname": "www.googletagmanager.com",
+            "rank": 44
+          },
+          {
+            "hostname": "region1.google-analytics.com",
+            "rank": 3143
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "185.107.81.233",
+            "geoip": {
+              "country": "FR",
+              "region": "NOR",
+              "timezone": "Europe/Paris",
+              "city": "Ouistreham",
+              "ll": [
+                49.2754,
+                -0.2502
+              ],
+              "country_name": "France",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "142.251.14.97",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "216.239.34.36",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "185.107.81.233",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.80.0/22"
+          },
+          {
+            "ip": "142.251.14.97",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "142.250.0.0/15"
+          },
+          {
+            "ip": "216.239.34.36",
+            "asn": "15169",
+            "country": "US",
+            "description": "GOOGLE - Google LLC, US",
+            "name": "Google LLC",
+            "route": "216.239.32.0/20"
+          }
+        ]
+      },
+      "rdns": {
+        "data": [
+          {
+            "ip": "142.251.14.97",
+            "ptr": "pm-in-f97.1e100.net"
+          }
+        ]
+      },
+      "wappa": {
+        "data": [
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "googletagmanager\\.com/gtag/js"
+              },
+              {
+                "confidence": 100,
+                "pattern": ""
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "Google Analytics",
+            "icon": "Google Analytics.svg",
+            "website": "https://google.com/analytics",
+            "categories": [
+              {
+                "groups": [
+                  8
+                ],
+                "name": "Analytics",
+                "priority": 9
+              }
+            ]
+          },
+          {
+            "confidence": [
+              {
+                "confidence": 100,
+                "pattern": "\\.googletagmanager\\.com/"
+              }
+            ],
+            "confidenceTotal": 100,
+            "app": "Google Tag Manager",
+            "icon": "Google Tag Manager.svg",
+            "website": "https://www.google.com/tagmanager",
+            "categories": [
+              {
+                "groups": [
+                  8
+                ],
+                "name": "Tag managers",
+                "priority": 9
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "page": {
+    "asn": "AS43350",
+    "asnname": "NFORCE NForce Entertainment B.V., NL",
+    "city": "Ouistreham",
+    "country": "FR",
+    "domain": "motherless.com",
+    "ip": "185.107.81.233",
+    "server": "nginx",
+    "url": "https://motherless.com/",
+    "redirected": "https-only",
+    "apexDomainAgeDays": 4796,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "Site Announcement : MOTHERLESS.COM",
+    "tlsValidDays": 198,
+    "tlsAgeDays": 14,
+    "domainAgeDays": 4796,
+    "tlsValidFrom": "2026-04-30T00:00:00.000Z",
+    "umbrellaRank": 240768,
+    "apexDomain": "motherless.com",
+    "tlsIssuer": "GoGetSSL RSA DV CA",
+    "status": "503"
+  },
+  "scanner": {
+    "country": "fr"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 3,
+        "ips": [
+          "185.107.81.233"
+        ],
+        "domain": "motherless.com",
+        "size": 15398,
+        "encodedSize": 15878,
+        "countries": [
+          "FR"
+        ],
+        "index": 0,
+        "initiators": [
+          "motherless.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "216.239.34.36"
+        ],
+        "domain": "region1.google-analytics.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [
+          "US"
+        ],
+        "index": 3,
+        "initiators": [
+          "www.googletagmanager.com"
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "142.251.14.97"
+        ],
+        "domain": "www.googletagmanager.com",
+        "size": 478745,
+        "encodedSize": 162227,
+        "countries": [
+          "US"
+        ],
+        "index": 1,
+        "initiators": [
+          "motherless.com"
+        ],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 3,
+        "domains": [
+          "motherless.com"
+        ],
+        "ip": "185.107.81.233",
+        "asn": {
+          "ip": "185.107.81.233",
+          "asn": "43350",
+          "country": "NL",
+          "description": "NFORCE NForce Entertainment B.V., NL",
+          "name": "NFORCE NForce Entertainment B.V.",
+          "route": "185.107.80.0/22"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "FR",
+          "region": "NOR",
+          "timezone": "Europe/Paris",
+          "city": "Ouistreham",
+          "ll": [
+            49.2754,
+            -0.2502
+          ],
+          "country_name": "France",
+          "metro": 0
+        },
+        "size": 15398,
+        "encodedSize": 15878,
+        "countries": [
+          "FR"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      },
+      {
+        "requests": 1,
+        "domains": [
+          "www.googletagmanager.com"
+        ],
+        "ip": "142.251.14.97",
+        "asn": {
+          "ip": "142.251.14.97",
+          "asn": "15169",
+          "country": "US",
+          "description": "GOOGLE - Google LLC, US",
+          "name": "Google LLC",
+          "route": "142.250.0.0/15"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 478745,
+        "encodedSize": 162227,
+        "countries": [
+          "US"
+        ],
+        "index": 1,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null,
+        "rdns": {
+          "ip": "142.251.14.97",
+          "ptr": "pm-in-f97.1e100.net"
+        }
+      },
+      {
+        "requests": 2,
+        "domains": [
+          "region1.google-analytics.com"
+        ],
+        "ip": "216.239.34.36",
+        "asn": {
+          "ip": "216.239.34.36",
+          "asn": "15169",
+          "country": "US",
+          "description": "GOOGLE - Google LLC, US",
+          "name": "Google LLC",
+          "route": "216.239.32.0/20"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [
+          "US"
+        ],
+        "index": 3,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 6,
+        "size": 494143,
+        "encodedSize": 178105,
+        "ips": [
+          "185.107.81.233",
+          "142.251.14.97",
+          "216.239.34.36"
+        ],
+        "countries": [
+          "FR",
+          "US"
+        ],
+        "securityState": {},
+        "protocol": "h2"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 3,
+        "ips": [
+          "185.107.81.233"
+        ],
+        "regDomain": "motherless.com",
+        "size": 15398,
+        "encodedSize": 15878,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": "FR"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "216.239.34.36"
+        ],
+        "regDomain": "google-analytics.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 3,
+        "subDomains": [
+          {
+            "domain": "region1",
+            "country": "US"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 1,
+        "ips": [
+          "142.251.14.97"
+        ],
+        "regDomain": "googletagmanager.com",
+        "size": 478745,
+        "encodedSize": 162227,
+        "countries": [],
+        "index": 1,
+        "subDomains": [
+          {
+            "domain": "www",
+            "country": "US"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 2,
+        "size": 0,
+        "encodedSize": 0,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "216.239.34.36"
+        ],
+        "type": "Fetch",
+        "compression": "NaN",
+        "percentage": 33
+      },
+      {
+        "count": 1,
+        "size": 1150,
+        "encodedSize": 1338,
+        "latency": 0,
+        "countries": [
+          "FR"
+        ],
+        "ips": [
+          "185.107.81.233"
+        ],
+        "type": "Other",
+        "compression": "0.9",
+        "percentage": 16
+      },
+      {
+        "count": 1,
+        "size": 7255,
+        "encodedSize": 7446,
+        "latency": 0,
+        "countries": [
+          "FR"
+        ],
+        "ips": [
+          "185.107.81.233"
+        ],
+        "type": "Image",
+        "compression": "1.0",
+        "percentage": 16
+      },
+      {
+        "count": 1,
+        "size": 478745,
+        "encodedSize": 162227,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "142.251.14.97"
+        ],
+        "type": "Script",
+        "compression": "3.0",
+        "percentage": 16
+      },
+      {
+        "count": 1,
+        "size": 6993,
+        "encodedSize": 7094,
+        "latency": 0,
+        "countries": [
+          "FR"
+        ],
+        "ips": [
+          "185.107.81.233"
+        ],
+        "type": "Document",
+        "compression": "1.0",
+        "percentage": 16
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 6,
+    "serverStats": [
+      {
+        "count": 3,
+        "size": 15398,
+        "encodedSize": 15878,
+        "ips": [
+          "185.107.81.233"
+        ],
+        "countries": [
+          "FR"
+        ],
+        "server": "nginx"
+      },
+      {
+        "count": 2,
+        "size": 0,
+        "encodedSize": 0,
+        "ips": [
+          "216.239.34.36"
+        ],
+        "countries": [
+          "US"
+        ],
+        "server": "Golfe2"
+      },
+      {
+        "count": 1,
+        "size": 478745,
+        "encodedSize": 162227,
+        "ips": [
+          "142.251.14.97"
+        ],
+        "countries": [
+          "US"
+        ],
+        "server": "Google Tag Manager"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 6,
+        "size": 494143,
+        "encodedSize": 178105,
+        "ips": [
+          "185.107.81.233",
+          "142.251.14.97",
+          "216.239.34.36"
+        ],
+        "countries": [
+          "FR",
+          "US"
+        ],
+        "protocols": {
+          "TLS 1.2 / ECDHE_RSA / AES_128_GCM": 3,
+          "TLS 1.3 /  / AES_128_GCM": 3
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 2
+  },
+  "submitter": {
+    "country": "CA"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-05-14T04:04:23.087Z",
+    "url": "http://motherless.com/",
+    "uuid": "019e24a8-1b66-7489-8ead-6473b10f50bb",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019e24a8-1b66-7489-8ead-6473b10f50bb/",
+    "screenshotURL": "https://urlscan.io/screenshots/019e24a8-1b66-7489-8ead-6473b10f50bb.png",
+    "domURL": "https://urlscan.io/dom/019e24a8-1b66-7489-8ead-6473b10f50bb/",
+    "domain": "motherless.com",
+    "apexDomain": "motherless.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -65,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  },
+  "visible": {
+    "brandname": "Motherless"
+  }
+}
