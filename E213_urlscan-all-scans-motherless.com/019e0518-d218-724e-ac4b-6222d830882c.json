@@ -1,0 +1,315 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "78FFF44C8E75E4600F808C428088FF16",
+          "loaderId": "78FFF44C8E75E4600F808C428088FF16",
+          "documentURL": "http://motherless.com/",
+          "request": {
+            "url": "http://motherless.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 45334151.512418,
+          "wallTime": 1778201976.322446,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "https://motherless.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "http://motherless.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "secure"
+          },
+          "type": "Document",
+          "frameId": "E0FCC82098F4497B3F3D7D478E5A3482",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "78FFF44C8E75E4600F808C428088FF16",
+            "loaderId": "78FFF44C8E75E4600F808C428088FF16",
+            "documentURL": "http://motherless.com/",
+            "request": {
+              "url": "http://motherless.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45334148.508917,
+            "wallTime": 1778201973.318939,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "E0FCC82098F4497B3F3D7D478E5A3482",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "78FFF44C8E75E4600F808C428088FF16",
+            "loaderId": "78FFF44C8E75E4600F808C428088FF16",
+            "documentURL": "https://motherless.com/",
+            "request": {
+              "url": "https://motherless.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45334148.509507,
+            "wallTime": 1778201973.319534,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://motherless.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://motherless.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "E0FCC82098F4497B3F3D7D478E5A3482",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "78FFF44C8E75E4600F808C428088FF16",
+            "loaderId": "78FFF44C8E75E4600F808C428088FF16",
+            "documentURL": "http://motherless.com/",
+            "request": {
+              "url": "http://motherless.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 45334151.512418,
+            "wallTime": 1778201976.322446,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "https://motherless.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "http://motherless.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "secure"
+            },
+            "type": "Document",
+            "frameId": "E0FCC82098F4497B3F3D7D478E5A3482",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 0,
+          "dataLength": 0
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [],
+    "links": [],
+    "timing": {
+      "frameStoppedLoading": "2026-05-08T00:59:33.315Z",
+      "beginNavigation": "2026-05-08T00:59:33.316Z",
+      "frameStartedLoading": "2026-05-08T00:59:33.318Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [],
+    "countries": [],
+    "asns": [],
+    "domains": [
+      "motherless.com"
+    ],
+    "servers": [],
+    "urls": [
+      "http://motherless.com/"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": []
+  },
+  "meta": {
+    "processors": {}
+  },
+  "page": {
+    "domain": "motherless.com",
+    "url": "http://motherless.com/",
+    "domainAgeDays": 4790,
+    "apexDomainAgeDays": 4790,
+    "apexDomain": "motherless.com"
+  },
+  "scanner": {
+    "country": "fr"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "domain": "motherless.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "initiators": []
+      }
+    ],
+    "ipStats": [],
+    "malicious": 0,
+    "protocolStats": [],
+    "regDomainStats": [
+      {
+        "count": 0,
+        "ips": [],
+        "regDomain": "motherless.com",
+        "size": 0,
+        "encodedSize": 0,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "",
+            "failed": true
+          }
+        ]
+      }
+    ],
+    "resourceStats": [],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [],
+    "tlsStats": [],
+    "totalLinks": 0,
+    "uniqCountries": 0
+  },
+  "submitter": {
+    "country": "US"
+  },
+  "task": {
+    "method": "manual",
+    "source": "web",
+    "tags": [],
+    "time": "2026-05-08T01:00:03.316Z",
+    "url": "http://motherless.com/",
+    "uuid": "019e0518-d218-724e-ac4b-6222d830882c",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019e0518-d218-724e-ac4b-6222d830882c/",
+    "screenshotURL": "https://urlscan.io/screenshots/019e0518-d218-724e-ac4b-6222d830882c.png",
+    "domURL": "https://urlscan.io/dom/019e0518-d218-724e-ac4b-6222d830882c/",
+    "domain": "motherless.com",
+    "apexDomain": "motherless.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -38,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
