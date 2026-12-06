@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"sendvid.com.","type":16}],"Answer":[{"name":"sendvid.com.","type":16,"TTL":21600,"data":"v=spf1 mx include:_spf.no-ack.net -all"}],"Comment":"Response from 45.83.249.12."}
