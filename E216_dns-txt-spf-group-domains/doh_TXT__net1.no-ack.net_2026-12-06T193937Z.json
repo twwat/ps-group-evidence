@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"_net1.no-ack.net.","type":16}],"Answer":[{"name":"_net1.no-ack.net.","type":16,"TTL":3600,"data":"v=spf1 ip4:178.62.40.89/32   include:_spf.google.com ~all"}],"Comment":"Response from ns1.dnsserv.se.(31.22.94.53)."}
