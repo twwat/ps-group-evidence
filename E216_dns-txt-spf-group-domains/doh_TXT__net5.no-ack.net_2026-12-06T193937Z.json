@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"_net5.no-ack.net.","type":16}],"Answer":[{"name":"_net5.no-ack.net.","type":16,"TTL":3600,"data":"v=spf1  ip4:178.62.40.89 ip4:31.22.94.0/24 ip4:193.234.38.0/24 -all"}],"Comment":"Response from 31.22.94.53."}
