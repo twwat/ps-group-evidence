@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"_spf.no-ack.net.","type":16}],"Answer":[{"name":"_spf.no-ack.net.","type":16,"TTL":3600,"data":"v=spf1 include:_net1.no-ack.net  include:_net2.no-ack.net  include:_net3.no-ack.net include:_net5.no-ack.net  ~all"}],"Comment":"Response from 2a01:3f1:462::53."}
