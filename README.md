@@ -12,7 +12,7 @@ Each folder is one item of evidence.
 | [64] | [E002](E002_rdap-motherless.com/) | 2005-11-19 | Verisign registry (RDAP) record for motherless.com: on server hold | [Link](https://rdap.verisign.com/com/v1/domain/motherless.com) |
 | [56] | [E003](E003_crtsh-motherless.xxx/) | 2026-06-19 | crt.sh certificate entry for motherless.xxx | [Link](https://crt.sh/) |
 | [93] [94] [96] [97] | [E004](E004_wayback-cdx-motherless.xxx/) | 2026-06-19 | Wayback Machine capture index for motherless.xxx | [Link](https://web.archive.org/cdx/search/cdx) |
-|  | [E005](E005_wayback-cdx-10-sites-0715-0820/) | 2026-07-28 | Wayback Machine capture index for 10 group sites, 15 Jul - 20 Aug 2026 | [Link](https://web.archive.org/cdx/search/cdx) |
+|  | [E005](E005_wayback-cdx-10-sites-0715-0820/) | 2026-07-28 | Wayback Machine capture index for 10 group sites, 2026-07-15 to 2026-08-20 | [Link](https://web.archive.org/cdx/search/cdx) |
 | [95] | [E006](E006_pdns-motherless.xxx/) | 2026-06-28 | mnemonic passive-DNS records for motherless.xxx | [Link](https://api.mnemonic.no/pdns/v3/motherless.xxx) |
 | [1] | [E007](E007_om.nl-raid-announcement/) | 2026-07-21 | Dutch prosecution service (om.nl) announcement of the raids on Motherless, 2026-07-21 | [Link](https://www.om.nl/actueel/nieuws/2026/07/21/doorzoekingen-in-onderzoek-naar-website-motherless) |
 |  | [E008](E008_urlscan-019f852e/) | 2026-07-21 | urlscan.io scan of images2.imgbox.com, 2026-07-21 14:57 UTC: the last image the backend served before the raid | [Link](https://urlscan.io/result/019f852e-f211-704b-bcbb-fb624ea34e16/) |
@@ -27,7 +27,7 @@ Each folder is one item of evidence.
 |  | [E017](E017_crtsh-wildcard-imagebam.com/) | 2026-07-27 | crt.sh certificates for *.imagebam.com | [Link](https://crt.sh/) |
 |  | [E018](E018_placeholder-checks/) | 2026-08-06 | Placeholder image checks (imgbox) | [Link](https://images2.imgbox.com/7c/3c/YVEIqA3T_o.png) |
 |  | [E019](E019_urlscan-019fda42/) | 2026-08-07 | urlscan.io scan of imgbox.com, 2026-08-07 03:27 UTC, answered from 88.80.24.248 | [Link](https://urlscan.io/result/019fda42-b7d2-7665-b6ac-f4225d4901eb/) |
-|  | [E020](E020_urlscan-adreactor-daily-0714-0731/) |  | urlscan.io daily searches for adreactor.com and its Customer 319 addresses, 14-31 Jul | [Link](https://urlscan.io/api/v1/search/) |
+|  | [E020](E020_urlscan-adreactor-daily-0714-0731/) |  | urlscan.io daily searches for adreactor.com and its Customer 319 addresses, 2026-07-14 to 2026-07-31 | [Link](https://urlscan.io/api/v1/search/) |
 |  | [E021](E021_urlscan-019fc35a-javbangers/) |  | urlscan.io scan of javbangers.com | [Link](https://urlscan.io/result/019fc35a-ef8a-7058-bc1d-21b439844e5a/) |
 |  | [E022](E022_urlscan-019fc827-porntrex/) |  | urlscan.io scan of porntrex.com | [Link](https://urlscan.io/result/019fc827-356b-7154-a2d3-1c865f4b2dc0/) |
 | [7] | [E023](E023_bgp.he.net-88.80.24.0-24/) |  | bgp.he.net page for 88.80.24.0/24 | [Link](https://bgp.he.net/net/88.80.24.0/24) |
@@ -68,8 +68,8 @@ Each folder is one item of evidence.
 |  | [E060](E060_urlscan-bamtbe.com-019d10ba/) | 2026-03-21 14:09:39Z | urlscan.io scan of bamtbe.com | [Link](https://urlscan.io/result/019d10ba-cd53-7780-b42c-fe19f498b3ef/) |
 |  | [E061](E061_urlscan-0123456789.tw-019df7a5/) | 2026-05-05 10:18:48Z | urlscan.io scan of 0123456789.tw | [Link](https://urlscan.io/result/019df7a5-936d-72fa-9b02-24c5d44a6483/) |
 |  | [E062](E062_urlscan-designerpro.io-019e0705/) | 2026-05-08 09:57:27Z | urlscan.io scan of designerpro.io | [Link](https://urlscan.io/result/019e0705-2d41-7207-a43c-0972a59daed2/) |
-|  | [E063](E063_urlscan-prehost-8-sites-0601-0721/) | 2026-07-10 | urlscan.io search of 8 sites before the raid, 1 Jun - 21 Jul | urlscan.io search API with key |
-|  | [E064](E064_urlscan-raidwindow-14-sites-0721-0726/) | 2026-07-21 | urlscan.io search of 14 sites in the raid window, 21-26 Jul | urlscan.io search API with key |
+|  | [E063](E063_urlscan-prehost-8-sites-0601-0721/) | 2026-07-10 | urlscan.io search of 8 sites before the raid, 2026-06-01 to 2026-07-21 | urlscan.io search API with key |
+|  | [E064](E064_urlscan-raidwindow-14-sites-0721-0726/) | 2026-07-21 | urlscan.io search of 14 sites in the raid window, 2026-07-21 to 2026-07-26 | urlscan.io search API with key |
 |  | [E065](E065_urlscan-run-2026-12-03-manifest/) |  | Manifest of the urlscan.io queries run on 2026-12-03 | manifest written by urlscan.py for this session's 29 searches:… |
 |  | [E066](E066_dns-today-customer319-other-names/) |  | DNS today of Customer 319's other domain names | system resolver lookups |
 |  | [E067](E067_reverse-dns-customer319-blocks/) |  | Reverse DNS of the Customer 319 blocks | reverse DNS |
@@ -86,7 +86,7 @@ Each folder is one item of evidence.
 |  | [E078](E078_imagevenue-old-image-page-2026-12-03/) | 2026-12-03 | An old imagevenue image page | [Link](https://imagevenue.com/ME1BYBXB) |
 |  | [E079](E079_imagevenue-frontpage-before-raid/) | 2026-07-19 14:49:21Z | imagevenue front page before the raid (urlscan.io scans) | [Link](https://www.imagevenue.com/) |
 | [46] | [E080](E080_urlscan-before-after-from-pile/) | 2026-05-01 | urlscan.io before/after-raid scans from the earlier evidence pile | urlscan.io result JSONs already in the pile |
-|  | [E081](E081_urlscan-arrival-search-0721-0831/) | 2026-07-27 | urlscan.io search for arrivals 21 Jul - 31 Aug | urlscan.io search API |
+|  | [E081](E081_urlscan-arrival-search-0721-0831/) | 2026-07-27 | urlscan.io search for arrivals 2026-07-21 to 2026-08-31 | urlscan.io search API |
 | [32] [38] | [E082](E082_urlscan-closest-before-and-first-after/) |  | Closest urlscan.io scan before the raid and first after it, per site | urlscan.io API |
 | [35] [44] | [E083](E083_otx-pdns-prq-246-248/) | 2026-07-27 | OTX passive DNS for 88.80.24.246-.248 | [Link](https://otx.alienvault.com/api/v1/indicators/IPv4/) |
 | [65] | [E084](E084_rdap-motherless.xxx-2026-12-03/) | 2026-12-03 | RDAP record for motherless.xxx | [Link](https://rdap.org/domain/motherless.xxx) |
