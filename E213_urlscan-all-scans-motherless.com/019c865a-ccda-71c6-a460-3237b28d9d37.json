@@ -1,0 +1,1725 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+          "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+          "documentURL": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+          "request": {
+            "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 33704256.00463,
+          "wallTime": 1771780628.894965,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": true,
+          "redirectResponse": {
+            "url": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "status": 302,
+            "statusText": "",
+            "headers": {
+              "cache-control": "no-cache, private, must-revalidate",
+              "content-type": "text/html; charset=utf-8",
+              "date": "Sun, 22 Feb 2026 17:17:08 GMT",
+              "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+              "location": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "pragma": "no-cache",
+              "server": "nginx",
+              "x-server-l": "lb01",
+              "x-server-w": "web806"
+            },
+            "mimeType": "text/html",
+            "charset": "utf-8",
+            "remoteIPAddress": "185.107.81.233",
+            "remotePort": 443,
+            "encodedDataLength": 316,
+            "timing": {
+              "requestTime": 33704255.839808,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.584,
+              "sendEnd": 0.866,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 163.288,
+              "receiveHeadersEnd": 163.692
+            },
+            "responseTime": 1771780628893.392,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "*.motherless.com",
+              "sanList": [
+                "*.motherless.com",
+                "motherless.com"
+              ],
+              "issuer": "GoGetSSL RSA DV CA",
+              "validFrom": 1743552000,
+              "validTo": 1777852799,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Xenon2026h1' log",
+                  "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                  "timestamp": 1743589555838,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100F54D240E58BD7B2772BDAC5797A0126804B233AF6F4A1208621A2C6A0132A6BB02202705113A1AD8C4295C8D1620F889B4896EA37F3878038109CE4A02877D4E1E0D"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Let's Encrypt 'Oak2026h1'",
+                  "logId": "1986D4C728AA6FFEBA036F782A4D0191AACE2D72310FAECE5D70412D254CC7D4",
+                  "timestamp": 1743589555805,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220710F39F1E66963474F016F1DEB42D11E70B5EA09B891661A04750E63CA68834E02203669309593BB14CB1442B4E99A77BD86D06BF4A0EADB6469F88D8A3CBEFAC1B7"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Google 'Argon2026h1' log",
+                  "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                  "timestamp": 1743589555805,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100CBCAE409BBA5A2567A1BB759A7267D8A14D3F3693543C07BDEAB6B7F27C33B7D02205C8980D8EF19124A1E1970C19A6958C28841BD0632B0617264B8A38D7F267C57"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "type": "Document",
+          "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+            "request": {
+              "url": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704252.600217,
+            "wallTime": 1771780625.490502,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+            "request": {
+              "url": "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704252.764999,
+            "wallTime": 1771780625.655294,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "request": {
+              "url": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704253.031021,
+            "wallTime": 1771780625.921353,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": true,
+            "redirectResponse": {
+              "url": "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+              "status": 302,
+              "statusText": "",
+              "headers": {
+                "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+                "cache-control": "no-cache, no-store, must-revalidate, post-check=0, pre-check=0, max-age=0",
+                "content-length": "0",
+                "content-security-policy": "default-src 'self'; form-action 'self' http: https: ;  object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content; base-uri 'none'; style-src 'self' 'nonce-14915929-432a-4208-972d-3116792bc4ee' https://app1.falconide.com/css/unsubscribe.css; style-src-attr 'none'; script-src  'nonce-14915929-432a-4208-972d-3116792bc4ee' 'strict-dynamic'  https://app1.falconide.com/js/jquery.js;  img-src 'self' https://app1.falconide.com;",
+                "content-type": "text/html",
+                "cross-origin-embedder-policy": "require-corp",
+                "cross-origin-opener-policy": "same-origin",
+                "cross-origin-resource-policy": "same-origin",
+                "date": "Sun, 22 Feb 2026 17:17:05 GMT",
+                "location": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+                "referrer-policy": "no-referrer-when-downgrade",
+                "server": "Google Frontend",
+                "strict-transport-security": "max-age=31536000",
+                "via": "1.1 google",
+                "x-cloud-trace-context": "57848897a5b605c6e87ecf00fec369d7",
+                "x-content-security-policy": "default-src 'self'; script-src 'self'",
+                "x-content-type-options": "nosniff",
+                "x-frame-options": "SAMEORIGIN",
+                "x-permitted-cross-domain-policies": "none",
+                "x-xss-protection": "1; mode=block"
+              },
+              "mimeType": "text/html",
+              "charset": "",
+              "remoteIPAddress": "34.117.197.73",
+              "remotePort": 443,
+              "encodedDataLength": 926,
+              "timing": {
+                "requestTime": 33704252.765709,
+                "proxyStart": -1,
+                "proxyEnd": -1,
+                "dnsStart": 0.289,
+                "dnsEnd": 0.902,
+                "connectStart": 0.989,
+                "connectEnd": 156.358,
+                "sslStart": 66.516,
+                "sslEnd": 156.345,
+                "workerStart": -1,
+                "workerReady": -1,
+                "workerFetchStart": -1,
+                "workerRespondWithSettled": -1,
+                "sendStart": 156.827,
+                "sendEnd": 157.032,
+                "pushStart": 0,
+                "pushEnd": 0,
+                "receiveHeadersStart": 263.588,
+                "receiveHeadersEnd": 264.494
+              },
+              "responseTime": 1771780625919.604,
+              "protocol": "h2",
+              "alternateProtocolUsage": "unspecifiedReason",
+              "securityState": "insecure",
+              "securityDetails": {
+                "protocol": "TLS 1.3",
+                "keyExchange": "",
+                "keyExchangeGroup": "X25519",
+                "cipher": "AES_128_GCM",
+                "certificateId": 0,
+                "subjectName": "*.netcorecloud.net",
+                "sanList": [
+                  "*.netcorecloud.net",
+                  "pepipost.com",
+                  "falconide.com",
+                  "netcorecloud.com",
+                  "saymails.com",
+                  "netcoresmartech.com",
+                  "netcore.co.in",
+                  "*.pepipost.com",
+                  "*.falconide.com",
+                  "*.netcorecloud.com",
+                  "*.saymails.com",
+                  "*.netcoresmartech.com",
+                  "*.netcore.co.in",
+                  "netcorecloud.net"
+                ],
+                "issuer": "GlobalSign RSA OV SSL CA 2018",
+                "validFrom": 1768459918,
+                "validTo": 1802760717,
+                "signedCertificateTimestampList": [
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Let's Encrypt 'Sycamore2027h1'",
+                    "logId": "8ECA470BACDE6AF3A206B0A47A84B746FE1FC6BF953E25E69B4EE40248F3C6E8",
+                    "timestamp": 1768459923186,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3046022100A65049BAA8DC8DBB5E807EBF81F5E634C1B495C3D82F90F5E20ED8B854FB0C13022100C0D4AD238333ABD8A4F13737EE18302A8126D0F9562D83A0A93F695D47EC2501"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Sectigo 'Tiger2027h1'",
+                    "logId": "1C9F682CE9FAF0456950F81B968A87DDDB3210D84CE6C8B2E382524AC4CF599F",
+                    "timestamp": 1768459923112,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3046022100C2DA50D9C8ED4345A9EC5D8A875E3FEF87131E5EF39EA157D588254BDEABB0690221009423D5EF9CEA2EBB9CE7E28376992445DA974679A4CC588643B11141B48EEF5C"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Cloudflare 'Nimbus2027'",
+                    "logId": "4C63DC98E59C1DAB88F61E8A3DDEAE8FAB44A3377B5F9B94C3FBA19CFCC1BE26",
+                    "timestamp": 1768459922364,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3046022100F5502872221A0478418C1AB9E6D238ED6C9F36CDBAA9B692BEBAB6EBF354785C022100F840060B6B727D7AC561DCFF99EB401F70301886E8B55E9D56FD4A452FBF272B"
+                  }
+                ],
+                "certificateTransparencyCompliance": "compliant",
+                "serverSignatureAlgorithm": 2052,
+                "encryptedClientHello": false
+              },
+              "asn": {
+                "ip": "34.117.197.73",
+                "asn": "396982",
+                "country": "US",
+                "description": "GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+                "name": "Google LLC",
+                "route": "34.117.0.0/16"
+              },
+              "geoip": {
+                "country": "US",
+                "region": "MO",
+                "timezone": "America/Chicago",
+                "city": "Kansas City",
+                "ll": [
+                  39.1027,
+                  -94.5778
+                ],
+                "country_name": "United States",
+                "metro": 616
+              },
+              "rdns": {
+                "ip": "34.117.197.73",
+                "ptr": "73.197.117.34.bc.googleusercontent.com"
+              }
+            },
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "request": {
+              "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704254.592498,
+            "wallTime": 1771780627.48287,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": true,
+            "redirectResponse": {
+              "url": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "status": 302,
+              "statusText": "",
+              "headers": {
+                "cache-control": "no-cache, private, must-revalidate",
+                "content-type": "text/html; charset=utf-8",
+                "date": "Sun, 22 Feb 2026 17:17:07 GMT",
+                "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+                "location": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+                "pragma": "no-cache",
+                "server": "nginx",
+                "x-server-l": "lb01",
+                "x-server-w": "web805"
+              },
+              "mimeType": "text/html",
+              "charset": "utf-8",
+              "remoteIPAddress": "185.107.81.233",
+              "remotePort": 443,
+              "encodedDataLength": 505,
+              "timing": {
+                "requestTime": 33704253.031792,
+                "proxyStart": -1,
+                "proxyEnd": -1,
+                "dnsStart": 0.204,
+                "dnsEnd": 7.301,
+                "connectStart": 7.387,
+                "connectEnd": 1333.366,
+                "sslStart": 1163.648,
+                "sslEnd": 1333.353,
+                "workerStart": -1,
+                "workerReady": -1,
+                "workerFetchStart": -1,
+                "workerRespondWithSettled": -1,
+                "sendStart": 1333.582,
+                "sendEnd": 1335.314,
+                "pushStart": 0,
+                "pushEnd": 0,
+                "receiveHeadersStart": 1558.763,
+                "receiveHeadersEnd": 1559.063
+              },
+              "responseTime": 1771780627480.856,
+              "protocol": "h2",
+              "alternateProtocolUsage": "unspecifiedReason",
+              "securityState": "secure",
+              "securityDetails": {
+                "protocol": "TLS 1.3",
+                "keyExchange": "",
+                "keyExchangeGroup": "X25519",
+                "cipher": "AES_128_GCM",
+                "certificateId": 0,
+                "subjectName": "*.motherless.com",
+                "sanList": [
+                  "*.motherless.com",
+                  "motherless.com"
+                ],
+                "issuer": "GoGetSSL RSA DV CA",
+                "validFrom": 1743552000,
+                "validTo": 1777852799,
+                "signedCertificateTimestampList": [
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Google 'Xenon2026h1' log",
+                    "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                    "timestamp": 1743589555838,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3045022100F54D240E58BD7B2772BDAC5797A0126804B233AF6F4A1208621A2C6A0132A6BB02202705113A1AD8C4295C8D1620F889B4896EA37F3878038109CE4A02877D4E1E0D"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Let's Encrypt 'Oak2026h1'",
+                    "logId": "1986D4C728AA6FFEBA036F782A4D0191AACE2D72310FAECE5D70412D254CC7D4",
+                    "timestamp": 1743589555805,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "30440220710F39F1E66963474F016F1DEB42D11E70B5EA09B891661A04750E63CA68834E02203669309593BB14CB1442B4E99A77BD86D06BF4A0EADB6469F88D8A3CBEFAC1B7"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Google 'Argon2026h1' log",
+                    "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                    "timestamp": 1743589555805,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3045022100CBCAE409BBA5A2567A1BB759A7267D8A14D3F3693543C07BDEAB6B7F27C33B7D02205C8980D8EF19124A1E1970C19A6958C28841BD0632B0617264B8A38D7F267C57"
+                  }
+                ],
+                "certificateTransparencyCompliance": "compliant",
+                "serverSignatureAlgorithm": 2052,
+                "encryptedClientHello": false
+              },
+              "asn": {
+                "ip": "185.107.81.233",
+                "asn": "43350",
+                "country": "NL",
+                "description": "NFORCE NForce Entertainment B.V., NL",
+                "name": "NFORCE NForce Entertainment B.V.",
+                "route": "185.107.80.0/22"
+              },
+              "geoip": {
+                "country": "FR",
+                "region": "NOR",
+                "timezone": "Europe/Paris",
+                "city": "Ouistreham",
+                "ll": [
+                  49.2754,
+                  -0.2502
+                ],
+                "country_name": "France",
+                "metro": 0
+              }
+            },
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+            "request": {
+              "url": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704255.766518,
+            "wallTime": 1771780628.656812,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "secure"
+            },
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "request": {
+              "url": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704255.839386,
+            "wallTime": 1771780628.729695,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": true,
+            "redirectResponse": {
+              "url": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+              "status": 302,
+              "statusText": "Found",
+              "headers": {
+                "Cache-Control": "no-cache, no-store, must-revalidate, post-check=0, pre-check=0, max-age=0",
+                "Content-Length": "0",
+                "Cross-Origin-Embedder-Policy": "require-corp",
+                "Cross-Origin-Opener-Policy": "same-origin",
+                "Cross-Origin-Resource-Policy": "same-origin",
+                "Referrer-Policy": "no-referrer-when-downgrade",
+                "Strict-Transport-Security": "max-age=31536000",
+                "Via": "1.1 google",
+                "X-Content-Security-Policy": "default-src 'self'; script-src 'self'",
+                "X-Content-Type-Options": "nosniff",
+                "X-Frame-Options": "SAMEORIGIN",
+                "X-Permitted-Cross-Domain-Policies": "none",
+                "X-XSS-Protection": "1; mode=block",
+                "content-security-policy": "default-src 'self'; form-action 'self' http: https: ;  object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content; base-uri 'none'; style-src 'self' 'nonce-5b72ace5-3677-4ecf-9f55-bb2c2c6059eb' https://app1.falconide.com/css/unsubscribe.css; style-src-attr 'none'; script-src  'nonce-5b72ace5-3677-4ecf-9f55-bb2c2c6059eb' 'strict-dynamic'  https://app1.falconide.com/js/jquery.js;  img-src 'self' https://app1.falconide.com;",
+                "content-type": "text/html",
+                "date": "Sun, 22 Feb 2026 17:17:08 GMT",
+                "location": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+                "server": "Google Frontend",
+                "x-cloud-trace-context": "526deb21aa4cf8b3f23226567ce3b1d3"
+              },
+              "mimeType": "text/html",
+              "charset": "",
+              "remoteIPAddress": "34.117.197.73",
+              "remotePort": 80,
+              "encodedDataLength": 1291,
+              "timing": {
+                "requestTime": 33704255.767875,
+                "proxyStart": -1,
+                "proxyEnd": -1,
+                "dnsStart": -1,
+                "dnsEnd": -1,
+                "connectStart": -1,
+                "connectEnd": -1,
+                "sslStart": -1,
+                "sslEnd": -1,
+                "workerStart": -1,
+                "workerReady": -1,
+                "workerFetchStart": -1,
+                "workerRespondWithSettled": -1,
+                "sendStart": 0.909,
+                "sendEnd": 0.987,
+                "pushStart": 0,
+                "pushEnd": 0,
+                "receiveHeadersStart": 69.675,
+                "receiveHeadersEnd": 70.439
+              },
+              "responseTime": 1771780628727.829,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "unspecifiedReason",
+              "securityState": "insecure",
+              "asn": {
+                "ip": "34.117.197.73",
+                "asn": "396982",
+                "country": "US",
+                "description": "GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+                "name": "Google LLC",
+                "route": "34.117.0.0/16"
+              },
+              "geoip": {
+                "country": "US",
+                "region": "MO",
+                "timezone": "America/Chicago",
+                "city": "Kansas City",
+                "ll": [
+                  39.1027,
+                  -94.5778
+                ],
+                "country_name": "United States",
+                "metro": 616
+              },
+              "rdns": {
+                "ip": "34.117.197.73",
+                "ptr": "73.197.117.34.bc.googleusercontent.com"
+              }
+            },
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+            "documentURL": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "request": {
+              "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 33704256.00463,
+            "wallTime": 1771780628.894965,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": true,
+            "redirectResponse": {
+              "url": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+              "status": 302,
+              "statusText": "",
+              "headers": {
+                "cache-control": "no-cache, private, must-revalidate",
+                "content-type": "text/html; charset=utf-8",
+                "date": "Sun, 22 Feb 2026 17:17:08 GMT",
+                "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+                "location": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+                "pragma": "no-cache",
+                "server": "nginx",
+                "x-server-l": "lb01",
+                "x-server-w": "web806"
+              },
+              "mimeType": "text/html",
+              "charset": "utf-8",
+              "remoteIPAddress": "185.107.81.233",
+              "remotePort": 443,
+              "encodedDataLength": 316,
+              "timing": {
+                "requestTime": 33704255.839808,
+                "proxyStart": -1,
+                "proxyEnd": -1,
+                "dnsStart": -1,
+                "dnsEnd": -1,
+                "connectStart": -1,
+                "connectEnd": -1,
+                "sslStart": -1,
+                "sslEnd": -1,
+                "workerStart": -1,
+                "workerReady": -1,
+                "workerFetchStart": -1,
+                "workerRespondWithSettled": -1,
+                "sendStart": 0.584,
+                "sendEnd": 0.866,
+                "pushStart": 0,
+                "pushEnd": 0,
+                "receiveHeadersStart": 163.288,
+                "receiveHeadersEnd": 163.692
+              },
+              "responseTime": 1771780628893.392,
+              "protocol": "h2",
+              "alternateProtocolUsage": "unspecifiedReason",
+              "securityState": "secure",
+              "securityDetails": {
+                "protocol": "TLS 1.3",
+                "keyExchange": "",
+                "keyExchangeGroup": "X25519",
+                "cipher": "AES_128_GCM",
+                "certificateId": 0,
+                "subjectName": "*.motherless.com",
+                "sanList": [
+                  "*.motherless.com",
+                  "motherless.com"
+                ],
+                "issuer": "GoGetSSL RSA DV CA",
+                "validFrom": 1743552000,
+                "validTo": 1777852799,
+                "signedCertificateTimestampList": [
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Google 'Xenon2026h1' log",
+                    "logId": "969764BF555897ADF743876837084277E9F03AD5F6A4F3366E46A43F0FCAA9C6",
+                    "timestamp": 1743589555838,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3045022100F54D240E58BD7B2772BDAC5797A0126804B233AF6F4A1208621A2C6A0132A6BB02202705113A1AD8C4295C8D1620F889B4896EA37F3878038109CE4A02877D4E1E0D"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Let's Encrypt 'Oak2026h1'",
+                    "logId": "1986D4C728AA6FFEBA036F782A4D0191AACE2D72310FAECE5D70412D254CC7D4",
+                    "timestamp": 1743589555805,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "30440220710F39F1E66963474F016F1DEB42D11E70B5EA09B891661A04750E63CA68834E02203669309593BB14CB1442B4E99A77BD86D06BF4A0EADB6469F88D8A3CBEFAC1B7"
+                  },
+                  {
+                    "status": "Verified",
+                    "origin": "Embedded in certificate",
+                    "logDescription": "Google 'Argon2026h1' log",
+                    "logId": "0E5794BCF3AEA93E331B2C9907B3F790DF9BC23D713225DD21A925AC61C54E21",
+                    "timestamp": 1743589555805,
+                    "hashAlgorithm": "SHA-256",
+                    "signatureAlgorithm": "ECDSA",
+                    "signatureData": "3045022100CBCAE409BBA5A2567A1BB759A7267D8A14D3F3693543C07BDEAB6B7F27C33B7D02205C8980D8EF19124A1E1970C19A6958C28841BD0632B0617264B8A38D7F267C57"
+                  }
+                ],
+                "certificateTransparencyCompliance": "compliant",
+                "serverSignatureAlgorithm": 2052,
+                "encryptedClientHello": false
+              },
+              "asn": {
+                "ip": "185.107.81.233",
+                "asn": "43350",
+                "country": "NL",
+                "description": "NFORCE NForce Entertainment B.V., NL",
+                "name": "NFORCE NForce Entertainment B.V.",
+                "route": "185.107.80.0/22"
+              },
+              "geoip": {
+                "country": "FR",
+                "region": "NOR",
+                "timezone": "Europe/Paris",
+                "city": "Ouistreham",
+                "ll": [
+                  49.2754,
+                  -0.2502
+                ],
+                "country_name": "France",
+                "metro": 0
+              }
+            },
+            "type": "Document",
+            "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 318,
+          "dataLength": 236,
+          "requestId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+          "type": "Document",
+          "response": {
+            "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+            "status": 404,
+            "statusText": "",
+            "headers": {
+              "content-length": "236",
+              "content-type": "text/html; charset=iso-8859-1",
+              "date": "Sun, 22 Feb 2026 17:17:11 GMT",
+              "server": "Apache"
+            },
+            "mimeType": "text/html",
+            "charset": "iso-8859-1",
+            "remoteIPAddress": "23.235.212.152",
+            "remotePort": 443,
+            "encodedDataLength": 318,
+            "timing": {
+              "requestTime": 33704256.005014,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0,
+              "dnsEnd": 0,
+              "connectStart": 0,
+              "connectEnd": 1973.863,
+              "sslStart": 1721.5,
+              "sslEnd": 1973.852,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 1975.83,
+              "sendEnd": 1976.168,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 2217.027,
+              "receiveHeadersEnd": 2217.308
+            },
+            "responseTime": 1771780631112.33,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "autodiscover.litcosmetics.co.tz",
+              "sanList": [
+                "autodiscover.litcosmetics.co.tz",
+                "cpanel.litcosmetics.co.tz",
+                "cpcalendars.litcosmetics.co.tz",
+                "cpcontacts.litcosmetics.co.tz",
+                "litcosmetics.co.tz",
+                "mail.litcosmetics.co.tz",
+                "webdisk.litcosmetics.co.tz",
+                "webmail.litcosmetics.co.tz",
+                "www.litcosmetics.co.tz"
+              ],
+              "issuer": "R13",
+              "validFrom": 1769331802,
+              "validTo": 1777107801,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "IPng Networks 'Gouda2026h1'",
+                  "logId": "1A8B9D694A5798C899A0CA88BDF48FC0B45660CCC3600D1F71F469FFC7D1ACA3",
+                  "timestamp": 1769335312740,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30450221008F64E67D21EF91F1FF7A17D16B6B8DA0CA67724103CFF0A653C4806206F528AC02205C14BBFFA8A829A98E666C859156ADB84F67F4A10C8E7692387E5121D33C73B0"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h1'",
+                  "logId": "16832DABF0A9250F0FF03AA545FFC8BFC823D0874BF6042927F8E71F3313F5FA",
+                  "timestamp": 1769335314631,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100865F717E61014B6A95B27E2521B47581C2DA44AF99E529F026FF237CB85D26510220140E324B391C6833B5C37C55B0714C8DBD6BDA632327C3A2D3D1ACAAF4D3CAEA"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "6c09a3f77e8a1ce36ffdf1bf0cff8aa9bb5c17616ba8f31db31d8b5946245362",
+          "size": 236,
+          "asn": {
+            "ip": "23.235.212.152",
+            "asn": "22611",
+            "country": "US",
+            "description": "INMOTION - InMotion Hosting, Inc., US",
+            "name": "InMotion Hosting",
+            "route": "23.235.208.0/20"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "1017112.2",
+          "loaderId": "5BBB843C9B5CE386BB0015CFFBDA2F5D",
+          "documentURL": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+          "request": {
+            "url": "https://litcosmetics.co.tz/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",
+              "Referer": "https://litcosmetics.co.tz/tmp?id=be678a2525"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 33704258.298177,
+          "wallTime": 1771780631.188493,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "EBADE88F9DE66C7B776CDBC7A7B5EF57",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 7713,
+          "dataLength": 7645,
+          "requestId": "1017112.2",
+          "type": "Other",
+          "response": {
+            "url": "https://litcosmetics.co.tz/favicon.ico",
+            "status": 200,
+            "statusText": "",
+            "headers": {
+              "accept-ranges": "bytes",
+              "content-length": "7645",
+              "date": "Sun, 22 Feb 2026 17:17:11 GMT",
+              "last-modified": "Wed, 01 Oct 2025 08:53:41 GMT",
+              "content-type": "image/x-icon",
+              "server": "Apache"
+            },
+            "mimeType": "image/x-icon",
+            "charset": "",
+            "remoteIPAddress": "23.235.212.152",
+            "remotePort": 443,
+            "encodedDataLength": 7713,
+            "timing": {
+              "requestTime": 33704258.299061,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.356,
+              "sendEnd": 0.516,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 117.778,
+              "receiveHeadersEnd": 117.908
+            },
+            "responseTime": 1771780631307.134,
+            "protocol": "h2",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "autodiscover.litcosmetics.co.tz",
+              "sanList": [
+                "autodiscover.litcosmetics.co.tz",
+                "cpanel.litcosmetics.co.tz",
+                "cpcalendars.litcosmetics.co.tz",
+                "cpcontacts.litcosmetics.co.tz",
+                "litcosmetics.co.tz",
+                "mail.litcosmetics.co.tz",
+                "webdisk.litcosmetics.co.tz",
+                "webmail.litcosmetics.co.tz",
+                "www.litcosmetics.co.tz"
+              ],
+              "issuer": "R13",
+              "validFrom": 1769331802,
+              "validTo": 1777107801,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "IPng Networks 'Gouda2026h1'",
+                  "logId": "1A8B9D694A5798C899A0CA88BDF48FC0B45660CCC3600D1F71F469FFC7D1ACA3",
+                  "timestamp": 1769335312740,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30450221008F64E67D21EF91F1FF7A17D16B6B8DA0CA67724103CFF0A653C4806206F528AC02205C14BBFFA8A829A98E666C859156ADB84F67F4A10C8E7692387E5121D33C73B0"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Tiger2026h1'",
+                  "logId": "16832DABF0A9250F0FF03AA545FFC8BFC823D0874BF6042927F8E71F3313F5FA",
+                  "timestamp": 1769335314631,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "3045022100865F717E61014B6A95B27E2521B47581C2DA44AF99E529F026FF237CB85D26510220140E324B391C6833B5C37C55B0714C8DBD6BDA632327C3A2D3D1ACAAF4D3CAEA"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 2052,
+              "encryptedClientHello": false
+            }
+          },
+          "hasExtraInfo": true,
+          "hash": "29a40d56580a5366083461297773dbf146ec043d1156f432f5472cb3487f506b",
+          "size": 10196,
+          "asn": {
+            "ip": "23.235.212.152",
+            "asn": "22611",
+            "country": "US",
+            "description": "INMOTION - InMotion Hosting, Inc., US",
+            "name": "InMotion Hosting",
+            "route": "23.235.208.0/20"
+          },
+          "geoip": {
+            "country": "US",
+            "region": "",
+            "timezone": "America/Chicago",
+            "city": "",
+            "ll": [
+              37.751,
+              -97.822
+            ],
+            "country_name": "United States",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [
+      {
+        "name": "kkk",
+        "value": "1c1pig53haulubhedocv3p0jpt",
+        "domain": "motherless.com",
+        "path": "/",
+        "expires": 1803230227.48115,
+        "size": 29,
+        "httpOnly": true,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sameParty": false,
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      },
+      {
+        "name": "uniqid",
+        "value": "89699b3a1360ae0",
+        "domain": ".motherless.com",
+        "path": "/",
+        "expires": 1806340627.481269,
+        "size": 21,
+        "httpOnly": true,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sameParty": false,
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      },
+      {
+        "name": "PageViews",
+        "value": "2",
+        "domain": ".motherless.com",
+        "path": "/",
+        "expires": 1806340628.893794,
+        "size": 10,
+        "httpOnly": true,
+        "secure": false,
+        "session": false,
+        "priority": "Medium",
+        "sameParty": false,
+        "sourceScheme": "Secure",
+        "sourcePort": 443
+      }
+    ],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()",
+          "timestamp": 1771780631151.853,
+          "url": "https://litcosmetics.co.tz/tmp?id=be678a2525"
+        }
+      },
+      {
+        "message": {
+          "source": "other",
+          "level": "error",
+          "text": "The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. Please deliver the response using the HTTPS protocol. You can also use the 'localhost' origin instead. See https://www.w3.org/TR/powerful-features/#potentially-trustworthy-origin and https://html.spec.whatwg.org/#the-cross-origin-opener-policy-header.",
+          "timestamp": 1771780631177.703,
+          "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+          "line": 0
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-02-22T17:17:05.464Z",
+      "frameStartedLoading": "2026-02-22T17:17:05.490Z",
+      "frameNavigated": "2026-02-22T17:17:11.562Z",
+      "domContentEventFired": "2026-02-22T17:17:11.562Z",
+      "frameStoppedLoading": "2026-02-22T17:17:11.563Z"
+    },
+    "globals": [
+      {
+        "prop": "crashReport",
+        "type": "object"
+      }
+    ],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+        "to": "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+        "status": 307
+      },
+      {
+        "from": "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+        "to": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "status": 302
+      },
+      {
+        "from": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "to": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "status": 302
+      },
+      {
+        "from": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "to": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+        "status": 307
+      },
+      {
+        "from": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+        "to": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "status": 302
+      },
+      {
+        "from": "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "to": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+        "status": 302
+      }
+    ],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "23.235.212.152",
+      "185.107.81.233",
+      "34.117.197.73"
+    ],
+    "countries": [
+      "US",
+      "FR"
+    ],
+    "asns": [
+      "22611",
+      "43350",
+      "396982"
+    ],
+    "domains": [
+      "litcosmetics.co.tz",
+      "motherless.com",
+      "delivery.boardingroom.com"
+    ],
+    "servers": [
+      "Apache"
+    ],
+    "urls": [
+      "https://litcosmetics.co.tz/tmp?id=be678a2525",
+      "https://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+      "https://motherless.com/index/top?url=https://litcosmetics.co.tz/tmp?id=be678a2525",
+      "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+      "https://litcosmetics.co.tz/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "autodiscover.litcosmetics.co.tz",
+        "issuer": "R13",
+        "validFrom": 1769331802,
+        "validTo": 1777107801
+      }
+    ],
+    "hashes": [
+      "6c09a3f77e8a1ce36ffdf1bf0cff8aa9bb5c17616ba8f31db31d8b5946245362",
+      "29a40d56580a5366083461297773dbf146ec043d1156f432f5472cb3487f506b"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "motherless.com",
+            "rank": 242783
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "23.235.212.152",
+            "geoip": {
+              "country": "US",
+              "region": "",
+              "timezone": "America/Chicago",
+              "city": "",
+              "ll": [
+                37.751,
+                -97.822
+              ],
+              "country_name": "United States",
+              "metro": 0
+            }
+          },
+          {
+            "ip": "34.117.197.73",
+            "geoip": {
+              "country": "US",
+              "region": "MO",
+              "timezone": "America/Chicago",
+              "city": "Kansas City",
+              "ll": [
+                39.1027,
+                -94.5778
+              ],
+              "country_name": "United States",
+              "metro": 616
+            }
+          },
+          {
+            "ip": "185.107.81.233",
+            "geoip": {
+              "country": "FR",
+              "region": "NOR",
+              "timezone": "Europe/Paris",
+              "city": "Ouistreham",
+              "ll": [
+                49.2754,
+                -0.2502
+              ],
+              "country_name": "France",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "23.235.212.152",
+            "asn": "22611",
+            "country": "US",
+            "description": "INMOTION - InMotion Hosting, Inc., US",
+            "name": "InMotion Hosting",
+            "route": "23.235.208.0/20"
+          },
+          {
+            "ip": "34.117.197.73",
+            "asn": "396982",
+            "country": "US",
+            "description": "GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+            "name": "Google LLC",
+            "route": "34.117.0.0/16"
+          },
+          {
+            "ip": "185.107.81.233",
+            "asn": "43350",
+            "country": "NL",
+            "description": "NFORCE NForce Entertainment B.V., NL",
+            "name": "NFORCE NForce Entertainment B.V.",
+            "route": "185.107.80.0/22"
+          }
+        ]
+      },
+      "wappa": {
+        "data": []
+      },
+      "rdns": {
+        "data": [
+          {
+            "ip": "34.117.197.73",
+            "ptr": "73.197.117.34.bc.googleusercontent.com"
+          }
+        ]
+      }
+    }
+  },
+  "page": {
+    "asn": "AS22611",
+    "asnname": "INMOTION - InMotion Hosting, Inc., US",
+    "city": "",
+    "country": "US",
+    "domain": "litcosmetics.co.tz",
+    "ip": "23.235.212.152",
+    "server": "Apache",
+    "url": "https://litcosmetics.co.tz/tmp?id=be678a2525",
+    "redirected": "off-domain",
+    "apexDomainAgeDays": 150,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "Error 404 - Not Found",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 28,
+    "domainAgeDays": 150,
+    "tlsValidFrom": "2026-01-25T09:03:22.000Z",
+    "apexDomain": "litcosmetics.co.tz",
+    "tlsIssuer": "R13",
+    "status": "404"
+  },
+  "scanner": {
+    "country": "ca"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "23.235.212.152"
+        ],
+        "domain": "litcosmetics.co.tz",
+        "size": 7881,
+        "encodedSize": 8031,
+        "countries": [
+          "US"
+        ],
+        "index": 4,
+        "initiators": [],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "185.107.81.233"
+        ],
+        "domain": "motherless.com",
+        "size": 0,
+        "encodedSize": 821,
+        "countries": [
+          "FR"
+        ],
+        "index": 1,
+        "initiators": [],
+        "redirects": 2
+      },
+      {
+        "count": 2,
+        "ips": [
+          "34.117.197.73"
+        ],
+        "domain": "delivery.boardingroom.com",
+        "size": 0,
+        "encodedSize": 2217,
+        "countries": [
+          "US"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 2
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "delivery.boardingroom.com"
+        ],
+        "ip": "34.117.197.73",
+        "asn": {
+          "ip": "34.117.197.73",
+          "asn": "396982",
+          "country": "US",
+          "description": "GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+          "name": "Google LLC",
+          "route": "34.117.0.0/16"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "MO",
+          "timezone": "America/Chicago",
+          "city": "Kansas City",
+          "ll": [
+            39.1027,
+            -94.5778
+          ],
+          "country_name": "United States",
+          "metro": 616
+        },
+        "size": 0,
+        "encodedSize": 2217,
+        "countries": [
+          "US"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 2,
+        "count": null,
+        "rdns": {
+          "ip": "34.117.197.73",
+          "ptr": "73.197.117.34.bc.googleusercontent.com"
+        }
+      },
+      {
+        "requests": 2,
+        "domains": [
+          "motherless.com"
+        ],
+        "ip": "185.107.81.233",
+        "asn": {
+          "ip": "185.107.81.233",
+          "asn": "43350",
+          "country": "NL",
+          "description": "NFORCE NForce Entertainment B.V., NL",
+          "name": "NFORCE NForce Entertainment B.V.",
+          "route": "185.107.80.0/22"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "FR",
+          "region": "NOR",
+          "timezone": "Europe/Paris",
+          "city": "Ouistreham",
+          "ll": [
+            49.2754,
+            -0.2502
+          ],
+          "country_name": "France",
+          "metro": 0
+        },
+        "size": 0,
+        "encodedSize": 821,
+        "countries": [
+          "FR"
+        ],
+        "index": 1,
+        "ipv6": false,
+        "redirects": 2,
+        "count": null
+      },
+      {
+        "requests": 2,
+        "domains": [
+          "litcosmetics.co.tz"
+        ],
+        "ip": "23.235.212.152",
+        "asn": {
+          "ip": "23.235.212.152",
+          "asn": "22611",
+          "country": "US",
+          "description": "INMOTION - InMotion Hosting, Inc., US",
+          "name": "InMotion Hosting",
+          "route": "23.235.208.0/20"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "US",
+          "region": "",
+          "timezone": "America/Chicago",
+          "city": "",
+          "ll": [
+            37.751,
+            -97.822
+          ],
+          "country_name": "United States",
+          "metro": 0
+        },
+        "size": 7881,
+        "encodedSize": 8031,
+        "countries": [
+          "US"
+        ],
+        "index": 4,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 7881,
+        "encodedSize": 8031,
+        "ips": [
+          "23.235.212.152"
+        ],
+        "countries": [
+          "US"
+        ],
+        "securityState": {},
+        "protocol": "h2"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "23.235.212.152"
+        ],
+        "regDomain": "litcosmetics.co.tz",
+        "size": 7881,
+        "encodedSize": 8031,
+        "countries": [],
+        "index": 4,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": "US"
+          }
+        ],
+        "redirects": 0
+      },
+      {
+        "count": 2,
+        "ips": [
+          "185.107.81.233"
+        ],
+        "regDomain": "motherless.com",
+        "size": 0,
+        "encodedSize": 821,
+        "countries": [],
+        "index": 1,
+        "subDomains": [
+          {
+            "domain": "",
+            "country": "FR"
+          }
+        ],
+        "redirects": 2
+      },
+      {
+        "count": 2,
+        "ips": [
+          "34.117.197.73"
+        ],
+        "regDomain": "boardingroom.com",
+        "size": 0,
+        "encodedSize": 2217,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "delivery",
+            "country": "US"
+          }
+        ],
+        "redirects": 2
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 7645,
+        "encodedSize": 7713,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "23.235.212.152"
+        ],
+        "type": "Other",
+        "compression": "1.0",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 236,
+        "encodedSize": 318,
+        "latency": 0,
+        "countries": [
+          "US"
+        ],
+        "ips": [
+          "23.235.212.152"
+        ],
+        "type": "Document",
+        "compression": "0.7",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 7881,
+        "encodedSize": 8031,
+        "ips": [
+          "23.235.212.152"
+        ],
+        "countries": [
+          "US"
+        ],
+        "server": "Apache"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 7881,
+        "encodedSize": 8031,
+        "ips": [
+          "23.235.212.152"
+        ],
+        "countries": [
+          "US"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_128_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 2
+  },
+  "submitter": {
+    "country": "BE"
+  },
+  "task": {
+    "method": "api",
+    "source": "ef110507",
+    "tags": [],
+    "time": "2026-02-22T17:17:18.241Z",
+    "url": "http://delivery.boardingroom.com/QALNYSWIG?id=179510=IR8FBg5cDFAESldbWgYPAVcDUlYFBQEFAARXDlMAUQZQWgYOXwMKUgYPUQAFVw8OUQFIAFYFU1QAUAAPCwhRWwZWUFRYAAsCUg9dDlEBCFRfBlAFAgRXBFxXXgZRBVZVWgVXVVoHD1YGUAQAAFddUlUGAR8BAlQGC1ZUBQQDClRVVg0OARlRFUBGXxdMVV1bD0RREUkbAFpYFwJfXFZBDQ0OG1RWCBYwdXorYTBmcXBZW1AfRgY=&fl=ChdBR0pfFk5ZWRFQBkNUUhVBGgBfWE1cVwEDTh1FXBI=&ext=dXJsPWh0dHBzOi8vbGl0Y29zbWV0aWNzLmNvLnR6L3RtcD9pZD1iZTY3OGEyNTI1",
+    "uuid": "019c865a-ccda-71c6-a460-3237b28d9d37",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019c865a-ccda-71c6-a460-3237b28d9d37/",
+    "screenshotURL": "https://urlscan.io/screenshots/019c865a-ccda-71c6-a460-3237b28d9d37.png",
+    "domURL": "https://urlscan.io/dom/019c865a-ccda-71c6-a460-3237b28d9d37/",
+    "domain": "delivery.boardingroom.com",
+    "apexDomain": "boardingroom.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": 35,
+      "malicious": true,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
