@@ -1,0 +1,707 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+          "loaderId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+          "documentURL": "http://www.planetsuzy.org/",
+          "request": {
+            "url": "http://www.planetsuzy.org/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 15852326.683306,
+          "wallTime": 1785461063.535781,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "https://www.planetsuzy.org/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "http://www.planetsuzy.org/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "secure"
+          },
+          "type": "Document",
+          "frameId": "2C45824889EF9FEE4E0285D66FD85EB0",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+            "loaderId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+            "documentURL": "http://www.planetsuzy.org/",
+            "request": {
+              "url": "http://www.planetsuzy.org/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 15852323.681811,
+            "wallTime": 1785461060.534279,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "2C45824889EF9FEE4E0285D66FD85EB0",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+            "loaderId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+            "documentURL": "https://www.planetsuzy.org/",
+            "request": {
+              "url": "https://www.planetsuzy.org/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 15852323.682396,
+            "wallTime": 1785461060.534868,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://www.planetsuzy.org/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://www.planetsuzy.org/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "2C45824889EF9FEE4E0285D66FD85EB0",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+            "loaderId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+            "documentURL": "http://www.planetsuzy.org/",
+            "request": {
+              "url": "http://www.planetsuzy.org/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 15852326.683306,
+            "wallTime": 1785461063.535781,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "https://www.planetsuzy.org/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "http://www.planetsuzy.org/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "secure"
+            },
+            "type": "Document",
+            "frameId": "2C45824889EF9FEE4E0285D66FD85EB0",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 1319,
+          "dataLength": 1146,
+          "requestId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+          "type": "Document",
+          "response": {
+            "url": "http://www.planetsuzy.org/",
+            "status": 502,
+            "statusText": "Bad Gateway",
+            "headers": {
+              "Connection": "keep-alive",
+              "Content-Length": "1146",
+              "Content-Type": "text/html",
+              "Date": "Fri, 31 Jul 2026 01:24:23 GMT",
+              "ETag": "\"6a64b38e-47a\"",
+              "Server": "nginx"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.246",
+            "remotePort": 80,
+            "encodedDataLength": 173,
+            "timing": {
+              "requestTime": 15852326.683746,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.086,
+              "sendEnd": 0.123,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 34.175,
+              "receiveHeadersEnd": 35.287
+            },
+            "responseTime": 1785461063570.385,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "insecure"
+          },
+          "hasExtraInfo": true,
+          "hash": "4d69a08623a983e9fae7a88949feccea37202aa00381e2d1e751a6053baf2a61",
+          "size": 1146,
+          "asn": {
+            "ip": "88.80.24.246",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "2258056.2",
+          "loaderId": "1E49C8DAC8C20E0533A1C60BF9B4DCDA",
+          "documentURL": "http://www.planetsuzy.org/",
+          "request": {
+            "url": "http://www.planetsuzy.org/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+              "Referer": "http://www.planetsuzy.org/"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 15852326.730698,
+          "wallTime": 1785461063.583181,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "2C45824889EF9FEE4E0285D66FD85EB0",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 360,
+          "dataLength": 548,
+          "requestId": "2258056.2",
+          "type": "Other",
+          "response": {
+            "url": "http://www.planetsuzy.org/favicon.ico",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Transfer-Encoding": "chunked",
+              "Content-Encoding": "gzip",
+              "Date": "Fri, 31 Jul 2026 01:24:23 GMT",
+              "Content-Type": "text/html",
+              "Server": "nginx",
+              "Connection": "keep-alive"
+            },
+            "mimeType": "text/html",
+            "charset": "",
+            "remoteIPAddress": "88.80.24.246",
+            "remotePort": 80,
+            "encodedDataLength": 179,
+            "timing": {
+              "requestTime": 15852326.7311,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.098,
+              "sendEnd": 0.13,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 34.194,
+              "receiveHeadersEnd": 35.327
+            },
+            "responseTime": 1785461063617.758,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "insecure"
+          },
+          "hasExtraInfo": true,
+          "hash": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+          "size": 548,
+          "asn": {
+            "ip": "88.80.24.246",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          },
+          "geoip": {
+            "country": "SE",
+            "region": "",
+            "timezone": "Europe/Stockholm",
+            "city": "",
+            "ll": [
+              59.3247,
+              18.056
+            ],
+            "country_name": "Sweden",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 502 (Bad Gateway)",
+          "timestamp": 1785461063574.147,
+          "url": "http://www.planetsuzy.org/"
+        }
+      },
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1785461063619.404,
+          "url": "http://www.planetsuzy.org/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "beginNavigation": "2026-07-31T01:24:20.531Z",
+      "frameStartedLoading": "2026-07-31T01:24:20.534Z",
+      "frameNavigated": "2026-07-31T01:24:23.574Z",
+      "domContentEventFired": "2026-07-31T01:24:23.582Z",
+      "frameStoppedLoading": "2026-07-31T01:24:23.583Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://www.planetsuzy.org/",
+        "to": "https://www.planetsuzy.org/",
+        "status": 307
+      },
+      {
+        "from": "https://www.planetsuzy.org/",
+        "to": "http://www.planetsuzy.org/",
+        "status": 307
+      }
+    ],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "88.80.24.246"
+    ],
+    "countries": [
+      "SE"
+    ],
+    "asns": [
+      "33837"
+    ],
+    "domains": [
+      "www.planetsuzy.org"
+    ],
+    "servers": [
+      "nginx"
+    ],
+    "urls": [
+      "http://www.planetsuzy.org/",
+      "http://www.planetsuzy.org/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [],
+    "hashes": [
+      "4d69a08623a983e9fae7a88949feccea37202aa00381e2d1e751a6053baf2a61",
+      "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": [
+          {
+            "hostname": "www.planetsuzy.org",
+            "rank": 355665
+          }
+        ]
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "88.80.24.246",
+            "geoip": {
+              "country": "SE",
+              "region": "",
+              "timezone": "Europe/Stockholm",
+              "city": "",
+              "ll": [
+                59.3247,
+                18.056
+              ],
+              "country_name": "Sweden",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "88.80.24.246",
+            "asn": "33837",
+            "country": "SE",
+            "description": "PRQ-AS Fredrik Holmqvist, SE",
+            "name": "PRQ-AS Fredrik Holmqvist",
+            "route": "88.80.16.0/20"
+          }
+        ]
+      },
+      "wappa": {
+        "data": []
+      },
+      "rdns": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS33837",
+    "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+    "city": "",
+    "country": "SE",
+    "domain": "www.planetsuzy.org",
+    "ip": "88.80.24.246",
+    "server": "nginx",
+    "url": "http://www.planetsuzy.org/",
+    "apexDomainAgeDays": 3332,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "Technical Difficulties",
+    "domainAgeDays": 3433,
+    "umbrellaRank": 355665,
+    "apexDomain": "planetsuzy.org",
+    "status": "502"
+  },
+  "scanner": {
+    "country": "se"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.246"
+        ],
+        "domain": "www.planetsuzy.org",
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "www.planetsuzy.org"
+        ],
+        "ip": "88.80.24.246",
+        "asn": {
+          "ip": "88.80.24.246",
+          "asn": "33837",
+          "country": "SE",
+          "description": "PRQ-AS Fredrik Holmqvist, SE",
+          "name": "PRQ-AS Fredrik Holmqvist",
+          "route": "88.80.16.0/20"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "SE",
+          "region": "",
+          "timezone": "Europe/Stockholm",
+          "city": "",
+          "ll": [
+            59.3247,
+            18.056
+          ],
+          "country_name": "Sweden",
+          "metro": 0
+        },
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [
+          "SE"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.246"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "88.80.24.246"
+        ],
+        "regDomain": "planetsuzy.org",
+        "size": 1694,
+        "encodedSize": 1679,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "www",
+            "country": "SE"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 548,
+        "encodedSize": 360,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.246"
+        ],
+        "type": "Other",
+        "compression": "1.5",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 1146,
+        "encodedSize": 1319,
+        "latency": 0,
+        "countries": [
+          "SE"
+        ],
+        "ips": [
+          "88.80.24.246"
+        ],
+        "type": "Document",
+        "compression": "0.9",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 0,
+    "secureRequests": 0,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.246"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "server": "nginx"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 1694,
+        "encodedSize": 1679,
+        "ips": [
+          "88.80.24.246"
+        ],
+        "countries": [
+          "SE"
+        ],
+        "protocols": {},
+        "securityState": "insecure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "US"
+  },
+  "task": {
+    "method": "api",
+    "source": "fce2f1de",
+    "tags": [
+      "hybridanalysis"
+    ],
+    "time": "2026-07-31T01:24:29.808Z",
+    "url": "http://www.planetsuzy.org/",
+    "uuid": "019fb5c5-b383-765f-843a-68b707e74f01",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019fb5c5-b383-765f-843a-68b707e74f01/",
+    "screenshotURL": "https://urlscan.io/screenshots/019fb5c5-b383-765f-843a-68b707e74f01.png",
+    "domURL": "https://urlscan.io/dom/019fb5c5-b383-765f-843a-68b707e74f01/",
+    "domain": "www.planetsuzy.org",
+    "apexDomain": "planetsuzy.org"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -96,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
