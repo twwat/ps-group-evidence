@@ -1,0 +1,17 @@
+daftporn.com - VirusTotal relations page, Subdomains (as pasted by the user)
+Subdomain | Detections | IPs
+com.daftporn.com | 0/92 | 185.107.91.237
+2fwww.daftporn.com | 0/92 | 37.128.144.49
+w.daftporn.com | 0/92 | 37.128.144.49
+deaddrop-02.daftporn.com | 0/92 | 37.128.144.49
+beta3.daftporn.com | 0/92 | 37.128.144.49
+mail.daftporn.com | 0/92 | 81.4.96.159
+ww38.daftporn.com | 0/92 | 37.128.144.49
+ww.daftporn.com | 0/92 | 37.128.144.49
+fwww.daftporn.com | 0/92 | 37.128.144.49
+deck-1.daftporn.com | 0/92 | 37.128.144.49
+shop.daftporn.com | 0/92 | 37.128.144.49
+wwww.daftporn.com | 0/92 | 37.128.144.49
+virus.daftporn.com | 0/92 | 37.128.144.49
+daftporn.com | 1/92 | 185.107.91.237, 37.128.144.49, 85.158.254.111
+www.daftporn.com | 0/92 | 185.107.91.237, 37.128.144.49, 85.158.254.111
