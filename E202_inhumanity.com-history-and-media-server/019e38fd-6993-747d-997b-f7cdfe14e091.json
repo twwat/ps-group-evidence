@@ -1,0 +1,776 @@
+{
+  "data": {
+    "requests": [
+      {
+        "request": {
+          "requestId": "15F4977A076E3A502009851CD57D21B3",
+          "loaderId": "15F4977A076E3A502009851CD57D21B3",
+          "documentURL": "https://media.inhumanity.com/",
+          "request": {
+            "url": "https://media.inhumanity.com/",
+            "method": "GET",
+            "headers": {
+              "Upgrade-Insecure-Requests": "1",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "VeryHigh",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 40996218.273757,
+          "wallTime": 1779072592.424729,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "redirectResponse": {
+            "url": "http://media.inhumanity.com/",
+            "status": 307,
+            "statusText": "Temporary Redirect",
+            "headers": {
+              "Location": "https://media.inhumanity.com/",
+              "Non-Authoritative-Reason": "HttpsUpgrades"
+            },
+            "mimeType": "",
+            "charset": "",
+            "remoteIPAddress": "",
+            "remotePort": 0,
+            "encodedDataLength": 0,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+            "securityState": "insecure"
+          },
+          "type": "Document",
+          "frameId": "5D7AF238B104FF209733381E6DC684F8",
+          "hasUserGesture": false,
+          "primaryRequest": true
+        },
+        "requests": [
+          {
+            "requestId": "15F4977A076E3A502009851CD57D21B3",
+            "loaderId": "15F4977A076E3A502009851CD57D21B3",
+            "documentURL": "http://media.inhumanity.com/",
+            "request": {
+              "url": "http://media.inhumanity.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 40996218.272537,
+            "wallTime": 1779072592.423505,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "type": "Document",
+            "frameId": "5D7AF238B104FF209733381E6DC684F8",
+            "hasUserGesture": false
+          },
+          {
+            "requestId": "15F4977A076E3A502009851CD57D21B3",
+            "loaderId": "15F4977A076E3A502009851CD57D21B3",
+            "documentURL": "https://media.inhumanity.com/",
+            "request": {
+              "url": "https://media.inhumanity.com/",
+              "method": "GET",
+              "headers": {
+                "Upgrade-Insecure-Requests": "1",
+                "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
+              },
+              "mixedContentType": "none",
+              "initialPriority": "VeryHigh",
+              "referrerPolicy": "strict-origin-when-cross-origin",
+              "isSameSite": true
+            },
+            "timestamp": 40996218.273757,
+            "wallTime": 1779072592.424729,
+            "initiator": {
+              "type": "other"
+            },
+            "redirectHasExtraInfo": false,
+            "redirectResponse": {
+              "url": "http://media.inhumanity.com/",
+              "status": 307,
+              "statusText": "Temporary Redirect",
+              "headers": {
+                "Location": "https://media.inhumanity.com/",
+                "Non-Authoritative-Reason": "HttpsUpgrades"
+              },
+              "mimeType": "",
+              "charset": "",
+              "remoteIPAddress": "",
+              "remotePort": 0,
+              "encodedDataLength": 0,
+              "protocol": "http/1.1",
+              "alternateProtocolUsage": "alternativeJobWonWithoutRace",
+              "securityState": "insecure"
+            },
+            "type": "Document",
+            "frameId": "5D7AF238B104FF209733381E6DC684F8",
+            "hasUserGesture": false
+          }
+        ],
+        "response": {
+          "encodedDataLength": 581,
+          "dataLength": 326,
+          "requestId": "15F4977A076E3A502009851CD57D21B3",
+          "type": "Document",
+          "response": {
+            "url": "https://media.inhumanity.com/",
+            "status": 403,
+            "statusText": "Forbidden",
+            "headers": {
+              "Connection": "Keep-Alive",
+              "Content-Length": "326",
+              "Content-Type": "text/html; charset=iso-8859-1",
+              "Date": "Mon, 18 May 2026 02:53:36 GMT",
+              "Keep-Alive": "timeout=5, max=100",
+              "Server": "Apache/2.4.67 (Debian)",
+              "Strict-Transport-Security": "max-age=0"
+            },
+            "mimeType": "text/html",
+            "charset": "iso-8859-1",
+            "remoteIPAddress": "193.233.135.56",
+            "remotePort": 443,
+            "encodedDataLength": 255,
+            "timing": {
+              "requestTime": 40996218.274431,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": 0.234,
+              "dnsEnd": 2.207,
+              "connectStart": 2.31,
+              "connectEnd": 212.616,
+              "sslStart": 105.429,
+              "sslEnd": 212.603,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 212.781,
+              "sendEnd": 212.914,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 321.823,
+              "receiveHeadersEnd": 323.063
+            },
+            "responseTime": 1779072592747.215,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "edp502jd.inhumanity.com",
+              "sanList": [
+                "cdn.inhumanity.com",
+                "cdnv.inhumanity.com",
+                "edp502jd.inhumanity.com",
+                "media.inhumanity.com"
+              ],
+              "issuer": "E7",
+              "validFrom": 1776424689,
+              "validTo": 1784200688,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "IPng Networks 'Gouda2026h2'",
+                  "logId": "1A8B9D6B0FFEBF81B47939C6D2310A86D6D102D4F046E2182C9DE35F5E2625EF",
+                  "timestamp": 1776428199700,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402203CAD2B7FC644FC2C055AC95A2BC8644AFDFB041283275C258878A2596234B3E702205F06B5C4BF23B772651764D935BF95DA890F945373C5CFDC07501B38948564D6"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h2'",
+                  "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+                  "timestamp": 1776428199708,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220344F6F3841F2C5A7F3AA67E666B4A09BFC8CD8376FEB69591420946DAB3092FD0220271F2562749F44AF56E3DB934339E1598B7A917F777D6C7A5ED79C3C36C32E61"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "eb1e67758bd674411fcac64035c4bd623d61a4230c295b9e0e59785297f8fed0",
+          "size": 326,
+          "asn": {
+            "ip": "193.233.135.56",
+            "asn": "215206",
+            "country": "RU",
+            "description": "KAS-as KHOMUTOV ARTEM SERGEEVICH, RU",
+            "name": "KAS-as KHOMUTOV ARTEM SERGEEVICH",
+            "route": "193.233.135.0/24"
+          },
+          "geoip": {
+            "country": "RU",
+            "region": "",
+            "timezone": "Europe/Moscow",
+            "city": "",
+            "ll": [
+              55.7386,
+              37.6068
+            ],
+            "country_name": "Russian Federation",
+            "metro": 0
+          }
+        }
+      },
+      {
+        "request": {
+          "requestId": "2090653.2",
+          "loaderId": "15F4977A076E3A502009851CD57D21B3",
+          "documentURL": "https://media.inhumanity.com/",
+          "request": {
+            "url": "https://media.inhumanity.com/favicon.ico",
+            "method": "GET",
+            "headers": {
+              "sec-ch-ua-platform": "\"Linux\"",
+              "Referer": "https://media.inhumanity.com/",
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+              "sec-ch-ua": "\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not-A.Brand\";v=\"24\"",
+              "sec-ch-ua-mobile": "?0"
+            },
+            "mixedContentType": "none",
+            "initialPriority": "High",
+            "referrerPolicy": "strict-origin-when-cross-origin",
+            "isSameSite": true
+          },
+          "timestamp": 40996218.691949,
+          "wallTime": 1779072592.842939,
+          "initiator": {
+            "type": "other"
+          },
+          "redirectHasExtraInfo": false,
+          "type": "Other",
+          "frameId": "5D7AF238B104FF209733381E6DC684F8",
+          "hasUserGesture": false
+        },
+        "response": {
+          "encodedDataLength": 1439,
+          "dataLength": 764,
+          "requestId": "2090653.2",
+          "type": "Other",
+          "response": {
+            "url": "https://media.inhumanity.com/favicon.ico",
+            "status": 404,
+            "statusText": "Not Found",
+            "headers": {
+              "Access-Control-Max-Age": "600",
+              "Access-Control-Expose-Headers": "Content-Range, Date, Etag, Cache-Control, Last-Modified",
+              "ETag": "\"2fc-57652b003fb00\"",
+              "Access-Control-Allow-Methods": "HEAD, GET, OPTIONS",
+              "Keep-Alive": "timeout=5, max=99",
+              "Date": "Mon, 18 May 2026 02:53:36 GMT",
+              "Last-Modified": "Thu, 20 Sep 2018 19:39:56 GMT",
+              "Content-Type": "image/jpeg",
+              "Access-Control-Allow-Headers": "Content-Type, Origin, Accept, Range, Cache-Control",
+              "Strict-Transport-Security": "max-age=0",
+              "Cache-Control": "max-age=3024000, public",
+              "Timing-Allow-Origin": "*",
+              "Connection": "Keep-Alive",
+              "Accept-Ranges": "bytes",
+              "Access-Control-Allow-Origin": "*",
+              "Content-Length": "764",
+              "Server": "Apache/2.4.67 (Debian)"
+            },
+            "mimeType": "image/jpeg",
+            "charset": "",
+            "remoteIPAddress": "193.233.135.56",
+            "remotePort": 443,
+            "encodedDataLength": 675,
+            "timing": {
+              "requestTime": 40996218.692601,
+              "proxyStart": -1,
+              "proxyEnd": -1,
+              "dnsStart": -1,
+              "dnsEnd": -1,
+              "connectStart": -1,
+              "connectEnd": -1,
+              "sslStart": -1,
+              "sslEnd": -1,
+              "workerStart": -1,
+              "workerReady": -1,
+              "workerFetchStart": -1,
+              "workerRespondWithSettled": -1,
+              "sendStart": 0.227,
+              "sendEnd": 0.325,
+              "pushStart": 0,
+              "pushEnd": 0,
+              "receiveHeadersStart": 102.838,
+              "receiveHeadersEnd": 103.043
+            },
+            "responseTime": 1779072592946.4,
+            "protocol": "http/1.1",
+            "alternateProtocolUsage": "unspecifiedReason",
+            "securityState": "secure",
+            "securityDetails": {
+              "protocol": "TLS 1.3",
+              "keyExchange": "",
+              "keyExchangeGroup": "X25519",
+              "cipher": "AES_128_GCM",
+              "certificateId": 0,
+              "subjectName": "edp502jd.inhumanity.com",
+              "sanList": [
+                "cdn.inhumanity.com",
+                "cdnv.inhumanity.com",
+                "edp502jd.inhumanity.com",
+                "media.inhumanity.com"
+              ],
+              "issuer": "E7",
+              "validFrom": 1776424689,
+              "validTo": 1784200688,
+              "signedCertificateTimestampList": [
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "IPng Networks 'Gouda2026h2'",
+                  "logId": "1A8B9D6B0FFEBF81B47939C6D2310A86D6D102D4F046E2182C9DE35F5E2625EF",
+                  "timestamp": 1776428199700,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "304402203CAD2B7FC644FC2C055AC95A2BC8644AFDFB041283275C258878A2596234B3E702205F06B5C4BF23B772651764D935BF95DA890F945373C5CFDC07501B38948564D6"
+                },
+                {
+                  "status": "Verified",
+                  "origin": "Embedded in certificate",
+                  "logDescription": "Sectigo 'Elephant2026h2'",
+                  "logId": "AF67883B57B04EDD8FA6D97EF62EA8EB810AC77160F0245E55D60C2FE785873A",
+                  "timestamp": 1776428199708,
+                  "hashAlgorithm": "SHA-256",
+                  "signatureAlgorithm": "ECDSA",
+                  "signatureData": "30440220344F6F3841F2C5A7F3AA67E666B4A09BFC8CD8376FEB69591420946DAB3092FD0220271F2562749F44AF56E3DB934339E1598B7A917F777D6C7A5ED79C3C36C32E61"
+                }
+              ],
+              "certificateTransparencyCompliance": "compliant",
+              "serverSignatureAlgorithm": 1027,
+              "encryptedClientHello": false
+            },
+            "securityHeaders": [
+              {
+                "name": "Strict-Transport-Security",
+                "value": "max-age=0"
+              }
+            ]
+          },
+          "hasExtraInfo": true,
+          "hash": "9734f6435a7e3fe93d4e89d0168f2c48eca9d32074c39e5871c914e66ddfec1c",
+          "size": 1020,
+          "asn": {
+            "ip": "193.233.135.56",
+            "asn": "215206",
+            "country": "RU",
+            "description": "KAS-as KHOMUTOV ARTEM SERGEEVICH, RU",
+            "name": "KAS-as KHOMUTOV ARTEM SERGEEVICH",
+            "route": "193.233.135.0/24"
+          },
+          "geoip": {
+            "country": "RU",
+            "region": "",
+            "timezone": "Europe/Moscow",
+            "city": "",
+            "ll": [
+              55.7386,
+              37.6068
+            ],
+            "country_name": "Russian Federation",
+            "metro": 0
+          }
+        }
+      }
+    ],
+    "cookies": [],
+    "console": [
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+          "timestamp": 1779072592804.242,
+          "url": "https://media.inhumanity.com/"
+        }
+      },
+      {
+        "message": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+          "timestamp": 1779072592948.304,
+          "url": "https://media.inhumanity.com/favicon.ico"
+        }
+      }
+    ],
+    "links": [],
+    "timing": {
+      "domContentEventFired": "2026-05-18T02:49:52.834Z",
+      "frameStoppedLoading": "2026-05-18T02:49:52.841Z",
+      "beginNavigation": "2026-05-18T02:49:52.416Z",
+      "frameStartedLoading": "2026-05-18T02:49:52.423Z",
+      "frameNavigated": "2026-05-18T02:49:52.804Z"
+    },
+    "globals": [],
+    "storages": [],
+    "websockets": [],
+    "clipboard": [],
+    "redirects": [
+      {
+        "from": "http://media.inhumanity.com/",
+        "to": "https://media.inhumanity.com/",
+        "status": 307
+      }
+    ],
+    "identifiers": [],
+    "inputNames": [],
+    "inputTypes": []
+  },
+  "labels": [],
+  "lists": {
+    "ips": [
+      "193.233.135.56"
+    ],
+    "countries": [
+      "RU"
+    ],
+    "asns": [
+      "215206"
+    ],
+    "domains": [
+      "media.inhumanity.com"
+    ],
+    "servers": [
+      "Apache/2.4.67 (Debian)"
+    ],
+    "urls": [
+      "https://media.inhumanity.com/",
+      "https://media.inhumanity.com/favicon.ico"
+    ],
+    "linkDomains": [],
+    "certificates": [
+      {
+        "subjectName": "edp502jd.inhumanity.com",
+        "issuer": "E7",
+        "validFrom": 1776424689,
+        "validTo": 1784200688
+      }
+    ],
+    "hashes": [
+      "eb1e67758bd674411fcac64035c4bd623d61a4230c295b9e0e59785297f8fed0",
+      "9734f6435a7e3fe93d4e89d0168f2c48eca9d32074c39e5871c914e66ddfec1c"
+    ]
+  },
+  "meta": {
+    "processors": {
+      "umbrella": {
+        "data": []
+      },
+      "geoip": {
+        "data": [
+          {
+            "ip": "193.233.135.56",
+            "geoip": {
+              "country": "RU",
+              "region": "",
+              "timezone": "Europe/Moscow",
+              "city": "",
+              "ll": [
+                55.7386,
+                37.6068
+              ],
+              "country_name": "Russian Federation",
+              "metro": 0
+            }
+          }
+        ]
+      },
+      "asn": {
+        "data": [
+          {
+            "ip": "193.233.135.56",
+            "asn": "215206",
+            "country": "RU",
+            "description": "KAS-as KHOMUTOV ARTEM SERGEEVICH, RU",
+            "name": "KAS-as KHOMUTOV ARTEM SERGEEVICH",
+            "route": "193.233.135.0/24"
+          }
+        ]
+      },
+      "rdns": {
+        "data": []
+      },
+      "wappa": {
+        "data": []
+      }
+    }
+  },
+  "page": {
+    "asn": "AS215206",
+    "asnname": "KAS-as KHOMUTOV ARTEM SERGEEVICH, RU",
+    "city": "",
+    "country": "RU",
+    "domain": "media.inhumanity.com",
+    "ip": "193.233.135.56",
+    "server": "Apache/2.4.67 (Debian)",
+    "url": "https://media.inhumanity.com/",
+    "redirected": "https-only",
+    "apexDomainAgeDays": 3965,
+    "language": "en",
+    "mimeType": "text/html",
+    "title": "403 Forbidden",
+    "tlsValidDays": 89,
+    "tlsAgeDays": 30,
+    "domainAgeDays": 2389,
+    "tlsValidFrom": "2026-04-17T11:18:09.000Z",
+    "apexDomain": "inhumanity.com",
+    "tlsIssuer": "E7",
+    "status": "403"
+  },
+  "scanner": {
+    "country": "ca"
+  },
+  "stats": {
+    "IPv6Percentage": 0,
+    "adBlocked": 0,
+    "domainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "193.233.135.56"
+        ],
+        "domain": "media.inhumanity.com",
+        "size": 1090,
+        "encodedSize": 2020,
+        "countries": [
+          "RU"
+        ],
+        "index": 0,
+        "initiators": [],
+        "redirects": 0
+      }
+    ],
+    "ipStats": [
+      {
+        "requests": 2,
+        "domains": [
+          "media.inhumanity.com"
+        ],
+        "ip": "193.233.135.56",
+        "asn": {
+          "ip": "193.233.135.56",
+          "asn": "215206",
+          "country": "RU",
+          "description": "KAS-as KHOMUTOV ARTEM SERGEEVICH, RU",
+          "name": "KAS-as KHOMUTOV ARTEM SERGEEVICH",
+          "route": "193.233.135.0/24"
+        },
+        "dns": {},
+        "geoip": {
+          "country": "RU",
+          "region": "",
+          "timezone": "Europe/Moscow",
+          "city": "",
+          "ll": [
+            55.7386,
+            37.6068
+          ],
+          "country_name": "Russian Federation",
+          "metro": 0
+        },
+        "size": 1090,
+        "encodedSize": 2020,
+        "countries": [
+          "RU"
+        ],
+        "index": 0,
+        "ipv6": false,
+        "redirects": 0,
+        "count": null
+      }
+    ],
+    "malicious": 0,
+    "protocolStats": [
+      {
+        "count": 2,
+        "size": 1090,
+        "encodedSize": 2020,
+        "ips": [
+          "193.233.135.56"
+        ],
+        "countries": [
+          "RU"
+        ],
+        "securityState": {},
+        "protocol": "http/1.1"
+      }
+    ],
+    "regDomainStats": [
+      {
+        "count": 2,
+        "ips": [
+          "193.233.135.56"
+        ],
+        "regDomain": "inhumanity.com",
+        "size": 1090,
+        "encodedSize": 2020,
+        "countries": [],
+        "index": 0,
+        "subDomains": [
+          {
+            "domain": "media",
+            "country": "RU"
+          }
+        ],
+        "redirects": 0
+      }
+    ],
+    "resourceStats": [
+      {
+        "count": 1,
+        "size": 764,
+        "encodedSize": 1439,
+        "latency": 0,
+        "countries": [
+          "RU"
+        ],
+        "ips": [
+          "193.233.135.56"
+        ],
+        "type": "Other",
+        "compression": "0.5",
+        "percentage": 50
+      },
+      {
+        "count": 1,
+        "size": 326,
+        "encodedSize": 581,
+        "latency": 0,
+        "countries": [
+          "RU"
+        ],
+        "ips": [
+          "193.233.135.56"
+        ],
+        "type": "Document",
+        "compression": "0.6",
+        "percentage": 50
+      }
+    ],
+    "securePercentage": 100,
+    "secureRequests": 2,
+    "serverStats": [
+      {
+        "count": 2,
+        "size": 1090,
+        "encodedSize": 2020,
+        "ips": [
+          "193.233.135.56"
+        ],
+        "countries": [
+          "RU"
+        ],
+        "server": "Apache/2.4.67 (Debian)"
+      }
+    ],
+    "tlsStats": [
+      {
+        "count": 2,
+        "size": 1090,
+        "encodedSize": 2020,
+        "ips": [
+          "193.233.135.56"
+        ],
+        "countries": [
+          "RU"
+        ],
+        "protocols": {
+          "TLS 1.3 /  / AES_128_GCM": 2
+        },
+        "securityState": "secure"
+      }
+    ],
+    "totalLinks": 0,
+    "uniqCountries": 1
+  },
+  "submitter": {
+    "country": "CA"
+  },
+  "task": {
+    "method": "manual",
+    "source": "c9a11511",
+    "tags": [],
+    "time": "2026-05-18T02:49:58.975Z",
+    "url": "http://media.inhumanity.com/",
+    "uuid": "019e38fd-6993-747d-997b-f7cdfe14e091",
+    "visibility": "public",
+    "reportURL": "https://urlscan.io/result/019e38fd-6993-747d-997b-f7cdfe14e091/",
+    "screenshotURL": "https://urlscan.io/screenshots/019e38fd-6993-747d-997b-f7cdfe14e091.png",
+    "domURL": "https://urlscan.io/dom/019e38fd-6993-747d-997b-f7cdfe14e091/",
+    "domain": "media.inhumanity.com",
+    "apexDomain": "inhumanity.com"
+  },
+  "verdicts": {
+    "overall": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": true
+    },
+    "urlscan": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "tags": [],
+      "malicious": false,
+      "hasVerdicts": false
+    },
+    "engines": {
+      "score": -95,
+      "malicious": false,
+      "categories": [],
+      "enginesTotal": 0,
+      "maliciousTotal": 0,
+      "benignTotal": 0,
+      "maliciousVerdicts": [],
+      "benignVerdicts": [],
+      "hasVerdicts": true,
+      "tags": [
+        "urlscan-ml",
+        "urlscan-ml-60c5e22"
+      ]
+    },
+    "community": {
+      "score": 0,
+      "categories": [],
+      "brands": [],
+      "votesTotal": 0,
+      "votesMalicious": 0,
+      "votesBenign": 0,
+      "malicious": false,
+      "hasVerdicts": false
+    }
+  }
+}
