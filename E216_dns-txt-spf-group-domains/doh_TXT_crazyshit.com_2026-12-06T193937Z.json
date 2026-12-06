@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"crazyshit.com.","type":16}],"Answer":[{"name":"crazyshit.com.","type":16,"TTL":300,"data":"v=spf1 ip4:195.47.238.36 ip4:195.47.238.41 include:_spf.no-ack.net ~all"}],"Comment":"Response from 162.159.38.214."}
