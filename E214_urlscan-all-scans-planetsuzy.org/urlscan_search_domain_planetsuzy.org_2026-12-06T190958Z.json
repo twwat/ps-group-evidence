@@ -1,0 +1,901 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-12-03T20:52:15.342Z",
+        "uuid": "01a23dad-2bb4-732f-b907-fdff6ee8b649",
+        "url": "http://www.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 0,
+        "dataLength": 0,
+        "encodedDataLength": 0,
+        "requests": 1
+      },
+      "page": {
+        "domainAgeDays": 3558,
+        "domain": "www.planetsuzy.org",
+        "apexDomainAgeDays": 3458,
+        "apexDomain": "planetsuzy.org",
+        "url": "http://www.planetsuzy.org/"
+      },
+      "labels": [],
+      "_id": "01a23dad-2bb4-732f-b907-fdff6ee8b649",
+      "_score": null,
+      "sort": [
+        1796331135342,
+        "01a23dad-2bb4-732f-b907-fdff6ee8b649"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23dad-2bb4-732f-b907-fdff6ee8b649/",
+      "screenshot": "https://urlscan.io/screenshots/01a23dad-2bb4-732f-b907-fdff6ee8b649.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-10-09T19:47:43.436Z",
+        "uuid": "01a12234-2b04-7379-ba06-7e5ac78843b4",
+        "url": "http://www.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 3,
+        "dataLength": 314558,
+        "encodedDataLength": 108290,
+        "requests": 31
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "ip": "88.80.24.246",
+        "apexDomainAgeDays": 3403,
+        "mimeType": "text/html",
+        "url": "http://www.planetsuzy.org/",
+        "domainAgeDays": 3503,
+        "domain": "www.planetsuzy.org",
+        "umbrellaRank": 737246,
+        "apexDomain": "planetsuzy.org",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a12234-2b04-7379-ba06-7e5ac78843b4",
+      "_score": null,
+      "sort": [
+        1791575263436,
+        "01a12234-2b04-7379-ba06-7e5ac78843b4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a12234-2b04-7379-ba06-7e5ac78843b4/",
+      "screenshot": "https://urlscan.io/screenshots/01a12234-2b04-7379-ba06-7e5ac78843b4.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-08-08T23:18:26.630Z",
+        "uuid": "019fe3ab-8c1b-7175-890f-e6a879d2e5dd",
+        "url": "http://planetsuzy.org/",
+        "tags": [
+          "tranco_l76g4"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1694,
+        "encodedDataLength": 1679,
+        "requests": 2
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "ip": "88.80.24.246",
+        "apexDomainAgeDays": 3341,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Technical Difficulties",
+        "url": "http://planetsuzy.org/",
+        "domainAgeDays": 3341,
+        "domain": "planetsuzy.org",
+        "umbrellaRank": 247345,
+        "apexDomain": "planetsuzy.org",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "status": "502"
+      },
+      "labels": [],
+      "_id": "019fe3ab-8c1b-7175-890f-e6a879d2e5dd",
+      "_score": null,
+      "sort": [
+        1786231106630,
+        "019fe3ab-8c1b-7175-890f-e6a879d2e5dd"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fe3ab-8c1b-7175-890f-e6a879d2e5dd/",
+      "screenshot": "https://urlscan.io/screenshots/019fe3ab-8c1b-7175-890f-e6a879d2e5dd.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-08-01T19:46:57.135Z",
+        "uuid": "019fbedd-1295-738f-9ce8-09eb94f6ec0c",
+        "url": "https://planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 0,
+        "dataLength": 0,
+        "encodedDataLength": 0,
+        "requests": 1
+      },
+      "page": {
+        "domainAgeDays": 3334,
+        "domain": "planetsuzy.org",
+        "apexDomainAgeDays": 3334,
+        "apexDomain": "planetsuzy.org",
+        "url": "https://planetsuzy.org/"
+      },
+      "labels": [],
+      "_id": "019fbedd-1295-738f-9ce8-09eb94f6ec0c",
+      "_score": null,
+      "sort": [
+        1785613617135,
+        "019fbedd-1295-738f-9ce8-09eb94f6ec0c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fbedd-1295-738f-9ce8-09eb94f6ec0c/",
+      "screenshot": "https://urlscan.io/screenshots/019fbedd-1295-738f-9ce8-09eb94f6ec0c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-07-31T01:24:29.808Z",
+        "uuid": "019fb5c5-b383-765f-843a-68b707e74f01",
+        "url": "http://www.planetsuzy.org/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1694,
+        "encodedDataLength": 1679,
+        "requests": 2
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "ip": "88.80.24.246",
+        "apexDomainAgeDays": 3332,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Technical Difficulties",
+        "url": "http://www.planetsuzy.org/",
+        "domainAgeDays": 3433,
+        "domain": "www.planetsuzy.org",
+        "umbrellaRank": 355665,
+        "apexDomain": "planetsuzy.org",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "status": "502"
+      },
+      "labels": [],
+      "_id": "019fb5c5-b383-765f-843a-68b707e74f01",
+      "_score": null,
+      "sort": [
+        1785461069808,
+        "019fb5c5-b383-765f-843a-68b707e74f01"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fb5c5-b383-765f-843a-68b707e74f01/",
+      "screenshot": "https://urlscan.io/screenshots/019fb5c5-b383-765f-843a-68b707e74f01.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-07-30T09:25:35.830Z",
+        "uuid": "019fb257-cdb7-744a-ba16-fd824832d5dc",
+        "url": "http://planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1694,
+        "encodedDataLength": 1679,
+        "requests": 2
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "ip": "88.80.24.246",
+        "apexDomainAgeDays": 3332,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Technical Difficulties",
+        "url": "http://planetsuzy.org/",
+        "domainAgeDays": 3332,
+        "domain": "planetsuzy.org",
+        "umbrellaRank": 321169,
+        "apexDomain": "planetsuzy.org",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "status": "502"
+      },
+      "labels": [],
+      "_id": "019fb257-cdb7-744a-ba16-fd824832d5dc",
+      "_score": null,
+      "sort": [
+        1785403535830,
+        "019fb257-cdb7-744a-ba16-fd824832d5dc"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fb257-cdb7-744a-ba16-fd824832d5dc/",
+      "screenshot": "https://urlscan.io/screenshots/019fb257-cdb7-744a-ba16-fd824832d5dc.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-07-29T03:54:35.458Z",
+        "uuid": "019fac02-6539-7518-a76e-e8178f670143",
+        "url": "http://planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 1694,
+        "encodedDataLength": 1679,
+        "requests": 2
+      },
+      "page": {
+        "country": "SE",
+        "server": "nginx",
+        "ip": "88.80.24.246",
+        "apexDomainAgeDays": 3330,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Technical Difficulties",
+        "url": "http://planetsuzy.org/",
+        "domainAgeDays": 3330,
+        "domain": "planetsuzy.org",
+        "umbrellaRank": 402716,
+        "apexDomain": "planetsuzy.org",
+        "asnname": "PRQ-AS Fredrik Holmqvist, SE",
+        "asn": "AS33837",
+        "status": "502"
+      },
+      "labels": [],
+      "_id": "019fac02-6539-7518-a76e-e8178f670143",
+      "_score": null,
+      "sort": [
+        1785297275458,
+        "019fac02-6539-7518-a76e-e8178f670143"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019fac02-6539-7518-a76e-e8178f670143/",
+      "screenshot": "https://urlscan.io/screenshots/019fac02-6539-7518-a76e-e8178f670143.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-07-23T19:57:37.924Z",
+        "uuid": "019f908d-9afc-77d5-96d2-268d30c4a83c",
+        "url": "http://planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 0,
+        "dataLength": 0,
+        "encodedDataLength": 0,
+        "requests": 1
+      },
+      "page": {
+        "domainAgeDays": 3325,
+        "domain": "planetsuzy.org",
+        "apexDomainAgeDays": 3325,
+        "apexDomain": "planetsuzy.org",
+        "url": "http://planetsuzy.org/"
+      },
+      "labels": [],
+      "_id": "019f908d-9afc-77d5-96d2-268d30c4a83c",
+      "_score": null,
+      "sort": [
+        1784836657924,
+        "019f908d-9afc-77d5-96d2-268d30c4a83c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019f908d-9afc-77d5-96d2-268d30c4a83c/",
+      "screenshot": "https://urlscan.io/screenshots/019f908d-9afc-77d5-96d2-268d30c4a83c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "planetsuzy.org"
+        },
+        "page": {
+          "url": "planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-07-23T08:52:11.204Z",
+        "uuid": "019f8e2c-61a4-724d-aa6f-a6272cef2de1",
+        "url": "http://www.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 0,
+        "dataLength": 0,
+        "encodedDataLength": 0,
+        "requests": 1
+      },
+      "page": {
+        "domainAgeDays": 3425,
+        "domain": "www.planetsuzy.org",
+        "apexDomainAgeDays": 3325,
+        "apexDomain": "planetsuzy.org",
+        "url": "http://www.planetsuzy.org/"
+      },
+      "labels": [],
+      "_id": "019f8e2c-61a4-724d-aa6f-a6272cef2de1",
+      "_score": null,
+      "sort": [
+        1784796731204,
+        "019f8e2c-61a4-724d-aa6f-a6272cef2de1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019f8e2c-61a4-724d-aa6f-a6272cef2de1/",
+      "screenshot": "https://urlscan.io/screenshots/019f8e2c-61a4-724d-aa6f-a6272cef2de1.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-04-09T03:15:07.683Z",
+        "uuid": "019d703c-6e25-76b1-9991-c56dc6ef299a",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129190,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3219,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 758,
+        "tlsValidFrom": "2026-04-08T13:15:38.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R13",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d703c-6e25-76b1-9991-c56dc6ef299a",
+      "_score": null,
+      "sort": [
+        1775704507683,
+        "019d703c-6e25-76b1-9991-c56dc6ef299a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d703c-6e25-76b1-9991-c56dc6ef299a/",
+      "screenshot": "https://urlscan.io/screenshots/019d703c-6e25-76b1-9991-c56dc6ef299a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-22T10:59:27.916Z",
+        "uuid": "019d1533-1359-755e-8bbc-ec439da5bd8c",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129190,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3202,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 740,
+        "tlsValidFrom": "2026-03-20T12:48:07.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d1533-1359-755e-8bbc-ec439da5bd8c",
+      "_score": null,
+      "sort": [
+        1774177167916,
+        "019d1533-1359-755e-8bbc-ec439da5bd8c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d1533-1359-755e-8bbc-ec439da5bd8c/",
+      "screenshot": "https://urlscan.io/screenshots/019d1533-1359-755e-8bbc-ec439da5bd8c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-20T09:35:09.389Z",
+        "uuid": "019d0a99-2b78-710a-8f41-d91cc1f6920f",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129187,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3200,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 738,
+        "tlsValidFrom": "2026-03-18T11:43:51.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d0a99-2b78-710a-8f41-d91cc1f6920f",
+      "_score": null,
+      "sort": [
+        1773999309389,
+        "019d0a99-2b78-710a-8f41-d91cc1f6920f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d0a99-2b78-710a-8f41-d91cc1f6920f/",
+      "screenshot": "https://urlscan.io/screenshots/019d0a99-2b78-710a-8f41-d91cc1f6920f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-19T13:00:48.030Z",
+        "uuid": "019d062f-12f4-74d6-8e8f-5ef8bfde911a",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129192,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3199,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 738,
+        "tlsValidFrom": "2026-03-18T11:43:51.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d062f-12f4-74d6-8e8f-5ef8bfde911a",
+      "_score": null,
+      "sort": [
+        1773925248030,
+        "019d062f-12f4-74d6-8e8f-5ef8bfde911a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d062f-12f4-74d6-8e8f-5ef8bfde911a/",
+      "screenshot": "https://urlscan.io/screenshots/019d062f-12f4-74d6-8e8f-5ef8bfde911a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-19T11:50:07.261Z",
+        "uuid": "019d05ee-5f4f-70a9-aadc-8caac5bd68f9",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129194,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3199,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 737,
+        "tlsValidFrom": "2026-03-18T11:43:51.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019d05ee-5f4f-70a9-aadc-8caac5bd68f9",
+      "_score": null,
+      "sort": [
+        1773921007261,
+        "019d05ee-5f4f-70a9-aadc-8caac5bd68f9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019d05ee-5f4f-70a9-aadc-8caac5bd68f9/",
+      "screenshot": "https://urlscan.io/screenshots/019d05ee-5f4f-70a9-aadc-8caac5bd68f9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-12T18:03:43.175Z",
+        "uuid": "019ce337-e5e6-730e-b343-dd22c5bafa1b",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129191,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3192,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 731,
+        "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019ce337-e5e6-730e-b343-dd22c5bafa1b",
+      "_score": null,
+      "sort": [
+        1773338623175,
+        "019ce337-e5e6-730e-b343-dd22c5bafa1b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019ce337-e5e6-730e-b343-dd22c5bafa1b/",
+      "screenshot": "https://urlscan.io/screenshots/019ce337-e5e6-730e-b343-dd22c5bafa1b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-12T08:19:20.890Z",
+        "uuid": "019ce120-e081-7572-827f-8629e0bcb811",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129193,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3191,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 730,
+        "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019ce120-e081-7572-827f-8629e0bcb811",
+      "_score": null,
+      "sort": [
+        1773303560890,
+        "019ce120-e081-7572-827f-8629e0bcb811"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019ce120-e081-7572-827f-8629e0bcb811/",
+      "screenshot": "https://urlscan.io/screenshots/019ce120-e081-7572-827f-8629e0bcb811.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mail.planetsuzy.org"
+        },
+        "page": {
+          "url": "mail.planetsuzy.org"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "time": "2026-03-11T13:26:38.136Z",
+        "uuid": "019cdd13-db38-748c-a1cc-3bfe37acd35d",
+        "url": "http://mail.planetsuzy.org/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 2492166,
+        "encodedDataLength": 1129195,
+        "requests": 12
+      },
+      "page": {
+        "country": "NL",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "185.107.58.25",
+        "apexDomainAgeDays": 3191,
+        "mimeType": "text/html",
+        "title": "mailcow UI",
+        "url": "https://mail.planetsuzy.org/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "mail.planetsuzy.org",
+        "domainAgeDays": 730,
+        "tlsValidFrom": "2026-03-11T11:37:45.000Z",
+        "domain": "mail.planetsuzy.org",
+        "apexDomain": "planetsuzy.org",
+        "asnname": "NFORCE NForce Entertainment B.V., NL",
+        "asn": "AS43350",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "019cdd13-db38-748c-a1cc-3bfe37acd35d",
+      "_score": null,
+      "sort": [
+        1773235598136,
+        "019cdd13-db38-748c-a1cc-3bfe37acd35d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/019cdd13-db38-748c-a1cc-3bfe37acd35d/",
+      "screenshot": "https://urlscan.io/screenshots/019cdd13-db38-748c-a1cc-3bfe37acd35d.png"
+    }
+  ],
+  "total": 17,
+  "took": 20,
+  "has_more": false,
+  "search_date_limit_days": 365
+}
