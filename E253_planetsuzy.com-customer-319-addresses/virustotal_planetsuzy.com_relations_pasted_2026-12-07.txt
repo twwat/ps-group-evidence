@@ -1,0 +1,54 @@
+Pasted copy of VirusTotal's relations page for planetsuzy.com (https://www.virustotal.com/gui/domain/planetsuzy.com/relations), viewed 2026-12-07, reformatted to one line per entry.
+
+Passive DNS Replication (1)
+Date resolved | Detections | Resolver | IP
+2019-12-11 | 0/92 | VirusTotal | 109.201.152.122
+
+Subdomains
+Subdomain | Detections | IPs
+autoconfig.planetsuzy.com | 0/92 | 185.107.58.25
+autodiscover.planetsuzy.com | 0/92 | 185.107.58.25
+mobile.planetsuzy.com | 0/92 | 72.22.202.129
+2.planetsuzy.com | 0/92 | 109.201.152.122
+3ww.planetsuzy.com | 0/92 | 109.201.152.122
+3www.planetsuzy.com | 0/92 | 109.201.152.122
+aww.planetsuzy.com | 0/92 | 109.201.152.122
+ddd.planetsuzy.com | 0/92 | 109.201.152.122
+eww.planetsuzy.com | 0/92 | 109.201.152.122
+ewww.planetsuzy.com | 0/92 | 109.201.152.122
+forum.planetsuzy.com | 0/92 | 109.201.152.122
+forums.planetsuzy.com | 0/92 | 109.201.152.122
+frbysac.planetsuzy.com | 0/92 | 109.201.152.122
+hostmaster.planetsuzy.com | 0/92 | 109.201.152.122
+httpwww.planetsuzy.com | 0/92 | 109.201.152.122
+mailer.planetsuzy.com | 0/92 | 77.247.177.28
+mx.planetsuzy.com | 0/92 | 109.201.152.122
+ns1.planetsuzy.com | 0/92 | 109.201.152.97, 195.253.65.2
+ns2.planetsuzy.com | 0/92 | 109.201.152.98, 185.119.136.12
+nyhutwx.planetsuzy.com | 0/92 | 109.201.152.122
+qqq.planetsuzy.com | 0/92 | 109.201.152.122
+qww.planetsuzy.com | 0/92 | 109.201.152.122
+qwww.planetsuzy.com | 0/92 | 109.201.152.122
+w2ww.planetsuzy.com | 0/92 | 109.201.152.122
+w3ww.planetsuzy.com | 0/92 | 109.201.152.122
+wew.planetsuzy.com | 0/92 | 109.201.152.122
+wqw.planetsuzy.com | 0/92 | 109.201.152.122
+ww.planetsuzy.com | 0/92 | 109.201.152.122
+ww2w.planetsuzy.com | 0/92 | 109.201.152.122
+ww3.planetsuzy.com | 0/92 | 109.201.152.122
+ww3w.planetsuzy.com | 0/92 | 109.201.152.122
+wwaw.planetsuzy.com | 0/92 | 109.201.152.122
+wwe.planetsuzy.com | 0/92 | 109.201.152.122
+wwq.planetsuzy.com | 0/92 | 109.201.152.122
+wwqw.planetsuzy.com | 0/92 | 109.201.152.122
+wws.planetsuzy.com | 0/92 | 109.201.152.122
+www.planetsuzy.com | 0/92 | 109.201.152.122
+www2.planetsuzy.com | 0/92 | 109.201.152.122
+www3.planetsuzy.com | 0/92 | 109.201.152.122
+wwwa.planetsuzy.com | 0/92 | 109.201.152.122
+wwwe.planetsuzy.com | 0/92 | 109.201.152.122
+wwwq.planetsuzy.com | 0/92 | 109.201.152.122
+wwws.planetsuzy.com | 0/92 | 109.201.152.122
+wwww.planetsuzy.com | 0/92 | 109.201.152.122
+zxiybmy.planetsuzy.com | 0/92 | 109.201.152.122
+planetsuzy.com | 0/92 | 109.201.152.122
