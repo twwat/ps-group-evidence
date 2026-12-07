@@ -60,13 +60,6 @@ Each folder is one item of evidence.
 | [79] | [E052](E052_urlscan-www.camwhoresbay.com-019eedb7/) | 2026-06-22 05:04:54Z | urlscan.io scan of www.camwhoresbay.com | [Link](https://urlscan.io/result/019eedb7-811e-7688-814e-22df6a93900b/) |
 |  | [E053](E053_crtsh-planetsuzy.org-saved-page/) | 2026-07-20 | crt.sh page for planetsuzy.org, saved from the browser | [Link](https://crt.sh/?q=planetsuzy.org) |
 |  | [E054](E054_urlscan-customer319-block-searches/) | 2026-07-23 | urlscan.io searches by address block for each Customer 319 block | urlscan.io search API |
-|  | [E055](E055_urlscan-global-politics.eu-019b3956/) | 2025-12-20 01:19:02Z | urlscan.io scan of global-politics.eu | [Link](https://urlscan.io/result/019b3956-811a-7101-a734-3f0218dae701/) |
-|  | [E056](E056_urlscan-yadong7.com-019c3e1d/) | 2026-02-08 16:37:07Z | urlscan.io scan of yadong7.com | [Link](https://urlscan.io/result/019c3e1d-11b4-7048-aa02-3231862447b7/) |
-|  | [E057](E057_urlscan-gayporntube.com-019c5a3c/) | 2026-02-14 03:40:54Z | urlscan.io scan of gayporntube.com | [Link](https://urlscan.io/result/019c5a3c-8db9-70d6-90f6-e3bbbdcbf27a/) |
-|  | [E058](E058_urlscan-494c.com-019c7954/) | 2026-02-20 04:35:31Z | urlscan.io scan of 494c.com | [Link](https://urlscan.io/result/019c7954-a001-7532-a643-525a9ab886c9/) |
-|  | [E059](E059_urlscan-meb971.sbs-019cbbf3/) | 2026-03-05 03:04:07Z | urlscan.io scan of meb971.sbs | [Link](https://urlscan.io/result/019cbbf3-ae77-74ee-bc43-0dbd1bd3b344/) |
-|  | [E060](E060_urlscan-bamtbe.com-019d10ba/) | 2026-03-21 14:09:39Z | urlscan.io scan of bamtbe.com | [Link](https://urlscan.io/result/019d10ba-cd53-7780-b42c-fe19f498b3ef/) |
-|  | [E062](E062_urlscan-designerpro.io-019e0705/) | 2026-05-08 09:57:27Z | urlscan.io scan of designerpro.io | [Link](https://urlscan.io/result/019e0705-2d41-7207-a43c-0972a59daed2/) |
 |  | [E063](E063_urlscan-prehost-8-sites-0601-0721/) | 2026-07-10 | urlscan.io search of 8 sites before the raid, 2026-06-01 to 2026-07-21 | urlscan.io search API with key |
 |  | [E064](E064_urlscan-raidwindow-14-sites-0721-0726/) | 2026-07-21 | urlscan.io search of 14 sites in the raid window, 2026-07-21 to 2026-07-26 | urlscan.io search API with key |
 |  | [E065](E065_urlscan-run-2026-12-03-manifest/) |  | Manifest of the urlscan.io queries run on 2026-12-03 | manifest written by urlscan.py for this session's 29 searches:… |
