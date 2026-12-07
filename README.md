@@ -236,6 +236,7 @@ Each folder is one item of evidence.
 | [126] | [E244](E244_wayback-viralporn.com-2012-contact-stiffnetwork-gmail/) | 2012-02-13 | the user's saved copy and screenshot of the archive.org capture https://web.archive.org/web/20120213170445/http://www.viralporn.com:80/Contact | [Link](https://web.archive.org/web/20120213170445/http://www.viralporn.com:80/Contact) |
 |  | [E245](E245_wayback-viralporn.com-2015-cat28-kaotic-page/) | 2015-03-15 | raw archive.org captures (id_) and archive.org's capture list (CDX), fetched 2026-12-07 07:11-07:15 UTC by the user's script N:/wayback/fetch.ps1 on the user's other computer | [Link](https://web.archive.org/web/20150315225406/http://www.viralporn.com:80/cat_28_external_links) |
 |  | [E246](E246_section2-frontpages-address-and-z233-2026-12-07/) | 2026-12-07 | live HTTPS requests from this computer to each site's front page, 2026-12-07 ~07:22 UTC (curl -v: connection log with the address connected to, response headers, page body) | [Link](https://imgbox.com/) |
+| [129] | [E247](E247_planetsuzy.org-frontpage-address-and-z233-2026-12-07/) | 2026-12-07 | live requests to https://www.planetsuzy.org/ (301 to http; its 162-byte redirect body is identical to one already in E044, so only its headers are kept) and http://www.planetsuzy.org/ from the user's other computer by N:/wayback/fetch.ps1, 2026-12-07 07:22 UTC | [Link](http://www.planetsuzy.org/) |
 
 ## Footnotes in the forum post
 
