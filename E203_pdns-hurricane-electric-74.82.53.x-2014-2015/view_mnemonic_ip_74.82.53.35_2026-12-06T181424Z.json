@@ -1,0 +1,43 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 2,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1483117638013,
+      "lastUpdatedTimestamp": 1483117638013,
+      "times": 5,
+      "tlp": "white",
+      "query": "www.hotgvibe.com",
+      "answer": "74.82.53.35",
+      "minTtl": 1082,
+      "maxTtl": 1082,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1355354961000,
+      "firstSeenTimestamp": 1349285632000,
+      "rrclass": "in",
+      "rrtype": "a"
+    },
+    {
+      "createdTimestamp": 1483117638019,
+      "lastUpdatedTimestamp": 1483117638019,
+      "times": 4,
+      "tlp": "white",
+      "query": "hotgvibe.com",
+      "answer": "74.82.53.35",
+      "minTtl": 902,
+      "maxTtl": 902,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1355354961000,
+      "firstSeenTimestamp": 1349285632000,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 2
+}
