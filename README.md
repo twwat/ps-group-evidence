@@ -66,7 +66,6 @@ Each folder is one item of evidence.
 |  | [E058](E058_urlscan-494c.com-019c7954/) | 2026-02-20 04:35:31Z | urlscan.io scan of 494c.com | [Link](https://urlscan.io/result/019c7954-a001-7532-a643-525a9ab886c9/) |
 |  | [E059](E059_urlscan-meb971.sbs-019cbbf3/) | 2026-03-05 03:04:07Z | urlscan.io scan of meb971.sbs | [Link](https://urlscan.io/result/019cbbf3-ae77-74ee-bc43-0dbd1bd3b344/) |
 |  | [E060](E060_urlscan-bamtbe.com-019d10ba/) | 2026-03-21 14:09:39Z | urlscan.io scan of bamtbe.com | [Link](https://urlscan.io/result/019d10ba-cd53-7780-b42c-fe19f498b3ef/) |
-|  | [E061](E061_urlscan-0123456789.tw-019df7a5/) | 2026-05-05 10:18:48Z | urlscan.io scan of 0123456789.tw | [Link](https://urlscan.io/result/019df7a5-936d-72fa-9b02-24c5d44a6483/) |
 |  | [E062](E062_urlscan-designerpro.io-019e0705/) | 2026-05-08 09:57:27Z | urlscan.io scan of designerpro.io | [Link](https://urlscan.io/result/019e0705-2d41-7207-a43c-0972a59daed2/) |
 |  | [E063](E063_urlscan-prehost-8-sites-0601-0721/) | 2026-07-10 | urlscan.io search of 8 sites before the raid, 2026-06-01 to 2026-07-21 | urlscan.io search API with key |
 |  | [E064](E064_urlscan-raidwindow-14-sites-0721-0726/) | 2026-07-21 | urlscan.io search of 14 sites in the raid window, 2026-07-21 to 2026-07-26 | urlscan.io search API with key |
