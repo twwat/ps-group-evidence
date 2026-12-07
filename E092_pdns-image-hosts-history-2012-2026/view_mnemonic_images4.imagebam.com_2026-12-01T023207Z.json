@@ -1,0 +1,43 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 2,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1629379949832,
+      "lastUpdatedTimestamp": 1791562407170,
+      "times": 822,
+      "tlp": "white",
+      "query": "images4.imagebam.com",
+      "answer": "cdn.imagebam.com",
+      "minTtl": 1,
+      "maxTtl": 2592000,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1791555454324,
+      "firstSeenTimestamp": 1629379945475,
+      "rrclass": "in",
+      "rrtype": "cname"
+    },
+    {
+      "createdTimestamp": 1621783825741,
+      "lastUpdatedTimestamp": 1623951751932,
+      "times": 6,
+      "tlp": "white",
+      "query": "images4.imagebam.com",
+      "answer": "46.166.189.8",
+      "minTtl": 300,
+      "maxTtl": 300,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1623907904017,
+      "firstSeenTimestamp": 1621783738556,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 2
+}
