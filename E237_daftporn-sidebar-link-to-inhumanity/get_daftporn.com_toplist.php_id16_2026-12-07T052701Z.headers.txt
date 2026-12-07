@@ -1,0 +1,10 @@
+GET https://www.daftporn.com/toplist.php?id=16  (fetched 2026-12-07T052701Z UTC, no redirects followed)
+HTTP/1.1 302 Moved Temporarily
+Server: nginx
+Date: Mon, 07 Dec 2026 05:27:02 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: http://www.inhumanity.com
+Alt-Svc: h3=":443"; ma=86400
+
