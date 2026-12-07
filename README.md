@@ -232,6 +232,7 @@ Each folder is one item of evidence.
 |  | [E240](E240_wayback-daftporn.com-2017-submit-contact-thedaft/) | 2017-07-13 | the user's saved copy (browser 'save page') of the archive.org capture https://web.archive.org/web/20170713011335/http://www.daftporn.com/?p=submit | [Link](https://web.archive.org/web/20170713011335/http://www.daftporn.com/?p=submit) |
 |  | [E241](E241_terk.nl-same-servers-as-daftporn/) | 2019-02-18 | rdap.sidn.nl (terk.nl), api.mnemonic.no passive DNS (terk.nl, www.terk.nl, 185.107.91.237, 91.142.242.89), rdap.db.ripe.net (185.107.91.237), fetched 2026-12-07; the user's saved copy of the archive.org capture https://web.archive.org/web/20261203100457/https://www.terk.nl/ | [Link](https://web.archive.org/web/20261203100457/https://www.terk.nl/) |
 |  | [E242](E242_bigcocker.com-trade-links-daftporn-motherless-live/) | 2026-12-07 | live HTTP requests from this computer to https://www.bigcocker.com/top.php?Id=2 and ?Id=306 (response headers saved) and its front page, 2026-12-07 | [Link](https://www.bigcocker.com/) |
+|  | [E243](E243_wayback-viralporn.com-2012-stiffnetwork-adserver-daftporn-link/) | 2012-02-10 | the user's saved copy of the archive.org capture https://web.archive.org/web/20120210043959/http://www.viralporn.com/ | [Link](https://web.archive.org/web/20120210043959/http://www.viralporn.com/) |
 
 ## Footnotes in the forum post
 
