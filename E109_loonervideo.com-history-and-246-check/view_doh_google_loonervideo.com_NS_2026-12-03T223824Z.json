@@ -1,0 +1,29 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "loonervideo.com.",
+      "type": 2
+    }
+  ],
+  "Answer": [
+    {
+      "name": "loonervideo.com.",
+      "type": 2,
+      "TTL": 21600,
+      "data": "justin.ns.cloudflare.com."
+    },
+    {
+      "name": "loonervideo.com.",
+      "type": 2,
+      "TTL": 21600,
+      "data": "piper.ns.cloudflare.com."
+    }
+  ],
+  "Comment": "Response from 172.64.33.187."
+}
