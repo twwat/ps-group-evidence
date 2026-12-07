@@ -241,6 +241,7 @@ Each folder is one item of evidence.
 | [131] | [E249](E249_media-servers-on-88.80.17.14-dns-2026-12-07/) | 2026-12-07 | dns.google A-record answers for the 19 names VirusTotal lists on 88.80.17.14 (E186), and api.mnemonic.no passive DNS for 88.80.17.14, | [Link](https://dns.google/resolve?name=cdn.kaotic.com&type=A) |
 |  | [E250](E250_wayback-inhumanity.com-2014-2257-partner-custodians/) | 2014-10-20 | inhumanity.com /2257v/ page, raw archive.org capture, and capture list for inhumanity.com/2257* | [Link](https://web.archive.org/web/20141020025703/http://inhumanity.com/2257v/) |
 |  | [E251](E251_wayback-inhumanity.com-2016-contact-webmaster-gmail/) | 2016-03-06 | inhumanity.com contact page, archive.org capture (screenshot) | [Link](https://web.archive.org/web/20160306005805/http://www.inhumanity.com:80/contact) |
+|  | [E252](E252_virustotal-77.247.177.28-forum-mailers/) | 2015-11-12 | screenshot of VirusTotal's relations page for 77.247.177.28, 2026-12-07 07:24; RIPE RDAP for 77.247.177.28 fetched 2026-12-07 | [Link](https://www.virustotal.com/gui/ip-address/77.247.177.28/relations) |
 
 ## Footnotes in the forum post
 
