@@ -235,6 +235,7 @@ Each folder is one item of evidence.
 |  | [E243](E243_wayback-viralporn.com-2012-stiffnetwork-adserver-daftporn-link/) | 2012-02-10 | the user's saved copy of the archive.org capture https://web.archive.org/web/20120210043959/http://www.viralporn.com/ | [Link](https://web.archive.org/web/20120210043959/http://www.viralporn.com/) |
 | [126] | [E244](E244_wayback-viralporn.com-2012-contact-stiffnetwork-gmail/) | 2012-02-13 | the user's saved copy and screenshot of the archive.org capture https://web.archive.org/web/20120213170445/http://www.viralporn.com:80/Contact | [Link](https://web.archive.org/web/20120213170445/http://www.viralporn.com:80/Contact) |
 |  | [E245](E245_wayback-viralporn.com-2015-cat28-kaotic-page/) | 2015-03-15 | raw archive.org captures (id_) and archive.org's capture list (CDX), fetched 2026-12-07 07:11-07:15 UTC by the user's script N:/wayback/fetch.ps1 on the user's other computer | [Link](https://web.archive.org/web/20150315225406/http://www.viralporn.com:80/cat_28_external_links) |
+|  | [E246](E246_section2-frontpages-address-and-z233-2026-12-07/) | 2026-12-07 | live HTTPS requests from this computer to each site's front page, 2026-12-07 ~07:22 UTC (curl -v: connection log with the address connected to, response headers, page body) | [Link](https://imgbox.com/) |
 
 ## Footnotes in the forum post
 
