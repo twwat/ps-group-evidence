@@ -1,0 +1,43 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 2,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1611869665178,
+      "lastUpdatedTimestamp": 1611869665178,
+      "times": 1,
+      "tlp": "white",
+      "query": "dnswin.com",
+      "answer": "104.250.138.186",
+      "minTtl": 300,
+      "maxTtl": 300,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1611869567447,
+      "firstSeenTimestamp": 1611869567447,
+      "rrclass": "in",
+      "rrtype": "a"
+    },
+    {
+      "createdTimestamp": 1483127540075,
+      "lastUpdatedTimestamp": 1483127540075,
+      "times": 2,
+      "tlp": "white",
+      "query": "dnswin.com",
+      "answer": "198.136.27.154",
+      "minTtl": 3600,
+      "maxTtl": 3600,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1428523595000,
+      "firstSeenTimestamp": 1424979745000,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 2
+}
