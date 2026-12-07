@@ -1,0 +1,53 @@
+[
+	{
+		"id": "17515693217",
+		"tbs_sha256": "88fc0c755453df432e82c732b4006e4d652fca6635054fc68c8f6f0c02e2605c",
+		"cert_sha256": "be8a1b9e99bc6fee27d716c7d7113cf5c11e27f9717d5466f17c2f6b82a4b87e",
+		"dns_names": [
+			"wekan.securest.org"
+		],
+		"pubkey_sha256": "0ddb6ee106626fa9433d03ed9c9da5db0558c2b5c5383728a1d9c20698cd375f",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-01T06:22:42Z",
+		"not_after": "2026-12-30T06:22:41Z",
+		"revoked": false
+	},
+	{
+		"id": "18105162908",
+		"tbs_sha256": "b6b4c9eb87a284d2ba1279152ccb769db4682494db02034e51cf16fac6669893",
+		"cert_sha256": "a4d307537fb096dad073cc83918aca7997f7ff5de61ba81a6ab34a1f01be64ad",
+		"dns_names": [
+			"wekan.securest.org"
+		],
+		"pubkey_sha256": "0ddb6ee106626fa9433d03ed9c9da5db0558c2b5c5383728a1d9c20698cd375f",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-11-01T07:22:17Z",
+		"not_after": "2027-01-30T07:22:16Z",
+		"revoked": false
+	},
+	{
+		"id": "18739959368",
+		"tbs_sha256": "5f224820461ce4e47f3e2017e28e257e40806c170a1d636eb5fd258a8836f69d",
+		"cert_sha256": "62497dcb807439cdb5650fdce582b13fdf1a7a65c54fe70b266d536c19633348",
+		"dns_names": [
+			"wekan.securest.org"
+		],
+		"pubkey_sha256": "0ddb6ee106626fa9433d03ed9c9da5db0558c2b5c5383728a1d9c20698cd375f",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-01T07:21:48Z",
+		"not_after": "2027-03-01T07:21:47Z",
+		"revoked": false
+	}
+]
