@@ -240,6 +240,7 @@ Each folder is one item of evidence.
 |  | [E248](E248_imgbox-sendvid-same-server-103.252.221.26/) | 2021-07-30 | api.mnemonic.no passive DNS for 103.252.221.26 and dns.google answers for cache.sendvid.com and videos4.sendvid.com, fetched 2026-12-07; a direct connection attempt to 103.252.221.26 (no answer) | [Link](https://api.mnemonic.no/pdns/v3/103.252.221.26) |
 | [131] | [E249](E249_media-servers-on-88.80.17.14-dns-2026-12-07/) | 2026-12-07 | dns.google A-record answers for the 19 names VirusTotal lists on 88.80.17.14 (E186), and api.mnemonic.no passive DNS for 88.80.17.14, fetched 2026-12-07 | [Link](https://dns.google/resolve?name=cdn.kaotic.com&type=A) |
 |  | [E250](E250_wayback-inhumanity.com-2014-2257-partner-custodians/) | 2014-10-20 | raw archive.org capture (id_) https://web.archive.org/web/20141020025703id_/http://inhumanity.com/2257v/ and archive.org's capture list for inhumanity.com/2257*, fetched 2026-12-07 by N:/wayback/fetch.ps1 on the user's other computer | [Link](https://web.archive.org/web/20141020025703/http://inhumanity.com/2257v/) |
+|  | [E251](E251_wayback-inhumanity.com-2016-contact-webmaster-gmail/) | 2016-03-06 | the user's screenshot of the archive.org capture https://web.archive.org/web/20160306005805/http://www.inhumanity.com:80/contact | [Link](https://web.archive.org/web/20160306005805/http://www.inhumanity.com:80/contact) |
 
 ## Footnotes in the forum post
 
