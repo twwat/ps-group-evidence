@@ -245,6 +245,7 @@ Each folder is one item of evidence.
 |  | [E253](E253_planetsuzy.com-customer-319-addresses/) | 2003-12-13 | pasted copy of VirusTotal's relations page for planetsuzy.com, viewed 2026-12-07, one line per entry; Verisign RDAP for planetsuzy.com and RIPE RDAP for 109.201.152.122, 185.107.58.25, 195.253.65.2 and 185.119.136.12, fetched 2026-12-07 | [Link](https://www.virustotal.com/gui/domain/planetsuzy.com/relations) |
 |  | [E254](E254_crtsh-adserver.adreactor.com/) | 2024-04-28 | crt.sh certificate list for adserver.adreactor.com, fetched 2026-12-07 | [Link](https://crt.sh/?q=adserver.adreactor.com) |
 |  | [E255](E255_motherless.xxx-on-88.80.24.250-headers-2026-12-07/) | 2026-12-07 | live HTTPS request to motherless.xxx sent straight to 88.80.24.250 (curl -skv --resolve), 2026-12-07 13:36 UTC: response headers and connection log; the page body is byte-identical to E043's | [Link](https://motherless.xxx/) |
+|  | [E256](E256_planetsuzy-mail-server-certificates-stop-2026-07-20/) | 2026-07-20 | crt.sh certificate list for planetsuzy.org and mnemonic passive DNS for mail.planetsuzy.org, fetched 2026-12-07 | [Link](https://crt.sh/?q=planetsuzy.org) |
 
 ## Footnotes in the forum post
 
