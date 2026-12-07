@@ -1,0 +1,59 @@
+* Host vintage-erotica-forum.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.246
+*   Trying 88.80.24.246:443...
+* Connected to vintage-erotica-forum.com (88.80.24.246) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: vintage-erotica-forum.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 301 Moved Permanently
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:24 GMT
+< Content-Type: text/html
+< Content-Length: 162
+< Connection: keep-alive
+< Location: http://vintage-erotica-forum.com/
+< 
+* Ignoring the response-body
+* Connection #0 to host vintage-erotica-forum.com left intact
+* Clear auth, redirects to port from 443 to 80
+* Issue another request to this URL: 'http://vintage-erotica-forum.com/'
+* Host vintage-erotica-forum.com:80 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.246
+*   Trying 88.80.24.246:80...
+* Connected to vintage-erotica-forum.com (88.80.24.246) port 80
+> GET / HTTP/1.1
+> Host: vintage-erotica-forum.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:24 GMT
+< Content-Type: text/html; charset=ISO-8859-1
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Set-Cookie: bbasessionhash=19d050481bebd28d9e2c6d9ab0b2060e; path=/; domain=.vintage-erotica-forum.com; HttpOnly
+< Set-Cookie: bbalastvisit=1796628024; expires=Tue, 07-Dec-2027 07:20:24 GMT; Max-Age=31536000; path=/; domain=.vintage-erotica-forum.com
+< Set-Cookie: bbalastactivity=0; expires=Tue, 07-Dec-2027 07:20:24 GMT; Max-Age=31536000; path=/; domain=.vintage-erotica-forum.com
+< Cache-Control: private
+< Pragma: private
+< X-UA-Compatible: IE=7
+< Set-Cookie: _cstyle_c=2; expires=Tue, 07-Dec-2027 13:09:10 GMT; Max-Age=31556926; path=/
+< Set-Cookie: bbanp_notices_displayed=37; path=/; domain=.vintage-erotica-forum.com
+< 
+{ [5913 bytes data]
+* Connection #1 to host vintage-erotica-forum.com left intact
