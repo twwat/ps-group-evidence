@@ -1,0 +1,29 @@
+* Added motherless.xxx:443:88.80.24.250 to DNS cache
+* Hostname motherless.xxx was found in DNS cache
+*   Trying 88.80.24.250:443...
+* Connected to motherless.xxx (88.80.24.250) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: motherless.xxx
+> User-Agent: curl/8.8.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: failed to decrypt data, need more data
+< HTTP/1.1 502 Bad Gateway
+< Server: nginx
+< Date: Mon, 07 Dec 2026 13:36:38 GMT
+< Content-Type: text/html
+< Content-Length: 2077
+< Connection: keep-alive
+< ETag: "6a647062-81d"
+< 
+{ [2077 bytes data]
+* Connection #0 to host motherless.xxx left intact
