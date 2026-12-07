@@ -1,0 +1,8 @@
+* Added cache.sendvid.com:443:103.252.221.26 to DNS cache
+* Hostname cache.sendvid.com was found in DNS cache
+*   Trying 103.252.221.26:443...
+* Connected to cache.sendvid.com (103.252.221.26) port 443
+* schannel: disabled automatic use of client certificate
+* schannel: failed to receive handshake, SSL/TLS connection failed
+* Closing connection
+* schannel: shutting down SSL/TLS connection with cache.sendvid.com port 443
