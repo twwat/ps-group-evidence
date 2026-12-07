@@ -1,0 +1,33 @@
+URL: https://web.archive.org/web/20141020025703id_/http://inhumanity.com/2257v/
+Fetched (UTC): 2026-12-07T084759Z
+Resolved address(es): 207.241.237.3
+Status: 200 OK
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-archive-orig-server: nginx
+x-archive-orig-date: Mon, 20 Oct 2014 02:55:12 GMT
+x-archive-orig-connection: close
+x-archive-orig-x-powered-by: PHP/5.3.3
+memento-datetime: Mon, 20 Oct 2014 02:57:03 GMT
+link: <http://inhumanity.com/2257v/>; rel="original", <https://web.archive.org/web/timemap/link/http://inhumanity.com/2257v/>; rel="timemap"; type="application/link-format", <https://web.archive.org/web/http://inhumanity.com/2257v/>; rel="timegate", <https://web.archive.org/web/20110623030638/http://www.inhumanity.com:80/2257v>; rel="first memento"; datetime="Thu, 23 Jun 2011 03:06:38 GMT", <https://web.archive.org/web/20140626015508/http://www.inhumanity.com/2257v/>; rel="prev memento"; datetime="Thu, 26 Jun 2014 01:55:08 GMT", <https://web.archive.org/web/20141020025703/http://inhumanity.com/2257v/>; rel="memento"; datetime="Mon, 20 Oct 2014 02:57:03 GMT", <https://web.archive.org/web/20150101192215/http://inhumanity.com:80/2257v>; rel="next memento"; datetime="Thu, 01 Jan 2015 19:22:15 GMT", <https://web.archive.org/web/20160320063120/http://www.inhumanity.com:80/2257v>; rel="last memento"; datetime="Sun, 20 Mar 2016 06:31:20 GMT"
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob: archive.org web.archive.org web-static.archive.org wayback-api.archive.org athena.archive.org analytics.archive.org pragma.archivelab.org wwwb-events.archive.org
+x-archive-src: SURV-20141020025252-crawl455/SURV-20141020025252-12275.warc.gz
+server-timing: captures_list;dur=0.497295, exclusion.robots;dur=0.045129, exclusion.robots.policy;dur=0.033007, esindex;dur=0.007773, cdx.remote;dur=27.299624, LoadShardBlock;dur=1287.553356, PetaboxLoader3.datanode;dur=329.519866, PetaboxLoader3.resolve;dur=418.289177, load_resource;dur=449.190538,TR;dur=0,Tw;dur=976,Tc;dur=10,MISS
+x-app-server: wwwb-app263
+x-ts: 200
+x-tr: 1790
+Accept-Ranges: bytes
+Cache-Control: max-age=1800,private
+Content-Type: text/html
+Date: Mon, 07 Dec 2026 08:48:04 GMT
+Set-Cookie: wb-p-b-SERVER=wwwb-app263; path=/
+Server: nginx
+X-location: All
+X-AS: 209854
+X-RL: 0
+X-NA: 0
+X-Page-Cache: MISS
+X-NID: Cyberzone S.A.
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 1
