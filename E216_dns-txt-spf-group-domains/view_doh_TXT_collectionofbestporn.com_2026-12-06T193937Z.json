@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "collectionofbestporn.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "collectionofbestporn.com.",
+      "type": 16,
+      "TTL": 300,
+      "data": "v=spf1 a mx a:mail.collectionofbestporn.com ip4:185.107.82.198 ~all"
+    }
+  ],
+  "Comment": "Response from 108.162.194.61."
+}
