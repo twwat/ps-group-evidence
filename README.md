@@ -243,6 +243,7 @@ Each folder is one item of evidence.
 |  | [E251](E251_wayback-inhumanity.com-2016-contact-webmaster-gmail/) | 2016-03-06 | inhumanity.com contact page, archive.org capture (screenshot) | [Link](https://web.archive.org/web/20160306005805/http://www.inhumanity.com:80/contact) |
 |  | [E252](E252_virustotal-77.247.177.28-forum-mailers/) | 2015-11-12 | screenshot of VirusTotal's relations page for 77.247.177.28, 2026-12-07 07:24; RIPE RDAP for 77.247.177.28 fetched 2026-12-07 | [Link](https://www.virustotal.com/gui/ip-address/77.247.177.28/relations) |
 |  | [E253](E253_planetsuzy.com-customer-319-addresses/) | 2003-12-13 | pasted copy of VirusTotal's relations page for planetsuzy.com, viewed 2026-12-07, one line per entry; Verisign RDAP for planetsuzy.com and RIPE RDAP for 109.201.152.122, 185.107.58.25, 195.253.65.2 and 185.119.136.12, fetched 2026-12-07 | [Link](https://www.virustotal.com/gui/domain/planetsuzy.com/relations) |
+|  | [E254](E254_crtsh-adserver.adreactor.com/) | 2024-04-28 | crt.sh certificate list for adserver.adreactor.com, fetched 2026-12-07 | [Link](https://crt.sh/?q=adserver.adreactor.com) |
 
 ## Footnotes in the forum post
 
