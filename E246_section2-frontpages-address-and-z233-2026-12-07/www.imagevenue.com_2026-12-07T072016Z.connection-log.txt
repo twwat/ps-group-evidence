@@ -1,0 +1,74 @@
+* Host www.imagevenue.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.248
+*   Trying 88.80.24.248:443...
+* Connected to www.imagevenue.com (88.80.24.248) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: www.imagevenue.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 301 Moved Permanently
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:19 GMT
+< Content-Type: text/html
+< Content-Length: 162
+< Connection: keep-alive
+< Location: https://imagevenue.com/
+< 
+* Ignoring the response-body
+* Connection #0 to host www.imagevenue.com left intact
+* Issue another request to this URL: 'https://imagevenue.com/'
+* Host imagevenue.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.248
+*   Trying 88.80.24.248:443...
+* Connected to imagevenue.com (88.80.24.248) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: imagevenue.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:19 GMT
+< Content-Type: text/html; charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Cache-Control: no-cache, private
+< Set-Cookie: XSRF-TOKEN=eyJpdiI6Ilh6WlNwSlNrNGNpb0RxS0tkNkdEcGc9PSIsInZhbHVlIjoibDF0S1wvU1QrR2h1TWQ4KzYyNVFtK1RwQ1wvVG1hYmZxdlpFbFwvNGFSdUVcL1ExY0VHSVJhNm5OSDVrejhZTWU3Wk9oYk80Zzg5UkVMb3BaVnVVbm9rTktBYW1zQ2h0RkpqTW9RS3ZzV2JoSmxSUmN4QWM4dnpcL0lQWkVjaWxweUY3YSIsIm1hYyI6ImU5MDRmMmI5OWM0MjVjYjliOGU5MDZjMTA5ZjZjMzhjY2U4MmFlMjQ4NGMxOTVkODI3OGExMTY1N2Y5ODNiOGYifQ%3D%3D; expires=Mon, 07-Dec-2026 09:20:19 GMT; Max-Age=7200; path=/
+< Set-Cookie: imghost_session=eyJpdiI6IjlIQVlvemJGaDk5K0d1U3gydFBrUkE9PSIsInZhbHVlIjoiaFwvcVRNM3lTWWQzR3ptVEdtbExzV3M4WDkzWjNrOURyWXNxWFh2Znh5eWRHMVRLRERiTCthbFwvRDhWOG1VYVAzeXdGSzZYM2tJblE4ck5aUW1OVWx1TTBON0I0QmdvTEVHU2ptYVZxeUpXQWo3b3psaU55czBDUVF3eDgxY0E1VSIsIm1hYyI6IjNiNjYxNTE1YTY0YzI0ZWQwNTFiM2E3YjFkM2VhOGVlNzE2MzkzZGZiNzAwMGU2ZDBjNmU5NDdhN2E4ZjlkZDYifQ%3D%3D; expires=Mon, 07-Dec-2026 09:20:19 GMT; Max-Age=7200; path=/; httponly
+< Set-Cookie: J9A1e8b1UV04vJyTXbQ74GjpDNQt5ORc2xZ1SSWo=eyJpdiI6InJBMWY2Q29GNHpyaWlKNGZhYURmZHc9PSIsInZhbHVlIjoiV3NMTE1cL3ZxbVY4QmRCb0VFUXRVMGJuM1VNT2NYNlJnTExhZGFWZDRLa1lHd05kWHRua0RUZFJuUkhFY0hzSUdFczNZTHA5TXowVTBWaUNmd3NpcEtUTHVnY3lsOVwvdWpIVUVZT0RoRWlZWHA0MENhckF0MXpjTGc1QlpFYUFLU2JUcWtqdmJcL3libTAwMDA2a0Z0Y25MQnJ3ZGFHcEkxMzZOc2Q3MUExWjluR3hvYWRTMFo3c0hVbVwvS1c2Rk1oelJQeWJ4U1o1V1VJZjFQcTRqV3l0SXc2VVwvandNRVVKdE5YTWkyTTZtU0VmdVE4dkFScWsxN25OMFZWQ0ZzVmtBeVZrS1JZS05aYXNaYkRaOHp2RDcxOUw3YWlSZVRjd0NYSUcyYngxZGZkdVVvempVajV2U2ZIeDF3anBoVnZFblZ3SGhDeVRiV0VPWVY4emRhQit4eWFhOXh2R1ZkQ2tXOE41OUJSb0NhS0k9IiwibWFjIjoiMGUzMDM3NGRiNDg5ODliNzUyYTg1NGQzZTY3MzdlMjVkODBlNThjMzU4MTU4Y2Q2OGFhMzJkZDhiZGQ0MmUxYiJ9; expires=Mon, 07-Dec-2026 09:20:19 GMT; Max-Age=7200; path=/; httponly
+< X-Frame-Options: SAMEORIGIN
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Referrer-Policy: strict-origin-when-cross-origin
+< 
+{ [4097 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [3151 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4607 bytes data]
+* Connection #1 to host imagevenue.com left intact
