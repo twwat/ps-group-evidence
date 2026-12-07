@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "dulotech.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "dulotech.com.",
+      "type": 16,
+      "TTL": 3600,
+      "data": "v=spf1 include:spf.titan.email ~all"
+    }
+  ],
+  "Comment": "Response from 162.159.25.156."
+}
