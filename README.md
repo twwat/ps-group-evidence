@@ -228,6 +228,7 @@ Each folder is one item of evidence.
 |  | [E236](E236_wayback-kaotic.com-contact-2012-stiffnetwork-email/) | 2012-01-20 | the user's screenshot of the archive.org capture https://web.archive.org/web/20120120174320/http://kaotic.com/contact.php | [Link](https://web.archive.org/web/20120120174320/http://kaotic.com/contact.php) |
 |  | [E237](E237_daftporn-sidebar-link-to-inhumanity/) |  | https://www.daftporn.com/toplist.php?id=16 (live request, redirect not followed) | [Link](https://web.archive.org/web/20261203203218/https://www.daftporn.com/) |
 |  | [E238](E238_daftporn-bigcocker-same-server-registrar/) |  | https://rdap.verisign.com/com/v1/domain/daftporn.com | [Link](https://api.mnemonic.no/pdns/v3/37.128.144.49) |
+|  | [E239](E239_wayback-bigcocker.com-2017-contact-thedaft-daftporn/) | 2017-03-08 | the user's saved copy (browser 'save page') of the archive.org capture https://web.archive.org/web/20170308015007/http://www.bigcocker.com/ | [Link](https://web.archive.org/web/20170308015007/http://www.bigcocker.com/) |
 
 ## Footnotes in the forum post
 
