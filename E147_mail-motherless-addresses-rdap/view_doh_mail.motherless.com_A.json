@@ -1,0 +1,23 @@
+{
+  "Status": 3,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "mail.motherless.com.",
+      "type": 1
+    }
+  ],
+  "Authority": [
+    {
+      "name": "com.",
+      "type": 6,
+      "TTL": 900,
+      "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1796347428 1800 900 604800 900"
+    }
+  ],
+  "Comment": "Response from 2001:503:d414::30."
+}
