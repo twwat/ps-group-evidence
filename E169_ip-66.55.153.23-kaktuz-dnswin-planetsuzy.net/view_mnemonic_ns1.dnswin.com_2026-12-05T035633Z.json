@@ -1,0 +1,59 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 3,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1483621881392,
+      "lastUpdatedTimestamp": 1698494306284,
+      "times": 15,
+      "tlp": "white",
+      "query": "ns1.dnswin.com",
+      "answer": "104.250.138.186",
+      "minTtl": 300,
+      "maxTtl": 3600,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1698450539341,
+      "firstSeenTimestamp": 1435930766000,
+      "rrclass": "in",
+      "rrtype": "a"
+    },
+    {
+      "createdTimestamp": 1483122694430,
+      "lastUpdatedTimestamp": 1484009876625,
+      "times": 368,
+      "tlp": "white",
+      "query": "ns1.dnswin.com",
+      "answer": "198.136.27.154",
+      "minTtl": 3600,
+      "maxTtl": 3600,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1432330978000,
+      "firstSeenTimestamp": 1357993434000,
+      "rrclass": "in",
+      "rrtype": "a"
+    },
+    {
+      "createdTimestamp": 1483115248015,
+      "lastUpdatedTimestamp": 1483115248015,
+      "times": 85,
+      "tlp": "white",
+      "query": "ns1.dnswin.com",
+      "answer": "69.59.17.3",
+      "minTtl": 3600,
+      "maxTtl": 3600,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1353223074000,
+      "firstSeenTimestamp": 1338395121000,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 3
+}
