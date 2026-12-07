@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "javbangers.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "javbangers.com.",
+      "type": 16,
+      "TTL": 3600,
+      "data": "v=spf1 include:_spf.mail-usa.com -all"
+    }
+  ],
+  "Comment": "Response from 2400:52e0:fff0::1."
+}
