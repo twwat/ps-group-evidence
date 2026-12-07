@@ -238,6 +238,7 @@ Each folder is one item of evidence.
 |  | [E246](E246_section2-frontpages-address-and-z233-2026-12-07/) | 2026-12-07 | live HTTPS requests from this computer to each site's front page, 2026-12-07 ~07:22 UTC (curl -v: connection log with the address connected to, response headers, page body) | [Link](https://imgbox.com/) |
 | [129] | [E247](E247_planetsuzy.org-frontpage-address-and-z233-2026-12-07/) | 2026-12-07 | live requests to https://www.planetsuzy.org/ (301 to http; its 162-byte redirect body is identical to one already in E044, so only its headers are kept) and http://www.planetsuzy.org/ from the user's other computer by N:/wayback/fetch.ps1, 2026-12-07 07:22 UTC | [Link](http://www.planetsuzy.org/) |
 |  | [E248](E248_imgbox-sendvid-same-server-103.252.221.26/) | 2021-07-30 | api.mnemonic.no passive DNS for 103.252.221.26 and dns.google answers for cache.sendvid.com and videos4.sendvid.com, fetched 2026-12-07; a direct connection attempt to 103.252.221.26 (no answer) | [Link](https://api.mnemonic.no/pdns/v3/103.252.221.26) |
+| [131] | [E249](E249_media-servers-on-88.80.17.14-dns-2026-12-07/) | 2026-12-07 | dns.google A-record answers for the 19 names VirusTotal lists on 88.80.17.14 (E186), and api.mnemonic.no passive DNS for 88.80.17.14, fetched 2026-12-07 | [Link](https://dns.google/resolve?name=cdn.kaotic.com&type=A) |
 
 ## Footnotes in the forum post
 
