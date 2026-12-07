@@ -1,0 +1,23 @@
+URL: https://web.archive.org/cdx/search/cdx?url=pimpandhost.com/&from=20260701&to=20260910&output=json&fl=timestamp,original,statuscode,mimetype,length
+Fetched (UTC): 2026-12-07T144203Z
+Resolved address(es): 207.241.237.3
+Status: 200 OK
+Transfer-Encoding: chunked
+Connection: keep-alive
+server-timing: exclusion.robots;dur=0.052601, exclusion.robots.policy;dur=0.044977, esindex;dur=0.005887,TR;dur=0,Tw;dur=0,Tc;dur=1,BYPASS
+x-app-server: wwwb-app217-dc8
+x-ts: 200
+x-tr: 1749
+X-location: cdx
+X-RL: 0
+X-NA: 0
+X-Page-Cache: BYPASS
+X-NID: Cyberzone S.A.
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 1
+X-be: wb_cdx_pygwb_nomatch
+Content-Type: application/json
+Date: Mon, 07 Dec 2026 14:42:07 GMT
+Set-Cookie: wb-cdx-nomatch-SERVER=wwwb-app217; path=/
+Server: nginx
