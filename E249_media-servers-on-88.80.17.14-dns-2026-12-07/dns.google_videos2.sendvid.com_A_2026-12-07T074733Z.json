@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"videos2.sendvid.com.","type":1}],"Answer":[{"name":"videos2.sendvid.com.","type":5,"TTL":21600,"data":"cdn-nf.sendvid.com."},{"name":"cdn-nf.sendvid.com.","type":1,"TTL":21600,"data":"88.80.17.14"}],"Comment":"Response from 45.83.249.12."}
