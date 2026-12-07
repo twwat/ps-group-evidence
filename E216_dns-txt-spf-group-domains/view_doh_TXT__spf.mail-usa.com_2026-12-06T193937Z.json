@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": true,
+  "CD": false,
+  "Question": [
+    {
+      "name": "_spf.mail-usa.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "_spf.mail-usa.com.",
+      "type": 16,
+      "TTL": 1800,
+      "data": "v=spf1 ip4:88.80.22.80 ip6:2a00:16b0:242:25::f -all"
+    }
+  ],
+  "Comment": "Response from 172.64.33.65."
+}
