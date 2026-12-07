@@ -224,6 +224,7 @@ Each folder is one item of evidence.
 |  | [E231](E231_saved-page-crt.sh-imagevenue.com/) |  | the user's saved copy (browser 'save page') of crt.sh _ imagevenue.com | the user's saved copy (browser 'save page') of crt.sh _ imagevenue.com |
 |  | [E232](E232_saved-page-crt.sh-imgbox.com/) |  | the user's saved copy (browser 'save page') of crt.sh _ imgbox.com | the user's saved copy (browser 'save page') of crt.sh _ imgbox.com |
 |  | [E234](E234_mnemonic-pdns-motherless.com/) |  | https://api.mnemonic.no/pdns/v3/motherless.com?limit=1000 (mnemonic passive DNS API, JSON) | [Link](https://api.mnemonic.no/pdns/v3/motherless.com?limit=1000) |
+|  | [E235](E235_certspotter-wekan.securest.org/) | 2026-12-01 | https://api.certspotter.com/v1/issuances?domain=wekan.securest.org&expand=dns_names&expand=issuer | [Link](https://sslmate.com/certspotter/search?domain=wekan.securest.org) |
 
 ## Footnotes in the forum post
 
