@@ -1,0 +1,23 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "_net2.no-ack.net.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "_net2.no-ack.net.",
+      "type": 16,
+      "TTL": 3600,
+      "data": "v=spf1 ip6:2a0c:5700::/29  -all"
+    }
+  ],
+  "Comment": "Response from ns1.dnsserv.se.(31.22.94.53)."
+}
