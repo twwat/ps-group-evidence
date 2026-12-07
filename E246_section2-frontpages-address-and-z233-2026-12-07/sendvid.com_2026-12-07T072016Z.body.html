@@ -1,0 +1,461 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <meta charset="utf-8"/>
+
+    <title>Upload and Share Videos - Sendvid</title>
+  <meta name="description" content="Upload and share videos instantly. It's free and simple. No signup required."/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,minimal-ui"/>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+
+  <style type="text/css">
+  #preload-01 {background: url(/assets/clouds-1d4ec0bc4ced986e867e5da480d22eb9.png) no-repeat -9999px -9999px;}
+</style>
+
+
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon"/>
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon-dae20db09b635822e00dce9e95179c2c.png"/>
+  <link rel="apple-touch-icon" sizes="57x57" href="/assets/apple-touch-icon-57x57-dae20db09b635822e00dce9e95179c2c.png"/>
+  <link rel="apple-touch-icon" sizes="72x72" href="/assets/apple-touch-icon-72x72-c4b09a77d057593282f49b3fa9bd391a.png"/>
+  <link rel="apple-touch-icon" sizes="76x76" href="/assets/apple-touch-icon-76x76-7bfdd4b029b8bd06480ecad9410356a7.png"/>
+  <link rel="apple-touch-icon" sizes="114x114" href="/assets/apple-touch-icon-114x114-a097d0a8fd18b2cfabeca5e277cd6d04.png"/>
+  <link rel="apple-touch-icon" sizes="120x120" href="/assets/apple-touch-icon-120x120-2d26e3fa5fca3ff79406b47f84a9fdd1.png"/>
+  <link rel="apple-touch-icon" sizes="144x144" href="/assets/apple-touch-icon-144x144-8dc551b3084b29518c6abb7f93256c7d.png"/>
+  <link rel="apple-touch-icon" sizes="152x152" href="/assets/apple-touch-icon-152x152-26c21435edc004f9e220e20796386e21.png"/>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <meta name="google-site-verification" content="vZ7tmnlUbaULjrLx-3wfCJOv9E37yctErvGymKXQL7g"/>
+  <meta name="google-site-verification" content="qDd4qDEuw_xi__rtemu1yv_2G9aZ9SeC3FIZ-38P0Mw"/>
+  <meta name="exoclick-site-verification" content="ef2f6bc5609b3ec7d98ccae32f7401f9"/>
+  <!--
+  <meta name="apple-itunes-app" content="app-id=989134130"/>
+  -->
+  <meta name="msvalidate.01" content="8088E6014CFD78990F3DE4A02545D9B3"/>
+
+
+
+    <link rel="image_src" href="https://sendvid.com/assets/svpreview-42bad39ebb228023100c7b8db96cce4a.png"/>
+    <meta property="og:image" content="https://sendvid.com/assets/svpreview-42bad39ebb228023100c7b8db96cce4a.png"/>
+    <meta property="og:site_name" content="Sendvid"/>
+    <meta property="og:url" content="https://sendvid.com/"/>
+    <meta property="og:title" content="Upload and share your videos instantly."/>
+    <meta property="og:type" content="article"/>
+
+
+  <script type="text/javascript">
+      var logged_in = false;
+      var user_logged_in = false;
+      var env_production = true;
+      var fu_max_file_size = 1000;
+      var app_id_facebook = '283868891821069';
+      var app_id_google = '256990128078-177f7tnpq7u6touckn1phru6km77kbea.apps.googleusercon$';
+      var device = navigator.userAgent.toLowerCase();
+      var ios = device.match(/(iphone|ipod|ipad)/);
+      var iphone = device.match(/(iphone)/);
+      var chrome = device.match(/crios/);
+      var is_touch_device = 'ontouchstart' in document.documentElement;
+  </script>
+
+
+  <script src="/assets/preflight-6f76d03e855720c167da7b77c432ed64.js"></script>
+
+  <link href="/assets/application-ac33bd9e2f1ebfc80c0c8999dac8326e.css" media="screen" rel="stylesheet" />
+  <!-- HTML5 shim, for IE6-8 support of HTML elements -->
+  <!--[if lt IE 9]>
+<script src="/assets/html5-55f2a038d09ef2a5d7427c5bda7c7e96.js"></script>
+<script src="/assets/placeholders-aaa68d00771cda07c1c7e54e0abd632d.js"></script>
+<![endif]-->
+
+  <script src="//imasdk.googleapis.com/js/sdkloader/ima3.js"></script>
+
+  <script src="//vjs.zencdn.net/4.12/video.js"></script>
+
+
+
+
+
+  <meta content="authenticity_token" name="csrf-param" />
+<meta content="swb5ExjmpOYsoYhJcqn3NnIrRb7FHAvna5NPbi40L40=" name="csrf-token" />
+
+  <script type="text/javascript">
+      function logit(txt) {
+          // $('#logit').append("<div>" + txt + "</div>");
+      }
+  </script>
+
+    <style type="text/css">
+      .text-shadow {
+          text-shadow: 0 0 6px #000;
+      }
+      .uploadbox .pure-button-primary {
+          background-color: #dcbf0b;
+          color: #ffffff;
+          display: inline-block;
+          width: auto;
+          padding-left: 20px;
+          padding-right: 20px;
+      }
+      .uploadbox .pure-button-primary:hover {
+          background-color: #e8e8e8;
+          color: #202020;
+      }
+      #above-the-fold-container {
+          border: 0;
+          padding: 0 10px;
+      }
+      @media all and (max-width: 768px){
+          .features .feature-item {
+              flex: 1 0 48%;
+              padding: 28px 22px;
+          }
+      }
+  </style>
+
+
+  <script src="/js/clipboard.min.js"></script>
+
+</head>
+<body class=" ">
+<script type="text/javascript" src="https://adsmediabox.com/ads.js?z=233&ad_height=300&adstrade=654871"></script>
+
+<!-- Background content -->
+
+  <div id="bg-stretch"></div>
+
+
+
+
+<!-- Header -->
+<header class="header">
+  <!-- Menu btn -->
+  <a href="#" class="btn-menu transition" style="color: unset;">
+    <span class="frs transition3"></span>
+    <span class="sec transition3"></span>
+    <span class="thr transition3"></span>
+  </a>
+
+
+</header> <!-- End Header -->
+
+<div class="notice" id="notice" style="display:none;">
+  <a href="#" class="pure-button dismiss" data-dismiss="notice">&times;</a>
+  <span></span>
+
+</div>
+
+<div class="alert" id="alert" style="display:none;">
+  <a href="#" class="pure-button dismiss" data-dismiss="alert">&times;</a>
+  <span></span>
+</div>
+
+
+<script type="text/javascript">
+
+
+    $('.dismiss').click(function (e) {
+        $('#' + $(this).data('dismiss')).fadeOut();
+    });
+</script>
+
+
+<div class="alert" style="display:none;"></div>
+
+
+<!-- Main content -->
+<div class="content">
+  
+
+
+<div id="above-the-fold-container">
+  <div class="sendbox slim transparentbg">
+    <div class="inner">
+
+      <header>
+  <a class="logobox" href="/">
+    <p class="logo">sendvid</p>
+    <p class="tagline">Instant video upload.</p>
+  </a>
+</header>
+
+
+      <div class="body" id="upload-container">
+        <div class="uploadbox" id="fileupload-select" style="margin-top: 12px;">
+            <div style="margin:auto;">
+              <form accept-charset="UTF-8" action="/api/v1/videos?cb=622" enctype="multipart/form-data" id="fileupload-form" method="post"><div style="display:none"><input name="utf8" type="hidden" value="&#x2713;" /><input name="authenticity_token" type="hidden" value="swb5ExjmpOYsoYhJcqn3NnIrRb7FHAvna5NPbi40L40=" /></div>
+                <a href="#" class="pure-button pure-button-primary pure-button-block transition btn-file" style="max-width: 100%;width:320px;">
+                  UPLOAD
+                  <input id="fileupload" type="file" name="video" accept="video/avi,video/animaflex,video/x-ms-asf,video/x-ms-asf-plugin,video/msvideo,video/x-msvideo,video/avs-video,video/x-dv,video/dl,video/x-dl,video/x-dv,video/fli,video/x-fli,video/x-atomic3d-feature,video/gl,video/x-gl,video/x-isvideo,video/mpeg,video/x-motion-jpeg,video/quicktime,video/x-sgi-movie,video/mpeg,video/x-mpeg,video/x-mpeq2a,video/mpeg,video/x-mpeg,video/mpeg,video/x-sgi-movie,video/quicktime,video/x-qtc,video/vnd.rn-realvideo,video/x-scm,video/vdo,video/vivo,video/vnd.vivo,video/vivo,video/vnd.vivo,video/vosaic,video/x-amt-demorun,video/x-amt-showrun,video/mp4,video/*,.3gp,.avi,.divx,.flv,.mov,.mp4,.mpeg,.mpg,.mts,.mkv,.qt,.ts,.wmv"/>
+                </a>
+</form>            </div>
+
+
+          <div class="text-center" style="margin-top:32px; margin-bottom:0;">
+            <a href="http://imgbox.com/?src=sv_fp" target="_blank" class="got-photos">Got Photos to Upload?</a>
+          </div>
+
+          <div style="margin:auto; margin-top:40px;" class="text-center">
+            <a href="https://itunes.apple.com/us/app/id989134130" target="_blank"><img alt="Download appstore" src="/assets/download-appstore-b9808e35beb7418ca915cdd764ac5482.svg" /></a>
+          </div>
+        </div>
+
+        <div class="uploadbox wide hidden" id="fileupload-details" style="margin: 42px 0 42px;">
+          <div class="progressbox">
+            <div class="pure-g">
+              <div class="pure-u-1 pure-u-md-1-2">
+                <p style="font-size: 18px;">UPLOADING VIDEO</p>
+              </div>
+              <div class="pure-u-1 pure-u-md-1-2 hide-sm">
+                <p class="text-right" style="font-size: 18px;"><span id="fileupload-files-doing">0</span> OF
+                  <span id="fileupload-files-count">0</span></p>
+              </div>
+            </div>
+            <div class="progress" id="progress">
+              <div class="pbar" style="width: 0%"></div>
+            </div>
+            <div class="pure-g">
+              <div class="pure-u-1 pure-u-md-1-2 hide-iphone">
+                <p class="dark center-sm" id="fileupload-current-file-name">video</p>
+              </div>
+              <div class="pure-u-1 pure-u-md-1-2">
+                <p class="text-right center-sm"><span id="fileupload-current-file-size-uploaded">0</span> OF
+                  <span id="fileupload-current-file-size">0</span> MB /
+                  <span class="dark"><span id="fileupload-current-file-progress">0</span>%</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <form accept-charset="UTF-8" action="/" id="postUploadRedirectForm" method="post"><div style="display:none"><input name="utf8" type="hidden" value="&#x2713;" /><input name="authenticity_token" type="hidden" value="swb5ExjmpOYsoYhJcqn3NnIrRb7FHAvna5NPbi40L40=" /></div>
+    <input id="video_list" name="video_list" type="hidden" />
+    <input id="secret" name="secret" type="hidden" />
+</form>
+  <!--
+  <div id="learn-more" onClick="ga('send','event','link','click','learn-more-front-page')"><a href="#about-sendvid" data-scroll>Learn More <span class="icon-angle-down"></span></a></div>
+  -->
+
+  <div class="text-shadow welcome-text">
+    Welcome to Sendvid, the hassle-free video sharing platform. Upload your videos quickly with just a few clicks—no account needed.
+    Share instantly with a unique link and easily embed on websites, blogs, or social media. Sendvid supports all mainstream video formats
+    ensuring seamless access on any device. Your privacy is a priority; control who views your content with flexible sharing options.
+    Experience fast, reliable, and user-friendly video hosting with Sendvid.
+  </div>
+
+  <div class="features">
+    <div class="feature-item">
+      <p>
+        <span class="icon-holder"><i class="fa-solid fa-share-nodes"></i></span>
+        Effortless Video Sharing!
+      </p>
+      Upload, share, and enjoy your videos with our intuitive platform. Experience simplicity and clear quality while keeping your content secure.
+    </div>
+    <div class="feature-item">
+      <p>
+        <span class="icon-holder"><i class="fa-solid fa-database"></i></span>
+        Cutting Edge Storage!
+      </p>
+      Sendvid ensures your videos are securely stored and easily accessible, combining straightforward uploading and sharing with dependable data protection.
+    </div>
+    <div class="feature-item">
+      <p>
+        <span class="icon-holder"><i class="fa-solid fa-user-group"></i></span>
+        Join a Large Community <span class="hide-sm"> for Free!</span>
+      </p>
+      Upload and share your videos without any cost or sign-up hassle. Sendvid makes video sharing accessible and easy for everyone.
+    </div>
+    <div class="feature-item">
+      <p>
+        <span class="icon-holder"><i class="fa-solid fa-cubes"></i></span>
+        Simple and Straightforward!
+      </p>
+      With Sendvid, uploading and sharing your videos is as easy as 1-2-3—experience a user-friendly interface designed for effortless video management.
+    </div>
+  </div>
+</div>
+
+</div> <!-- End Main content -->
+
+
+<!-- Footer -->
+<footer class="application-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <p>
+        <strong>Sendvid. Free and simple video hosting with easy sharing. Upload and share videos instantly, with privacy controls and no account required!</strong>
+      </p>
+    </div>
+    <hr>
+    <div class="footer-mid">
+      <a href="https://www.facebook.com/sendvid" class="facebook" target="_blank">
+        <i class="icon-icn-facebook"></i>
+      </a>
+      <a href="http://www.reddit.com/r/sendvid" class="reddit" target="_blank">
+        <i class="icon-icn-reddit"></i>
+      </a>
+    </div>
+    <hr>
+    <div class="footer-bot">
+      <a href="/help/faq" target="_blank">Help</a>
+      <span>&bull;</span>
+      <a href="/help/about" target="_blank">About</a>
+      <span>&bull;</span>
+      <a href="/help/dmca" target="_blank">DMCA</a>
+      <span>&bull;</span>
+      <a href="/help/dmca" target="_blank">Report Abuse</a>
+      <span>&bull;</span>
+      <a href="/help/privacy" target="_blank">Privacy</a>
+      <span>&bull;</span>
+      <a href="/help/tos" target="_blank">Terms</a><br/>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Menu, Login, Singup -->
+<!-- Menu navigation -->
+<nav class="menu transition2">
+  <div class="inner transition2">
+
+    <!-- Menu -->
+    <ul class="list-menu unstyled transition2">
+
+      <li class="show-mobile"><a href="/" class="transition">Upload Video</a></li>
+      <li class="logged-in-show"><a href="/videos" class="transition">My Videos</a></li>
+      <li class="logged-in-show"><a href="/account" class="transition">My Account</a></li>
+      <li class="logged-in-show"><a class="transition" data-method="delete" href="/users/sign_out" rel="nofollow">Sign Out</a></li>
+
+      <li class="logged-in-hide"><a href="#" class="transition btn-login">Login</a></li>
+      <li class="logged-in-hide"><a href="#" class="transition btn-signup">Sign Up</a></li>
+      <li style="display:none;"><a href="#" class="transition">Go Pro</a></li>
+      <li class="logged-in-hide"><p class="orline">OR LOG IN WITH</p></li>
+      <li class="logged-in-hide">
+        <a href="#" class="pure-button pure-button-default pure-button-block btn-face transition facebook-login-button">Facebook</a>
+      </li>
+      <li class="logged-in-hide" style="display: none;">
+        <a href="/auth/twitter" class="pure-button pure-button-default pure-button-block btn-twit transition twitter-login">Twitter</a>
+      </li>
+      <li class="logged-in-hide">
+        <a href="/auth/google_oauth2" class="pure-button pure-button-default pure-button-block btn-goog transition googleplus-login">Google</a>
+      </li>
+    </ul> <!-- End Menu -->
+
+    <!-- Login box -->
+    <div class="account login transition2">
+      <h2>Login</h2>
+      <p class="intro">Your account is waiting for you</p>
+
+      <div id="login_errors" style="display:none;">
+        <div class="error">Login incorrect.</div>
+      </div>
+
+      <form accept-charset="UTF-8" action="/users/sign_in" class="pure-form pure-form-stacked form-account" data-remote="true" format="json" id="login_form" method="post"><div style="display:none"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <fieldset>
+          <input type="email" name="user[email]" class="form-email" id="input-l-email" placeholder="Email Address" required>
+          <input type="password" name="user[password]" class="form-control form-pass" id="input-l-pass" placeholder="Password" minlength=8 pattern=".{8,}" required title="8 Characters Minimum">
+
+          <button type="submit" class="pure-button pure-button-primary pure-button-block transition" id="login_button">LOG IN</button>
+          <p>Don’t have an account? <a href="#" class="btn-signuptxt transition">Sign Up</a></p>
+          <p><a href="/users/password/new" class="transition">Forgot your password?</a></p>
+          <p><a href="/users/confirmation/new" class="transition">Resend confirmation?</a></p>
+
+
+        </fieldset>
+        </form><!--form-->
+
+    </div> <!-- End Login box -->
+
+
+    <!-- Login box -->
+    <div class="account signup transition2">
+      <h2>Sign Up</h2>
+      <p class="intro">Start using Sendvid in minutes</p>
+
+
+      <form accept-charset="UTF-8" action="/users" class="pure-form pure-form-stacked form-account" data-remote="true" format="json" id="signup_form" method="post"><div style="display:none"><input name="utf8" type="hidden" value="&#x2713;" /></div>
+        <fieldset>
+          <div id="signup_errors" style="display:none;"></div>
+
+          <input type="email" class="form-email" id="input-email" placeholder="Email Address" name="user[email]" required>
+
+          <input type="password" class="form-control form-pass" id="input-pass-signup" placeholder="Password" name="user[password]" minlength=8 pattern=".{8,}" required title="8 Characters Minimum">
+
+          <button type="submit" class="pure-button pure-button-primary pure-button-block transition" id="signup_button">CREATE
+            ACCOUNT
+          </button>
+
+          <p>Please read our <a href="/terms">Terms &amp; Conditions</a></p>
+          <p>Already have an account? <a href="#" class="btn-logintxt transition">Sign In</a></p>
+
+        </fieldset>
+        </form><!--form-->
+
+    </div> <!-- End Login box -->
+
+
+  </div>
+</nav> <!-- Menu navigation -->
+
+
+
+<script src="/assets/application-93870911280b4e1557082813c80557e1.js"></script>
+
+  <script src="/assets/fileupload-7fcd957a011c8f5aa7e83e4268f1129e.js"></script>
+
+
+
+
+<script>
+    smoothScroll.init({
+        updateURL: false
+    });
+</script>
+
+
+<!--
+  <script>
+      (function (i, s, o, g, r, a, m) {
+          i['GoogleAnalyticsObject'] = r;
+          i[r] = i[r] || function () {
+              (i[r].q = i[r].q || []).push(arguments)
+          }, i[r].l = 1 * new Date();
+          a = s.createElement(o),
+              m = s.getElementsByTagName(o)[0];
+          a.async = 1;
+          a.src = g;
+          m.parentNode.insertBefore(a, m)
+      })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+      //ga('create', 'UA-56664377-1', 'auto');
+      //ga('create', 'UA-56664377-1'); //, {'sampleRate': 5}
+      //ga('send', 'pageview');
+      ga('create', 'UA-101605702-3', 'auto');
+      ga('send', 'pageview');
+      
+
+  </script>-->
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QJ13KY3EDZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-QJ13KY3EDZ');
+    </script>
+
+
+
+
+<script data-cfasync="false">!function(){"use strict";for(var t="cmeccZYhfZb^W^[_`PURNLXWMYIQXJKEDNK>EI?M!K;B@@B3553A0>4:=))%$7*4&-.4\"d/~&*{&!tuvT~{nuy~}t|xqeonjnrr^j^_s^^fddhbeQVhSSNYMMKRHPREJDBJ?=D><D@@F>825=/00,00,>/&:.1(! 2\"*{z{{{&}{{ww' ~yxmlksrqlj{kcbsgot`cqp]^m\\g[]ZYdg_ZQQ[[[JMSELFCSDRJ>NBGEdcru'&tq,TTiXW1Uffffffffffffffffffffffffffllllllllllllllllllllllllll!!!!!!!!!!$kNH ~h;@@jWkgrfd4`]Yq_4?<\\Y+?/<<&%(0$$%&111.$( $&xu e& \"otqs~}xz@@43@@*]d*'%n$9%mk\\\",YS]cTRN`LvDE('37)a".replace(/((\x40){2})/g,"$2").split("").map(((t,n)=>{const r=t.charCodeAt(0)-32;return r>=0&&r<95?String.fromCharCode(32+(r+n)%95):t})).join(""),n=[0,7,14,20,26,32,38,44,50,56,60,61,62,72,85,88,91,94,102,105,110,113,120,122,128,134,140,153,157,159,160,166,171,172,174,176,178,181,184,188,192,197,203,210,218,224,232,234,235,240,242,246,247,247,248,310,311,312,315,331,336,337,344,351,357,369,377,387,388,393,398,403,404,405,411],r=0;r<n.length-1;r++)n[r]=t.substring(n[r],n[r+1]);var s=[n[0],n[1],n[2],n[3],n[4],n[5],n[6],n[7],n[8]];s.push(s[0]+n[9]);var o=window,e=o.Math,c=o.Error,i=o.RegExp,l=o.document,u=o.Uint8Array,f=o.Date.now,h=e.floor,a=e.random,d=o.JSON.stringify,v=o.String.fromCharCode;r=[s[5],n[10]+s[6],n[11]+s[6],n[12],n[13],n[14],n[15],n[16],n[17]];const w=n[18]+s[7],p={2:w+n[19],15:w+n[19],9:w+s[3],16:w+s[3],10:w+s[2],17:w+s[2],19:w+n[20],20:w+n[20],21:w+n[20]},g=n[21]+s[7],x={2:s[1],15:s[1],9:s[3],16:s[3],10:s[2],17:s[2],5:n[22],7:n[22],19:n[20],20:n[20],21:n[20]},E={15:n[23],16:n[24],17:n[25],19:s[4],20:s[4],21:s[4]},y=n[26],$=y+n[27],m=y+s[5],Y=n[28]+s[0]+n[29],q=n[30],B=q+n[31],D=q+(s[0]+n[32]),N=q+s[9],S=q+(s[9]+n[33]),k=[n[34],n[35],n[36],n[37],n[38],n[39],n[40],n[41],n[42],n[43]];const J=t=>{const[s]=t.split(n[46]);let[o,e,l]=((t,n)=>{let[r,s,...o]=t.split(n);return s=[s,...o].join(n),[r,s,!!o.length]})(t,n[47]);var u;l&&function(t,r){try{return n[44],t()}catch(t){if(r)return r(t)}}((()=>{throw new c(n[48])}),typeof handleException===n[45]?t=>{null===handleException||void 0===handleException||handleException(t)}:u);const f=new i(n[49]+s+n[50],n[51]),[h,...a]=o.replace(f,n[52]).split(n[53]);return{protocol:s,origin:o,[r[0]]:h,path:a.join(n[53]),search:e}},M=36e5,R=n[54],j=[[97,122],[65,90],[48,57]],K=(t,n)=>h(a()*(n-t+1))+t;function Q(t){let r=n[52];for(let n=0;n<t;n++)r+=R.charAt(h(a()*R.length));return r}const T=()=>{const t=k[K(0,k.length-1)],r=K(0,1)?K(1,999999):(t=>{let r=n[52];for(let n=0;n<t;n++)r+=v(K(97,122));return r})(K(2,6));return t+n[55]+r},W=(t,r)=>(null==t?void 0:t.length)?t.split(n[56]).map((t=>{const s=t.indexOf(n[55])+1,o=t.slice(0,s),e=t.slice(s);return o+r(e)})).join(n[56]):n[52],Z=(t,r)=>{const{search:s,origin:e}=J(t),c=s?s.split(n[56]):[],[i,l]=((t,n)=>{const r=[],s=[];return t.forEach((t=>{t.indexOf(n)>-1?s.push(t):r.push(t)})),[r,s]})(c,y);if(!i.length)return t;const u=((t,n)=>{const r=[],s=K(t,n);for(let t=0;t<s;t++)r.push(T());return r})(...c.length>4?[0,2]:[5,9]),f=n[57]+r;i.find((t=>t===f))||i.push(f);const d=(t=>{const n=[...t];let r=n.length;for(;0!==r;){const t=h(a()*r);r--,[n[r],n[t]]=[n[t],n[r]]}return n})([...i,...u]);let w=((t,r)=>{const s=(t=>{let n=t%71387;return()=>n=(23251*n+12345)%71387})((t=>t.split(n[52]).reduce(((t,n)=>31*t+n.charCodeAt(0)&33554431),19))(t)),e=(c=r,W(c,o.decodeURIComponent)).split(n[52]).map((t=>((t,n)=>{const r=t.charCodeAt(0);for(const t of j){const[s,o]=t;if(r>=s&&r<=o){const t=o-s+1,e=s+(r-s+n())%t;return v(e)}}return t})(t,s))).join(n[52]);var c;return t+n[56]+(t=>W(t,o.encodeURIComponent))(e)})(Q(K(2,6))+n[55]+Q(K(2,6)),d.join(n[56]));return l.length>0&&(w+=n[56]+l.join(n[56])),e+n[47]+w};function _(t,r){const s=function(t){const r=new i(m+n[58]).exec(t.location.href);return r&&r[1]?r[1]:null}(t);return s?r.replace(n[59],n[60]+s+n[53]):r}const b=n[62];function z(){if(((t,s=o)=>{const[e]=((t,s)=>{let o;try{if(o=s[t],!o)return[!1,o];const e=n[28]+t+n[61];return o[r[1]](e,e),o[r[2]](e)!==e?[!1,o]:(o[r[3]](e),[!0])}catch(t){return[!1,o,t]}})(t,s);return e})(n[64]))try{const t=o.localStorage[r[2]](b);return[t?o.JSON.parse(t):null,!1]}catch(t){return[null,!0]}return[null,!0]}function L(t,r,s){let o=(/https?:\/\//.test(t)?n[52]:n[65])+t;return r&&(o+=n[53]+r),s&&(o+=n[47]+s),o}const X=(()=>{var t;const[s,e]=z();if(!e){const e=null!==(t=function(t){if(!t)return null;const r={};return o.Object.keys(t).forEach((s=>{const e=t[s];(function(t){const r=null==t?void 0:t[0],s=null==t?void 0:t[1];return typeof r===n[63]&&o.isFinite(+s)&&s>f()})(e)&&(r[s]=e)})),r}(s))&&void 0!==t?t:{};o.localStorage[r[1]](b,d(e))}return{get:t=>{const[n]=z();return null==n?void 0:n[t]},set:(t,n,s)=>{const c=[n,f()+1e3*s],[i]=z(),l=null!=i?i:{};l[t]=c,e||o.localStorage[r[1]](b,d(l))}}})(),F=(H=X,(t,n)=>{const{[r[0]]:s,path:o,search:e}=J(t),c=H.get(s);if(c)return[L(c[0],o,e),!1];if((null==n?void 0:n[r[4]])&&(null==n?void 0:n[r[5]])){const{[r[0]]:t}=J(null==n?void 0:n[r[4]]);return t!==s&&H.set(s,n[r[4]],n[r[5]]),[L(n[r[4]],o,e),!0]}return[t,!1]});var H;const I=t=>K(t-M,t+M),P=t=>{const r=new i($+n[66]).exec(t.location.href),s=r&&r[1]&&+r[1];return s&&!o.isNaN(s)?(null==r?void 0:r[2])?I(s):s:I(f())},U=[1,3,6,5,8,9,10,11,12,13,14,18,22];class V{constructor(t,n,s,e){this.t=t,this.o=n,this.i=s,this.l=e,this.u=t=>this.h.then((n=>n[r[6]](this.v(t)))),this.p=t=>u.from(o.atob(t),(t=>t.charCodeAt(0))),this.$=t=>0!=+t,this.m=l.currentScript,this.h=this.Y()}q(){o[this.B()]={};const t=U.map((t=>this.u(t).then((n=>{const r=n?_(o,n):void 0;return o[this.B()][t]=r,r}))));return o.Promise[r[7]](t).then((t=>(o[this.D()]=t,!0)))}v(t){var r,s;const e=o.navigator?o.navigator.userAgent:n[52],c=o.location.hostname||n[52],i=o.innerHeight,u=o.innerWidth,f=o.sessionStorage?1:0,h=null!==(s=null===(r=l.cookie)||void 0===r?void 0:r.length)&&void 0!==s?s:0,a=this.N();return[i,u,f,P(o),0,t,c.slice(0,100),h,a,e.slice(0,15),this.l].join(n[67])}N(){const t=(new o.Date).getTimezoneOffset();return!t||t>720||t<-720?0:720+t}Y(){const t=o.WebAssembly&&o.WebAssembly.instantiate;return t?t(this.p(this.t),{}).then((({[r[8]]:{exports:t}})=>{const s=t.memory,e=t[r[6]],c=new o.TextEncoder,i=new o.TextDecoder(n[68]);return{[r[6]]:t=>{const n=c.encode(t),r=new u(s.buffer,0,n.length);r.set(n);const o=r.byteOffset+n.length,l=e(r,n.length,o),f=new u(s.buffer,o,l);return i.decode(f)}}})):o.Promise.resolve(void 0)}S(){const t=l.createElement(s[8]);return o.Object.assign(t.dataset,{k:n[69]},this.m?this.m.dataset:{}),t.async=!0,t}}class A extends V{constructor(t,n,r,s){super(t,n,r,s),this.D=()=>B,this.B=()=>D,this.J=t=>_(o,t),o[Y]=this.q(),o[S]=Z}in(t){!this.$(t)||o[g+x[t]]||o[p[t]]||this.M(t)}M(t){this.u(t).then((r=>{o[N+x[t]]=this.o;const e=this.S(),i=E[t],[u]=F(this.J(r)),f=u;if(i){const r=n[70]+i,o=l.querySelector(s[8]+n[71]+r+n[72]);if(!o)throw new c(n[73]+t);const u=o.getAttribute(r).trim();o.removeAttribute(r),e.setAttribute(r,u)}e.src=f,l.head.appendChild(e)}))}}!function(){const t=new A("AGFzbQEAAAABJAZgAAF/YAR/f39/AX9gA39/fwF+YAN/f38Bf2ABfwBgAX8BfwMJCAABAgMABAUABAUBcAEBAQUGAQGAAoACBgkBfwFB0IjAAgsHZwcGbWVtb3J5AgADdXJsAAMZX19pbmRpcmVjdF9mdW5jdGlvbl90YWJsZQEAEF9fZXJybm9fbG9jYXRpb24ABwlzdGFja1NhdmUABAxzdGFja1Jlc3RvcmUABQpzdGFja0FsbG9jAAYK8wcIIQEBf0HACEHACCgCAEETbEGhHGpBh8LXL3AiADYCACAAC8ABAQV/EAAgASAAa0EBanAgAGoiBQRAIAJBAUchB0EAIQBBAyEBA0AgAUEDIABBA3AiCBshARAAIgRBFHBBkAhqLQAAIQICfyAGQQAgCBtFBEBBACAEIAFwDQEaIARBBnBBgAhqLQAAIQILQQELIQYCQCAHDQAQACIEIARBCm4iBEEKbGsNACAEQQpwQaQIai0AACECCyAAIANqIAJBtAgtAABrOgAAIAFBAWshASAAQQFqIgAgBUkNAAsLIAMgBWoLcQIDfwJ+AkAgAUEATA0AA0AgBEEBaiEDIAIgBSAAIARqLQAAQSxGaiIFRgRAIAEgA0wNAgNAIAAgA2owAAAiB0IsUQ0DIAZCCn4gB3xCMH0hBiADQQFqIgMgAUcNAAsMAgsgAyEEIAEgA0oNAAsLIAYL9wQCBH4HfyAAIAFBAxACIQMgACABQQUQAiEFQbAIKAIAIgdBekF8IANCgODbl6IzfUKAqMz7AFQbaiEJIAdBMmoiCCAIbEHoB2whCAJ+IANCgOiNuKQzfUL/p8z7AFgEQCAAIAFBCBACIAdBBmwiACAHQQF0QQRqbK2CpyAAIAdBB2tsbq1CF4ZCgICAAoQMAQtCgICAAiADQoDwv9imM31C/6fM+wBWDQAaIAAgAUEKEAJCF4YLIQZBwAggA0G4CCkDACIEIAMgBFQbIAitgCIEIAdBDmoiCiAJIANCgIDx7ccwVCILG62AQgAgBiADQoCQzKf2MVQiDBuEPgIAEAAaEAAaIAJC6OjRg7fOzpcvNwAAQQdBCkEGQQggA0KA+PH4qDN9QoCozPsAVCIAGyADQoDQxZeDMlQbIANCgJaineUwVCIHG0ELQQZBDCAAGyAHGyAAIAJBCGoQASEAEAAaIwBBEGsiASQAIABBLjoAACABQePetQM2AgwgAEEBaiEJQQAhACABQQxqIg0tAAAiCARAA0AgACAJaiAIOgAAIA0gAEEBaiIAai0AACIIDQALCyABQRBqJAAgACAJaiEAQcAIIAQgCq2AIAVCG4ZCAEKAgIAgQoCAgDBCgICACEKAgIAYIAVCCFEbQoCAgBJCgIDADSADQoCIl9qsMlQbIAwbIANCgJjGrs8xVBsgBxsgCxuEhD4CABAAGkECQQRBBSADQoCQ6oDTMlQiARsQAEEDcCIHGyEJQQVBCCABGyEIQQAhAQNAIABBLzoAACABIAdGIQogCSAIQQAgAEEBahABIQAgAUEBaiEBIApFDQALIAAgAmsLBAAjAAsGACAAJAALEAAjACAAa0FwcSIAJAAgAAsFAEHECAsLRQMAQYAICwaeoqassrYAQZAICx6foKGjpKWnqKmqq62ur7Cxs7S1t21ucG9ycXRzdnUAQbAICw4KAAAAPQAAAP9DMnOcAQ==","11","1.0.629-st","9");o["wsmqlvmt"]=n=>t.in(n)}()}();</script>
+<script data-cfasync="false" data-clbaid="" async src="//adv1.clickadu.net/bn.js" onerror="wsmqlvmt(16)" onload="wsmqlvmt(16)"></script>
+
+
+<!--
+US
+-->
+
+</body>
+</html>
