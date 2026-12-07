@@ -234,6 +234,7 @@ Each folder is one item of evidence.
 |  | [E242](E242_bigcocker.com-trade-links-daftporn-motherless-live/) | 2026-12-07 | live HTTP requests from this computer to https://www.bigcocker.com/top.php?Id=2 and ?Id=306 (response headers saved) and its front page, 2026-12-07 | [Link](https://www.bigcocker.com/) |
 |  | [E243](E243_wayback-viralporn.com-2012-stiffnetwork-adserver-daftporn-link/) | 2012-02-10 | the user's saved copy of the archive.org capture https://web.archive.org/web/20120210043959/http://www.viralporn.com/ | [Link](https://web.archive.org/web/20120210043959/http://www.viralporn.com/) |
 | [126] | [E244](E244_wayback-viralporn.com-2012-contact-stiffnetwork-gmail/) | 2012-02-13 | the user's saved copy and screenshot of the archive.org capture https://web.archive.org/web/20120213170445/http://www.viralporn.com:80/Contact | [Link](https://web.archive.org/web/20120213170445/http://www.viralporn.com:80/Contact) |
+|  | [E245](E245_wayback-viralporn.com-2015-cat28-kaotic-page/) | 2015-03-15 | raw archive.org captures (id_) and archive.org's capture list (CDX), fetched 2026-12-07 07:11-07:15 UTC by the user's script N:/wayback/fetch.ps1 on the user's other computer | [Link](https://web.archive.org/web/20150315225406/http://www.viralporn.com:80/cat_28_external_links) |
 
 ## Footnotes in the forum post
 
