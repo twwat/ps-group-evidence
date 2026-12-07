@@ -1,0 +1,53 @@
+{
+  "passive_dns": [
+    {
+      "address": "88.80.24.247",
+      "first": "2026-08-29T04:09:46",
+      "last": "2026-08-29T04:45:05",
+      "hostname": "collectionofbestporn.com",
+      "record_type": "A",
+      "indicator_link": "/indicator/domain/collectionofbestporn.com",
+      "flag_url": "assets/images/flags/se.png",
+      "flag_title": "Sweden",
+      "asset_type": "domain",
+      "asn": "AS33837 fredrik holmqvist"
+    },
+    {
+      "address": "88.80.24.247",
+      "first": "2026-07-30T19:35:09",
+      "last": "2026-11-25T23:16:32",
+      "hostname": "sendvid.com",
+      "record_type": "A",
+      "indicator_link": "/indicator/domain/sendvid.com",
+      "flag_url": "assets/images/flags/se.png",
+      "flag_title": "Sweden",
+      "asset_type": "domain",
+      "asn": "AS33837 fredrik holmqvist"
+    },
+    {
+      "address": "88.80.24.247",
+      "first": "2026-07-27T15:53:29",
+      "last": "2026-07-27T15:54:24",
+      "hostname": "www.yuvutu.com",
+      "record_type": "A",
+      "indicator_link": "/indicator/hostname/www.yuvutu.com",
+      "flag_url": "assets/images/flags/se.png",
+      "flag_title": "Sweden",
+      "asset_type": "hostname",
+      "asn": "AS33837 fredrik holmqvist"
+    },
+    {
+      "address": "88.80.24.247",
+      "first": "2026-07-27T15:52:53",
+      "last": "2026-08-05T21:44:05",
+      "hostname": "yuvutu.com",
+      "record_type": "A",
+      "indicator_link": "/indicator/domain/yuvutu.com",
+      "flag_url": "assets/images/flags/se.png",
+      "flag_title": "Sweden",
+      "asset_type": "domain",
+      "asn": "AS33837 fredrik holmqvist"
+    }
+  ],
+  "count": 4
+}
