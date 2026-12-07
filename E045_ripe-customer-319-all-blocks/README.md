@@ -2,13 +2,13 @@
 
 **NFOrce's own registry records put the group's sites under one customer, "Customer 319": 72 blocks, 1,651 addresses (L140).**
 
-| Site | Address block | RIPE says | Proof |
-|---|---|---|---|
-| the nine forums (planetsuzy and others) (L141) | 185.107.58.0 - 185.107.58.31 | NFORCE_ENTERTAINMENT, "Customer 319" | [lines 307–309](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L307-L309) |
-| motherless.com (and motherless.xxx before the raid) (L142) | 185.107.81.232 - 185.107.81.239 | NFORCE_ENTERTAINMENT, "Customer 319" | [lines 363–365](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L363-L365) |
-| adsmediabox.com, the group's ad server (L143) | 185.107.68.32 - 185.107.68.63 | NFORCE_ENTERTAINMENT, "Customer 319" | [lines 325–327](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L325-L327) |
-| motherless.com, in 2015 (L144) | 46.166.189.32 - 46.166.189.39 | SECUREST_LTD, "Customer 319 / Securest LTD" | [lines 808–810](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L808-L810) |
-| planetsuzy.org, in 2015 (L145) | 109.201.152.96 - 109.201.152.127 | SECUREST_LTD, "Customer 319 / Securest LTD" | [lines 251–253](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L251-L253) |
+| Site | Address block | On that block | RIPE says | Proof |
+|---|---|---|---|---|
+| the nine forums (planetsuzy and others) (L141) | 185.107.58.0 - 185.107.58.31 | 2023-03-01 → 2026-07-22, the day after the raid (L410, L085) | NFORCE_ENTERTAINMENT, "Customer 319" | [lines 307–309](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L307-L309) |
+| motherless.com (and motherless.xxx before the raid) (L142) | 185.107.81.232 - 185.107.81.239 | 2021-02-10 → 2026-07-20, the day before the raid (L298, L042) | NFORCE_ENTERTAINMENT, "Customer 319" | [lines 363–365](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L363-L365) |
+| adsmediabox.com, the group's ad server (L143) | 185.107.68.32 - 185.107.68.63 | 2021-02-17 → 2026-06-08 (L405) | NFORCE_ENTERTAINMENT, "Customer 319" | [lines 325–327](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L325-L327) |
+| motherless.com, in 2015 (L144) | 46.166.189.32 - 46.166.189.39 | seen 2015-08-30; block created 2015-07-02 (L296, L292) | SECUREST_LTD, "Customer 319 / Securest LTD" | [lines 808–810](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L808-L810) |
+| planetsuzy.org, in 2015 (L145) | 109.201.152.96 - 109.201.152.127 | from 2015-10-07; block created 2012-12-14, fritchy on it from 2013-01-13 (L403, L292, L402) | SECUREST_LTD, "Customer 319 / Securest LTD" | [lines 251–253](https://github.com/twwat/ps-group-evidence/blob/aa778fc270365fad5c72710200b1e1ad1bf3c70e/E045_ripe-customer-319-all-blocks/view_ripe_fulltext_customer319_2026-12-01T013926Z.xml#L251-L253) |
 
 Source: [RIPE database search for "Customer 319"](https://apps.db.ripe.net/db-web-ui/fulltextsearch?searchtext=%22Customer%20319%22), fetched 2026-12-01 01:39:26 UTC
 
