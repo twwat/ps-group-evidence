@@ -1,0 +1,35 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "pornhat.com.",
+      "type": 1
+    }
+  ],
+  "Answer": [
+    {
+      "name": "pornhat.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "172.67.74.120"
+    },
+    {
+      "name": "pornhat.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.5.214"
+    },
+    {
+      "name": "pornhat.com.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.4.214"
+    }
+  ],
+  "Comment": "Response from 108.162.195.30."
+}
