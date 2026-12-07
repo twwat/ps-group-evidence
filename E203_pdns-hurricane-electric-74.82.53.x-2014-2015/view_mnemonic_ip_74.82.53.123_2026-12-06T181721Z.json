@@ -1,0 +1,27 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 1,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1483194726023,
+      "lastUpdatedTimestamp": 1483194726023,
+      "times": 1,
+      "tlp": "white",
+      "query": "suks.com",
+      "answer": "74.82.53.123",
+      "minTtl": 5,
+      "maxTtl": 5,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1426293934000,
+      "firstSeenTimestamp": 1426293934000,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 1
+}
