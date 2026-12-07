@@ -1,0 +1,23 @@
+URL: https://web.archive.org/cdx/search/cdx?url=inhumanity.com/2257*&output=json&fl=timestamp,original,statuscode&from=2014&to=2015
+Fetched (UTC): 2026-12-07T084330Z
+Resolved address(es): 207.241.237.3
+Status: 200 OK
+Transfer-Encoding: chunked
+Connection: keep-alive
+server-timing: exclusion.robots;dur=0.092297, exclusion.robots.policy;dur=0.078195, esindex;dur=0.009926,TR;dur=0,Tw;dur=3876,Tc;dur=2,BYPASS
+x-app-server: wwwb-app251-dc8
+x-ts: 200
+x-tr: 46356
+X-location: cdx
+X-RL: 0
+X-NA: 0
+X-Page-Cache: BYPASS
+X-NID: Cyberzone S.A.
+Referrer-Policy: no-referrer-when-downgrade
+Permissions-Policy: interest-cohort=()
+X-sd: 1
+X-be: wb_cdx_pygwb
+Content-Type: application/json
+Date: Mon, 07 Dec 2026 08:44:22 GMT
+Set-Cookie: wb-cdx-SERVER=wwwb-app251; path=/
+Server: nginx
