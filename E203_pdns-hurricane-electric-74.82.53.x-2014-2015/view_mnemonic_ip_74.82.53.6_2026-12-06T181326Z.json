@@ -1,0 +1,43 @@
+{
+  "responseCode": 200,
+  "limit": 1000,
+  "offset": 0,
+  "count": 2,
+  "metaData": {},
+  "messages": [],
+  "data": [
+    {
+      "createdTimestamp": 1483131972532,
+      "lastUpdatedTimestamp": 1483131972532,
+      "times": 1,
+      "tlp": "white",
+      "query": "pawmanefin.com",
+      "answer": "74.82.53.6",
+      "minTtl": 5,
+      "maxTtl": 5,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1425125105000,
+      "firstSeenTimestamp": 1425125105000,
+      "rrclass": "in",
+      "rrtype": "a"
+    },
+    {
+      "createdTimestamp": 1484149378042,
+      "lastUpdatedTimestamp": 1484149378042,
+      "times": 1,
+      "tlp": "white",
+      "query": "www.pawmanefin.com",
+      "answer": "74.82.53.6",
+      "minTtl": 5,
+      "maxTtl": 5,
+      "customer": null,
+      "flags": [],
+      "lastSeenTimestamp": 1418842434000,
+      "firstSeenTimestamp": 1418842434000,
+      "rrclass": "in",
+      "rrtype": "a"
+    }
+  ],
+  "size": 2
+}
