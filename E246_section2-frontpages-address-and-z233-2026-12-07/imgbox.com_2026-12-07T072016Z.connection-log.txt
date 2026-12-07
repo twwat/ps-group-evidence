@@ -1,0 +1,60 @@
+* Host imgbox.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.248
+*   Trying 88.80.24.248:443...
+* Connected to imgbox.com (88.80.24.248) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: imgbox.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:17 GMT
+< Content-Type: text/html; charset=utf-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Status: 200 OK
+< Cache-Control: max-age=0, private, must-revalidate
+< Access-Control-Max-Age: 3600
+< X-Request-Id: 03dc6b25-1f5b-4d86-9d8c-3e2dfa6424f3
+< Access-Control-Allow-Credentials: true
+< Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Cache-Control, Authorization, X-Requested-With
+< ETag: "44124d6ba61acfbe61695d82cad635ea"
+< X-Runtime: 0.014927
+< Access-Control-Request-Method: GET,POST,OPTIONS
+< Set-Cookie: request_method=GET; path=/
+< Set-Cookie: _imgbox_session=b1VWYXhObVBKVGkxTzcrT2VHb0ZIbzhVbnR1cVo5T05UeFA5bmxsUHdtU0ZCOXdrVURmR3pOOWVIMzE3UTd1dHMyd0RmbFJKK3ZiUEcxdmlJK1pGOHlMWWhJREpIZjEyK0NRMWMrTC9lcm1zTi9YRW10Mm5yMVo4NEtqNWhsdHhObm5nbDNjUmVrazEwRXdyTjBYbldNcUJ4MzBDZHpBM0QveXFySEE5am9zaFlhdFcySFNVYTY0cktzaUdkSGFtLS1XTm9aVXFkYUErMEVjeGxUdmxTVmxnPT0%3D--66181ddf94ecc9be4104e63e5ebabca8e6075f06; path=/; expires=Tue, 07 Dec 2027 07:20:17 -0000; HttpOnly
+< X-Powered-By: Phusion Passenger 5.0.30
+< 
+{ [2971 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [2199 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4095 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4442 bytes data]
+* Connection #0 to host imgbox.com left intact
