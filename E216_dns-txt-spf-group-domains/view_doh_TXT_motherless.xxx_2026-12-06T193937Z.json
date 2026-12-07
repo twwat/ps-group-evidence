@@ -1,0 +1,23 @@
+{
+  "Status": 3,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "motherless.xxx.",
+      "type": 16
+    }
+  ],
+  "Authority": [
+    {
+      "name": "xxx.",
+      "type": 6,
+      "TTL": 900,
+      "data": "a.nic.xxx. admin.tldns.godaddy. 1796578534 1800 300 604800 1800"
+    }
+  ],
+  "Comment": "Response from 37.209.194.10."
+}
