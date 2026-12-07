@@ -1,6 +1,6 @@
 # Domains registered at Gransy
 
-**27 domains, one registrar.** Gransy, s.r.o. is an ICANN-accredited domain registrar in the Czech Republic (IANA registrar ID 1505). Registration Data Access Protocol (RDAP) records, 2026-12-05 and 2026-12-06.
+Gransy, s.r.o. is an ICANN-accredited domain registrar in the Czech Republic (IANA registrar ID 1505). Registration Data Access Protocol (RDAP) records, 2026-12-05 and 2026-12-06.
 
 | Domain | Registrar | Registered | Proof |
 |---|---|---|---|
