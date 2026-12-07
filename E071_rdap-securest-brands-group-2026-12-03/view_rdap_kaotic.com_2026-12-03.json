@@ -1,0 +1,182 @@
+{
+  "objectClassName": "domain",
+  "handle": "79649154_DOMAIN_COM-VRSN",
+  "ldhName": "KAOTIC.COM",
+  "links": [
+    {
+      "value": "https://rdap.verisign.com/com/v1/domain/kaotic.com",
+      "rel": "self",
+      "href": "https://rdap.verisign.com/com/v1/domain/kaotic.com",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.verisign.com/com/v1/domain/kaotic.com",
+      "rel": "related",
+      "href": "https://rdap.nicenic.com/domain/KAOTIC.COM",
+      "type": "application/rdap+json"
+    }
+  ],
+  "status": [
+    "client delete prohibited",
+    "client transfer prohibited"
+  ],
+  "entities": [
+    {
+      "objectClassName": "entity",
+      "handle": "3765",
+      "roles": [
+        "registrar"
+      ],
+      "links": [
+        {
+          "href": "https://nicenic.com/",
+          "type": "text/html",
+          "value": "https://rdap.nicenic.com/",
+          "rel": "about"
+        }
+      ],
+      "publicIds": [
+        {
+          "type": "IANA Registrar ID",
+          "identifier": "3765"
+        }
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "NICENIC INTERNATIONAL GROUP CO., LIMITED"
+          ]
+        ]
+      ],
+      "entities": [
+        {
+          "objectClassName": "entity",
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                ""
+              ],
+              [
+                "tel",
+                {
+                  "type": "voice"
+                },
+                "uri",
+                "tel:+852.68581004"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@nicenic.net"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2001-11-13T02:43:12Z"
+    },
+    {
+      "eventAction": "expiration",
+      "eventDate": "2028-11-13T02:43:12Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2026-05-22T23:38:30Z"
+    },
+    {
+      "eventAction": "last update of RDAP database",
+      "eventDate": "2026-12-03T19:48:43Z"
+    }
+  ],
+  "secureDNS": {
+    "delegationSigned": false
+  },
+  "nameservers": [
+    {
+      "objectClassName": "nameserver",
+      "ldhName": "ARAGORN.NS.CLOUDFLARE.COM"
+    },
+    {
+      "objectClassName": "nameserver",
+      "ldhName": "ISABEL.NS.CLOUDFLARE.COM"
+    }
+  ],
+  "rdapConformance": [
+    "rdap_level_0",
+    "icann_rdap_technical_implementation_guide_1",
+    "icann_rdap_response_profile_1"
+  ],
+  "notices": [
+    {
+      "title": "Terms of Service",
+      "description": [
+        "Service subject to Terms of Use."
+      ],
+      "links": [
+        {
+          "href": "https://www.verisign.com/domain-names/registration-data-access-protocol/terms-service/index.xhtml",
+          "type": "text/html",
+          "value": "https://rdap.verisign.com/com/v1/domain/kaotic.com",
+          "rel": "terms-of-service"
+        }
+      ]
+    },
+    {
+      "title": "Status Codes",
+      "description": [
+        "For more information on domain status codes, please visit https://icann.org/epp"
+      ],
+      "links": [
+        {
+          "href": "https://icann.org/epp",
+          "type": "text/html",
+          "value": "https://rdap.verisign.com/com/v1/domain/kaotic.com",
+          "rel": "glossary"
+        }
+      ]
+    },
+    {
+      "title": "RDDS Inaccuracy Complaint Form",
+      "description": [
+        "URL of the ICANN RDDS Inaccuracy Complaint Form: https://icann.org/wicf"
+      ],
+      "links": [
+        {
+          "href": "https://icann.org/wicf",
+          "type": "text/html",
+          "value": "https://rdap.verisign.com/com/v1/domain/kaotic.com",
+          "rel": "help"
+        }
+      ]
+    }
+  ]
+}
