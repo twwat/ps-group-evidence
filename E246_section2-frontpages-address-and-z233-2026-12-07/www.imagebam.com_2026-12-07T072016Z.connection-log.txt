@@ -1,0 +1,77 @@
+* Host www.imagebam.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.248
+*   Trying 88.80.24.248:443...
+* Connected to www.imagebam.com (88.80.24.248) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: www.imagebam.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 301 Moved Permanently
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:20 GMT
+< Content-Type: text/html
+< Content-Length: 162
+< Connection: keep-alive
+< Location: https://imagebam.com/
+< 
+* Ignoring the response-body
+* Connection #0 to host www.imagebam.com left intact
+* Issue another request to this URL: 'https://imagebam.com/'
+* Host imagebam.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.248
+*   Trying 88.80.24.248:443...
+* Connected to imagebam.com (88.80.24.248) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: imagebam.com
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: failed to decrypt data, need more data
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:21 GMT
+< Content-Type: text/html; charset=UTF-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Cache-Control: no-cache, private
+< Set-Cookie: XSRF-TOKEN=eyJpdiI6IjNaMGVmYUF4eEtIa0UyUmdUaWhrSVE9PSIsInZhbHVlIjoiWWJGVnJXZUhVbmhaZVduQWsrTWl5Rk1hek50Q05NUlFuMzJtSmRwRm92TjY0UGxPdmNVdU9LZVVJWWxOTnJTcXVwaGs1MEo1TU0xdmhoZUpDcVg1ZGVmTlhVQXVoRHpvQmhMOUwydXBHWU56T3Zoa3lXNWtxVklPZEw2WHByVUsiLCJtYWMiOiIwZGM0NmIyMjIxMjY1MDE3MDBkMDBmZTYwOWUxMzQzNDdmMjllNWM5NjA0MTNmY2FhNDc4ZDhmMWFjY2M4MzViIn0%3D; expires=Mon, 07-Dec-2026 09:20:21 GMT; Max-Age=7200; path=/
+< Set-Cookie: imagebam_session=eyJpdiI6Im9UTjk0UlJ5bVc4amxzdy8xK0dLVUE9PSIsInZhbHVlIjoibXFIVHhKUkpZVDIweHROcmQ4RTRJQk85V1o1c3R0azErbEMvdW1wV0NJZkhLTEFXYTVxMmpTdWNqNlNiQ0xZNW80MkMyREJoUkZFcVhDWktwMVlFcEhMOHZueFdQdVRyMmlkRERPZ0F5alcydW52VFFXOFNmV3lDaElRcmNMY3QiLCJtYWMiOiI4ZmUwYmViNmFiMmQ5ODFlNjQzN2ZiYzJjZDhkMWRkNTNhNTExNWI5MmY0ZmEyMzI2Mjk5MzAwNTEzZTU5OTYwIn0%3D; expires=Mon, 07-Dec-2026 09:20:21 GMT; Max-Age=7200; path=/; httponly
+< Set-Cookie: IXD50b7UOpINVIPjdS7SyiGMRjriNOjIKIFhH2IQ=eyJpdiI6ImNvdXQ0b1Fad3RWam5odTVOSldsMHc9PSIsInZhbHVlIjoiWEZzdjZmK3Z2czR2dUhnTFlnM0o3a0RJNUJScGQ0ZG9DNmxyNWZCVklLdWRlZ2crTW9iUmVndzg2amUxODUwc3Mzc3pIWVRRTXNIZkRXaG5Ebk14U3hqd09FUHNDMG04N2pUT3VqbnlIS3pkQmZBME5tZjdNSGUrWS9LUFFvQW1yRklOYjZsejMxeDBqZlk1aEI4M21ITk9ZTHpVN1MySzdzVXpOa0J6cmVYQk5Gd0ZUNFo5OFEzcjl3TFZobXdyR0M2bThJUU1aUHgwcy9lNVVXYlFzbVdLemxNL0RadjZGZ1hKaXZwa3A5RTZldU55UTlRakJuYU5oYnVWK1VoWFl6ak5RQnRMRnNCVTFpRUhsVjhwWGdDTVFlbGJQeTBoZDd2QnJjWm5XSmliekg0ODFoUVNtcElKYTZuanduR0RxUVJCVkZVZ3lxTmVZSkkzaVBOYWFINGh1ZFZUVWgwMy9sbE52VncvaFNrPSIsIm1hYyI6IjZhMzE4MDFiNmEyODRkMzU1M2NkMmI2ODIxZDMwODE2N2UwZWZjOGMyZjJhYjkzMWU3ZTU5ZTRjMmRjMDNhYWIifQ%3D%3D; expires=Mon, 07-Dec-2026 09:20:21 GMT; Max-Age=7200; path=/; httponly
+< X-Frame-Options: SAMEORIGIN
+< X-Content-Type-Options: nosniff
+< X-XSS-Protection: 1; mode=block
+< Referrer-Policy: strict-origin-when-cross-origin
+< 
+{ [6237 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [4104 bytes data]
+* schannel: failed to decrypt data, need more data
+{ [3856 bytes data]
+* Connection #1 to host imagebam.com left intact
