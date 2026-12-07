@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"cdn2-thumbs.imagevenue.com.","type":1}],"Answer":[{"name":"cdn2-thumbs.imagevenue.com.","type":5,"TTL":3600,"data":"cdn2.imagevenue.com."},{"name":"cdn2.imagevenue.com.","type":1,"TTL":3600,"data":"88.80.17.14"}],"Comment":"Response from 2a06:fb00:2::2:12."}
