@@ -1,0 +1,256 @@
+{
+  "rdapConformance": [
+    "history_version_0",
+    "nro_rdap_profile_0",
+    "cidr0",
+    "rdap_level_0"
+  ],
+  "notices": [
+    {
+      "title": "Source",
+      "description": [
+        "Objects returned came from source",
+        "APNIC"
+      ]
+    },
+    {
+      "title": "Terms and Conditions",
+      "description": [
+        "This is the APNIC WHOIS Database query service. The objects are in RDAP format."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.221.4",
+          "rel": "terms-of-service",
+          "href": "http://www.apnic.net/db/dbcopyright.html",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "title": "Whois Inaccuracy Reporting",
+      "description": [
+        "If you see inaccuracies in the results, please visit: "
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.221.4",
+          "rel": "inaccuracy-report",
+          "href": "https://www.apnic.net/manage-ip/using-whois/abuse-and-spamming/invalid-contact-form",
+          "type": "text/html"
+        }
+      ]
+    }
+  ],
+  "country": "IT",
+  "name": "HOSTPALACE",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2019-09-23T04:35:02Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2026-02-03T12:47:49Z"
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.apnic.net/ip/103.252.221.4",
+      "rel": "self",
+      "href": "https://rdap.apnic.net/ip/103.252.221.0/24",
+      "type": "application/rdap+json"
+    }
+  ],
+  "remarks": [
+    {
+      "description": [
+        "HostPalace Italy"
+      ],
+      "title": "description"
+    }
+  ],
+  "entities": [
+    {
+      "roles": [
+        "abuse"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2016-08-11T16:33:01Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-09-16T19:58:35Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.221.4",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/IRT-HWSPL-IN",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "abuse@host-palace.com was validated on 2026-09-16"
+          ],
+          "title": "remarks"
+        }
+      ],
+      "handle": "IRT-HWSPL-IN",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "IRT-HWSPL-IN"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "TINBAZAR PARA, WARD NO-6, NEAR - MANIK CYCLE MORE, Suri West Bengal 731101"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@host-palace.com"
+          ],
+          [
+            "email",
+            {
+              "pref": "1"
+            },
+            "text",
+            "abuse@host-palace.com"
+          ]
+        ]
+      ]
+    },
+    {
+      "roles": [
+        "administrative",
+        "technical"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2016-08-11T16:32:58Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2021-04-16T20:46:20Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://rdap.apnic.net/ip/103.252.221.4",
+          "rel": "self",
+          "href": "https://rdap.apnic.net/entity/HWSP1-AP",
+          "type": "application/rdap+json"
+        }
+      ],
+      "handle": "HWSP1-AP",
+      "objectClassName": "entity",
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "HostPalace Web Solution PVT LTD administrator"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "group"
+          ],
+          [
+            "adr",
+            {
+              "label": "TINBAZAR PARA, WARD NO-6, NEAR - MANIK CYCLE MORE, Suri West Bengal 731101"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ],
+          [
+            "tel",
+            {
+              "type": "voice"
+            },
+            "text",
+            "+000000000"
+          ],
+          [
+            "email",
+            {},
+            "text",
+            "abuse@host-palace.com"
+          ]
+        ]
+      ]
+    }
+  ],
+  "handle": "103.252.221.0 - 103.252.221.255",
+  "type": "ASSIGNED NON-PORTABLE",
+  "startAddress": "103.252.221.0",
+  "endAddress": "103.252.221.255",
+  "objectClassName": "ip network",
+  "ipVersion": "v4",
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "103.252.221.0",
+      "length": 24
+    }
+  ],
+  "port43": "whois.apnic.net"
+}
