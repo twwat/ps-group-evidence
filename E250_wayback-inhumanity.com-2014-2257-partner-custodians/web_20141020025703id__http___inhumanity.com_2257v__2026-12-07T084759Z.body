@@ -1,0 +1,187 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<link rel="stylesheet" type="text/css" href="/style2.css" />
+	<title>inhumanity.com - come for the tits, stay for the train wreck!</title>
+        <meta name="description" content="Inhumanity.com is a free porn tube updated with the best free and bizarre porn videos every day!">
+        <meta name="keywords" content="inhumanity, inhumanity.com, porn, porn tube, shocking videos, hardcore porn, sex, bizarre videos, free porn, videos">
+	<meta name="google-site-verification" content="WiNruwXn1QkEuvyI0K66l-d8-_7bCjMiCFiuvXVKJoc" />
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-405365-2']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+	<script src="//ajax.googleapis.com/ajax/libs/jquery/2.0.2/jquery.min.js"></script>
+	<script>
+/**
+ * Outbound Link Listener
+ **/
+$(document).on("click","a",function(){
+
+  // If we are going to self domain, do not track outbound click
+
+  if($(this).data("url")) {
+
+	var href   = parseURL($(this).attr("url"));
+	var source = $(this).data("url") + " [PLUG]";
+
+  } else {
+
+	var href = parseURL($(this).attr("href"));
+	var source = href.source;
+
+  }
+
+  // Track & allow google enough time to track click
+  gvent("Outbound Click",href.host,source);
+
+});
+
+/**
+ * Parse string into (object)location
+ * Thanks to James Padolsey @ http://james.padolsey.com/javascript/parsing-urls-with-the-dom/
+ **/
+var parseURL = function(url) {
+
+  var a =  document.createElement('a');
+  a.href = url;
+  return {
+      source: url,
+      protocol: a.protocol.replace(':',''),
+      host: a.hostname,
+      port: a.port,
+      query: a.search,
+      params: (function(){
+          var ret = {},
+              seg = a.search.replace(/^\?/,'').split('&'),
+              len = seg.length, i = 0, s;
+          for (;i<len;i++) {
+              if (!seg[i]) { continue; }
+              s = seg[i].split('=');
+              ret[s[0]] = s[1];
+          }
+          return ret;
+      })(),
+      file: (a.pathname.match(/\/([^\/?#]+)$/i) || [,''])[1],
+      hash: a.hash.replace('#',''),
+      path: a.pathname.replace(/^([^\/])/,'/$1'),
+      relative: (a.href.match(/tps?:\/\/[^\/]+(.+)/) || [,''])[1],
+      segments: a.pathname.replace(/^\//,'').split('/')
+  };
+
+}
+
+/**
+ * Recoard a Google Tracking event
+ **/
+var gvent = function(category,action,label) {
+
+  // Make sure label is defined in some sense
+  if(typeof(label) === "undefined") label = null;
+  try{
+  _gaq.push(['_trackEvent',category,action,label]);
+  }catch(err){}
+
+}
+	</script>
+
+
+</head>
+
+<body>
+
+<div>
+	<div id="site" align="center">
+	<div class="header_bkg">
+		<div id="header">
+	<!-- 	<div class="search">
+		<form action="/" method="get" enctype="application/x-www-form-urlencoded" style="padding:0; margin:0;">
+			<input class="input" name="newSearch" type="text" value="" />
+			<input class="button" name="submit" type="submit" id="submit" value="Search" />
+		</form>
+		</div>-->
+		<div style="width:575px;height:80px;" onclick="document.location='/';" onmouseover="this.style.cursor='pointer';" ></div>
+		</div>
+	</div>
+	<div class="nav_bkg">
+	
+	<ul class="nav">
+ 
+ <li><a href="/category/Asians/">Asians</a></li>
+ <!-- <li><a href="/category/Fisting/">Fisting</a></li> -->
+ <!-- <li><a href="/category/Pizza/">Pizza</a></li> -->
+ <!-- <li><a href="/category/Animals/">Animals</a></li> -->
+ <li><a href="/category/Webcams/">Webcams</a></li>
+ <li><a href="/category/Anal/">Anal</a></li>
+  <li><a href="http://crtracklink.com/go/gQ0i_bC9U9/IHNav" target="new">Slut Roulette</a></li>
+ <!-- <li><a href="http://goo.gl/ggc8Tt" target="new">Slut Roulette</a></li> -->
+ <li><a href="http://www.fuckbook.mobi/index.php?kwd=z_inhumanity_menutab_4_fuckbook.mobi" target="new">Fuckbook</a></li>
+<li><a href="http://www.honestpornreviews.com/default.cfm" rel="nofollow" target="new">Best Porn</a></li>
+ 
+ </ul>
+
+		
+	</div>
+
+	<div id="middle">
+
+18 U.S.C. 2257 Records Keeping Requirements Compliance Statement<br />
+<br />
+In compliance with United States Code, Title 18, Section 2257, all models, actors, actresses and other persons who appear on in any visual depiction of actual sexually explicit conduct appearing or otherwise contained in or at this site were over the age of eighteen years at the time of the creation of such depictions and they appear here exclusively in roles depicting them as adults.<br />
+<br />
+All other visual depictions displayed on this Website are exempt from the provision of 18 U.S.C. section 2257 and 28 C.F.R. 75 because said they do not portray conduct as specifically listed in 18 U.S.C section 2256 (2) (A) through (D), but are merely depictions of non-sexually explicit nudity, or are depictions of simulated sexual conduct, or are otherwise exempt because the visual depictions were created prior to July 3, 1995.<br />
+<br />
+The owners and operators of this website are not the primary producer (as the term is defined in 18 USC Section 2257) of any of the visual content contained in this website. The original records required pursuant to 18 U.S.C. section 2257 and 28 C.F.R. 75 for all material provided by partner sites are kept by the following Custodian of Records:<br />
+<br />
+http://www.4gifs.com/2257.html<br />
+http://www.burningcamel.com/usc2257<br />
+http://www.shooshtime.com/2257-policy/<br />
+http://www.deviantclip.com/2257.html<br />
+http://www.efukt.com/2257/<br />
+<br><br />
+
+</div>
+
+<!-- 
+<div class="hardlinks" style="height:60px;">
+	<div class="item"><a target="_blank" href="http://www.humoron.com">Humor On</a></div><div class="item"><a target="_blank" href="http://www.wtfpeople.com">WTF People</a></div><div class="item"><a target="_blank" href="http://myxvids.com ">Free Porn</a></div><div class="item"><a target="_blank" href="http://www.existenz.se">Existenz</a></div><div class="item"><a target="_blank" href="http://www.mentalzero.com/">Mental Zero</a></div><div class="item"><a target="_blank" href="http://www.daftporn.com">Daft Porn </a></div><div class="item"><a target="_blank" href="http://heavy-r.com">Heavy-r</a></div><div class="item"><a target="_blank" href="http://www.heaven666.org">Heaven 666</a></div><div class="item"><a target="_blank" href="http://orgasmatrix.com">Orgasmatrix</a></div><div class="item"><a target="_blank" href="http://www.entensity.net">Entensity </a></div><div class="item"><a target="_blank" href="http://www.shooshtime.com">Shooshtime</a></div><div class="item"><a target="_blank" href="http://www.superzooi.com">Superzooi</a></div></div>
+-->
+
+<div id="footer">
+	<a rel="nofollow" href="/dmca/">DMCA</a> &nbsp;
+	<a rel="nofollow" href="/2257v/">2257</a> &nbsp;
+	<a href="mailto:admin@inhumanity.com">CONTACT</a> &nbsp;
+	<a rel="nofollow" href="http://www.parentalcontrolbar.org/">BLOCK THIS SITE</a>
+</div>
+
+<!-- <script src="http://all.thesocialsexnetwork.com/ct/?sub=humanity"></script> -->
+
+</div>
+</div>
+
+
+<script>
+// JavaScript Document
+var jsm_reruntime=24;var jsm_url="http://creatives.livejasmin.com/pu/w2/index.php?psid=ed_efuktkontxpu";var popunderWidth=1100;var popunderHeight=800;function createCookie(b,e,f){var d=60*60*1000*f;var a=new Date();a.setTime(a.getTime()+(d));var c="; expires="+a.toGMTString();document.cookie=b+"="+e+c+"; path=/"}function getCookie(a){var b=document.cookie.match("(^|;) ?"+a+"=([^;]*)(;|$)");if(b){return(unescape(b[2]))}else{return null}}function popunder(){if(getCookie("lj_popunder")==1){return true}createCookie("lj_popunder",1,jsm_reruntime);var b="toolbar=0,statusbar=1,resizable=1,scrollbars=0,menubar=0,location=1,directories=0";if(navigator.userAgent.indexOf("Chrome")!=-1){b="scrollbar=yes"}var a=window.open("about:blank","",b+",height="+popunderHeight+",width="+popunderWidth);var c=new RegExp(/rv:[1-9]/);if(c.exec(navigator.userAgent)){a.ljPop=function(d){if(c.exec(navigator.userAgent)){this.window.open("about:blank").close()}this.document.location.href=d};a.ljPop(jsm_url)}else{a.document.location.href=jsm_url}setTimeout(window.focus);window.focus();if(a){a.blur()}else{donepop=null;ifSP2=false;if(typeof(poppedWindow)=="undefined"){poppedWindow=false}if(window.SymRealWinOpen){open=SymRealWinOpen}if(window.NS_ActualOpen){open=NS_ActualOpen}ifSP2=(navigator.userAgent.indexOf("SV1")!=-1);if(!ifSP2){dopopunder()}else{if(window.Event){document.captureEvents(Event.CLICK)}document.onclick=doclickedpopunder}self.focus();doclickedpopunder()}}function dopopunder(){if(!poppedWindow){donepop=open(jsm_url,"","toolbar=1,location=1,directories=0,status=1,menubar=1,scrollbars=1,resizable=1");if(donepop){poppedWindow=true;self.focus()}}}function doclickedpopunder(){if(!poppedWindow){if(!ifSP2){donepop=open(jsm_url,"","toolbar=1,location=1,directories=0,status=1,menubar=1,scrollbars=1,resizable=1");self.focus();if(donepop){poppedWindow=true}}}if(!poppedWindow){if(window.Event){document.captureEvents(Event.CLICK)}document.onclick=dopopunder;self.focus()}}document.body.onclick=function(){popunder()};document.body.unload=function(){popunder()};
+</script>
+
+
+
+
+
+
+
+
+
+</body>
+</html>
