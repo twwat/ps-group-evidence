@@ -1,0 +1,57 @@
+* Host www.topboard.org:443 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.246
+*   Trying 88.80.24.246:443...
+* Connected to www.topboard.org (88.80.24.246) port 443
+* schannel: disabled automatic use of client certificate
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: www.topboard.org
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 301 Moved Permanently
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:25 GMT
+< Content-Type: text/html
+< Content-Length: 162
+< Connection: keep-alive
+< Location: http://www.topboard.org/
+< 
+* Ignoring the response-body
+* Connection #0 to host www.topboard.org left intact
+* Clear auth, redirects to port from 443 to 80
+* Issue another request to this URL: 'http://www.topboard.org/'
+* Host www.topboard.org:80 was resolved.
+* IPv6: (none)
+* IPv4: 88.80.24.246
+*   Trying 88.80.24.246:80...
+* Connected to www.topboard.org (88.80.24.246) port 80
+> GET / HTTP/1.1
+> Host: www.topboard.org
+> User-Agent: Mozilla/5.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Server: nginx
+< Date: Mon, 07 Dec 2026 07:20:25 GMT
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 199845
+< Connection: keep-alive
+< X-Frame-Options: SAMEORIGIN
+< X-Content-Type-Options: nosniff
+< Last-Modified: Mon, 07 Dec 2026 07:20:25 GMT
+< Expires: Thu, 19 Nov 1981 08:52:00 GMT
+< Cache-Control: private, no-cache, max-age=0
+< Set-Cookie: xf_csrf=VEOGxS905GB_mRFh; path=/
+< 
+{ [10830 bytes data]
+* Connection #1 to host www.topboard.org left intact
