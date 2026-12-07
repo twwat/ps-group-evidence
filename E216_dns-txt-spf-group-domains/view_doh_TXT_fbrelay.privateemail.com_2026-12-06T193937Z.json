@@ -1,0 +1,22 @@
+{
+  "Status": 0,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": true,
+  "CD": false,
+  "Question": [
+    {
+      "name": "fbrelay.privateemail.com.",
+      "type": 16
+    }
+  ],
+  "Answer": [
+    {
+      "name": "fbrelay.privateemail.com.",
+      "type": 16,
+      "TTL": 157,
+      "data": "v=spf1 ip4:162.0.218.228 ip4:162.0.218.229 ip4:162.0.218.230 ip4:162.0.218.231 ~all"
+    }
+  ]
+}
