@@ -1,0 +1,23 @@
+{
+  "Status": 3,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "motherless.com.",
+      "type": 16
+    }
+  ],
+  "Authority": [
+    {
+      "name": "com.",
+      "type": 6,
+      "TTL": 900,
+      "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1796347428 1800 900 604800 900"
+    }
+  ],
+  "Comment": "Response from 192.43.172.30."
+}
