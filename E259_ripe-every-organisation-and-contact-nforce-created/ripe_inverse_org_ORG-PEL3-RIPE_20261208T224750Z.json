@@ -1,0 +1,224 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : {
+      "inverse-attribute" : [ {
+        "value" : "org"
+      } ]
+    },
+    "type-filters" : { },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "ORG-PEL3-RIPE"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/109.201.146.128 - 109.201.146.191"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "109.201.146.128 - 109.201.146.191"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "109.201.146.128 - 109.201.146.191"
+        }, {
+          "name" : "netname",
+          "value" : "PRIDMORE"
+        }, {
+          "name" : "descr",
+          "value" : "Pridmore Enterprises Limited"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-PEL3-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-PEL3-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFAR"
+          },
+          "name" : "admin-c",
+          "value" : "NFAR",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFTR"
+          },
+          "name" : "tech-c",
+          "value" : "NFTR",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "notify",
+          "value" : "notifications@nforce.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-lower",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2012-09-04T14:11:35Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2014-01-13T20:33:44Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/109.201.146.224 - 109.201.146.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "109.201.146.224 - 109.201.146.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "109.201.146.224 - 109.201.146.255"
+        }, {
+          "name" : "netname",
+          "value" : "PRIDMORE"
+        }, {
+          "name" : "descr",
+          "value" : "Pridmore Enterprises Limited"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-PEL3-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-PEL3-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFAR"
+          },
+          "name" : "admin-c",
+          "value" : "NFAR",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFTR"
+          },
+          "name" : "tech-c",
+          "value" : "NFTR",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "notify",
+          "value" : "notifications@nforce.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-lower",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2012-09-25T16:35:20Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2014-01-13T20:33:44Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
