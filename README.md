@@ -247,6 +247,7 @@ Each folder is one item of evidence.
 |  | [E255](E255_motherless.xxx-on-88.80.24.250-headers-2026-12-07/) | 2026-12-07 | live HTTPS request to motherless.xxx sent straight to 88.80.24.250 (curl -skv --resolve), 2026-12-07 13:36 UTC: response headers and connection log; the page body is byte-identical to E043's | [Link](https://motherless.xxx/) |
 |  | [E256](E256_planetsuzy-mail-server-certificates-stop-2026-07-20/) | 2026-07-20 | crt.sh certificate list for planetsuzy.org and mnemonic passive DNS for mail.planetsuzy.org, fetched 2026-12-07 | [Link](https://crt.sh/?q=planetsuzy.org) |
 |  | [E257](E257_pimpandhost.com-up-through-the-raid-cdx/) | 2026-07-21 | archive.org capture list (CDX) for pimpandhost.com/, 2026-07-01 to 2026-09-10, fetched 2026-12-07 14:42 UTC by N:/wayback/fetch.ps1 on a second computer (headers file records the address connected to) | [Link](https://web.archive.org/cdx/search/cdx?url=pimpandhost.com/&from=20260701&to=20260910&output=json&fl=timestamp,original,statuscode,mimetype,length) |
+|  | [E258](E258_adsmediabox-other-callers-sendvid-embeds-and-porntrex-copies/) | 2026-10-14 | urlscan.io result API for the 18 scans in E046 (2025-12-20 to 2026-10-14) whose page is not a group or porntrex-family site, fetched 2026-12-08 | [Link](https://urlscan.io/search/#adsmediabox.com) |
 
 ## Footnotes in the forum post
 
