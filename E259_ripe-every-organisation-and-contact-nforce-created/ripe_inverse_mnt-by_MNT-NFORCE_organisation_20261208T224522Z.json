@@ -1,0 +1,632 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : {
+      "inverse-attribute" : [ {
+        "value" : "mnt-by"
+      } ]
+    },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "organisation"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "MNT-NFORCE"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-CMI12-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-CMI12-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-CMI12-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "Clean Mail Inc."
+        }, {
+          "name" : "org-type",
+          "value" : "OTHER"
+        }, {
+          "name" : "descr",
+          "value" : "Inboxify"
+        }, {
+          "name" : "address",
+          "value" : "Level 2, Lot 19, Lazenda"
+        }, {
+          "name" : "address",
+          "value" : "Commercial Centre, Phase 3, 87007"
+        }, {
+          "name" : "address",
+          "value" : "Federal Territory of Labuan"
+        }, {
+          "name" : "address",
+          "value" : "Malaysia"
+        }, {
+          "name" : "phone",
+          "value" : "+852 8192 7671"
+        }, {
+          "name" : "e-mail",
+          "value" : "support@inboxify.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/MF18921-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "MF18921-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/MF18921-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "MF18921-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2019-04-16T16:31:38Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2019-08-30T10:15:41Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DWB2-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-DWB2-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-DWB2-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "Redium BV"
+        }, {
+          "name" : "org-type",
+          "value" : "OTHER"
+        }, {
+          "name" : "address",
+          "value" : "Velperweg 67"
+        }, {
+          "name" : "address",
+          "value" : "6824 BG Arnhem, NL"
+        }, {
+          "name" : "e-mail",
+          "value" : "support@redium.net"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/AR44936-RIPE"
+          },
+          "name" : "abuse-c",
+          "value" : "AR44936-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "phone",
+          "value" : "+31 (0)202182570"
+        }, {
+          "name" : "fax-no",
+          "value" : "+31 (0)202182576"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2015-10-10T14:58:01Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2018-01-30T17:16:30Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-NA271-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-NA271-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-NA271-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "WBW B.V."
+        }, {
+          "name" : "org-type",
+          "value" : "OTHER"
+        }, {
+          "name" : "address",
+          "value" : "Wolga 12"
+        }, {
+          "name" : "address",
+          "value" : "7007MN Doetinchem"
+        }, {
+          "name" : "address",
+          "value" : "The Netherlands"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/FS2371-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "FS2371-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/FS2371-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "FS2371-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "e-mail",
+          "value" : "dizx@omegaone.nl"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2008-02-11T08:05:48Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2011-08-29T09:07:17Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-NE12-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-NE12-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-NE12-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "Noqoudi Enterprises"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NA3750-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "NA3750-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NA3750-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "NA3750-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "org-type",
+          "value" : "OTHER"
+        }, {
+          "name" : "address",
+          "value" : "1 Manchester Square"
+        }, {
+          "name" : "address",
+          "value" : "W1U3AB, London"
+        }, {
+          "name" : "address",
+          "value" : "United Kingdom"
+        }, {
+          "name" : "e-mail",
+          "value" : "contact@nuqudy.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2012-07-09T14:17:09Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2012-07-09T14:17:09Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-NE3-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-NE3-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-NE3-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "NForce Entertainment B.V."
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "name" : "reg-nr",
+          "value" : "20110430"
+        }, {
+          "name" : "org-type",
+          "value" : "LIR"
+        }, {
+          "name" : "address",
+          "value" : "Postbus 1142"
+        }, {
+          "name" : "address",
+          "value" : "4700BC"
+        }, {
+          "name" : "address",
+          "value" : "Roosendaal"
+        }, {
+          "name" : "address",
+          "value" : "NETHERLANDS"
+        }, {
+          "name" : "phone",
+          "value" : "+31206919299"
+        }, {
+          "name" : "e-mail",
+          "value" : "info@nforce.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFAR"
+          },
+          "name" : "admin-c",
+          "value" : "NFAR",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFTR"
+          },
+          "name" : "tech-c",
+          "value" : "NFTR",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/NFAB"
+          },
+          "name" : "abuse-c",
+          "value" : "NFAB",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+          },
+          "name" : "mnt-ref",
+          "value" : "RIPE-NCC-HM-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "RIPE-NCC-HM-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2007-06-19T08:39:06Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2026-05-13T07:31:12Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-PEL3-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-PEL3-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-PEL3-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "Pridmore Enterprises Limited"
+        }, {
+          "name" : "org-type",
+          "value" : "OTHER"
+        }, {
+          "name" : "address",
+          "value" : "Plaza Neptuno, Planta Baja, Suite 336"
+        }, {
+          "name" : "address",
+          "value" : "Ave Ricardo J. Alfaro, El Dorado"
+        }, {
+          "name" : "address",
+          "value" : "Panama"
+        }, {
+          "name" : "e-mail",
+          "value" : "admin@pridmoreenterprises.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2012-09-05T07:35:48Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2017-10-30T16:21:02Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "organisation",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-SL141-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-SL141-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "organisation",
+          "value" : "ORG-SL141-RIPE"
+        }, {
+          "name" : "org-name",
+          "value" : "Securest LTD"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/se3315-ripe"
+          },
+          "name" : "tech-c",
+          "value" : "se3315-ripe",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/se3315-ripe"
+          },
+          "name" : "admin-c",
+          "value" : "se3315-ripe",
+          "referenced-type" : "person"
+        }, {
+          "name" : "org-type",
+          "value" : "OTHER"
+        }, {
+          "name" : "address",
+          "value" : "P.O.B 10"
+        }, {
+          "name" : "address",
+          "value" : "60250, Or Yehuda"
+        }, {
+          "name" : "address",
+          "value" : "Israel"
+        }, {
+          "name" : "e-mail",
+          "value" : "support@securest.biz"
+        }, {
+          "name" : "phone",
+          "value" : "+972 545688015"
+        }, {
+          "name" : "fax-no",
+          "value" : "+972 (3)6050206"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-ref",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2007-06-26T14:08:43Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2017-10-30T16:10:33Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
