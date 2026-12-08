@@ -1,0 +1,672 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : {
+      "inverse-attribute" : [ {
+        "value" : "mnt-by"
+      } ]
+    },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "person"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "MNT-NFORCE"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/BDD28-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "BDD28-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "B. den Dulk"
+        }, {
+          "name" : "address",
+          "value" : "Velperweg 67"
+        }, {
+          "name" : "address",
+          "value" : "6824 BG Arnhem, NL"
+        }, {
+          "name" : "e-mail",
+          "value" : "support@redium.net"
+        }, {
+          "name" : "phone",
+          "value" : "+31 (0)202182570"
+        }, {
+          "name" : "fax-no",
+          "value" : "+31 (0)202182576"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DWB2-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-DWB2-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "BDD28-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2015-10-10T15:02:13Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2018-01-30T17:16:22Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/DPAR"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "DPAR"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Denis Petrov - Administrative role account"
+        }, {
+          "name" : "address",
+          "value" : "Kamennoostrovskij pr. 40A"
+        }, {
+          "name" : "address",
+          "value" : "197022 St.Petersburg"
+        }, {
+          "name" : "address",
+          "value" : "Russia"
+        }, {
+          "name" : "phone",
+          "value" : "+79146874122"
+        }, {
+          "name" : "e-mail",
+          "value" : "denis@camfex.cz"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "DPAR"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2019-07-01T09:34:48Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2019-07-01T09:34:48Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/DPTR"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "DPTR"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Denis Petrov - Technical role account"
+        }, {
+          "name" : "address",
+          "value" : "Kamennoostrovskij pr. 40A"
+        }, {
+          "name" : "address",
+          "value" : "197022 St.Petersburg"
+        }, {
+          "name" : "address",
+          "value" : "Russia"
+        }, {
+          "name" : "phone",
+          "value" : "+79146874122"
+        }, {
+          "name" : "e-mail",
+          "value" : "denis@camfex.cz"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "DPTR"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2019-07-01T09:35:22Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2019-07-01T09:35:22Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/FS2371-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "FS2371-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "FJ Stapelbroek"
+        }, {
+          "name" : "address",
+          "value" : "Wolga 12"
+        }, {
+          "name" : "address",
+          "value" : "7007MN Doetinchem"
+        }, {
+          "name" : "address",
+          "value" : "The Netherlands"
+        }, {
+          "name" : "phone",
+          "value" : "+31(0)610331719"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "FS2371-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2008-02-11T08:00:13Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2011-08-29T09:08:14Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/GL7459-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "GL7459-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "GT-Network LTD"
+        }, {
+          "name" : "address",
+          "value" : "Calvea Park 1"
+        }, {
+          "name" : "address",
+          "value" : "RG7 8NN, Aldermaston Reading"
+        }, {
+          "name" : "address",
+          "value" : "GB"
+        }, {
+          "name" : "address",
+          "value" : "GB"
+        }, {
+          "name" : "phone",
+          "value" : "+49-3221-1345738"
+        }, {
+          "name" : "fax-no",
+          "value" : "+49-3221-1345738"
+        }, {
+          "name" : "e-mail",
+          "value" : "info@gt-network.ltd.uk"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "GL7459-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2012-07-25T20:21:34Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2017-10-30T22:21:02Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/JLRA2-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "JLRA2-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Joahna Linzi Rita Alcindor"
+        }, {
+          "name" : "address",
+          "value" : "Revolution Ave, Ansuya Estate Suite 9"
+        }, {
+          "name" : "address",
+          "value" : "(0)225 893 Victoria"
+        }, {
+          "name" : "address",
+          "value" : "Republic of Seychelles"
+        }, {
+          "name" : "phone",
+          "value" : "+44 (0)203 286 0807"
+        }, {
+          "name" : "fax-no",
+          "value" : "+44 (0)207 681 2109"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "JLRA2-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2011-01-25T07:45:45Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2011-01-25T07:48:47Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/MF18921-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "MF18921-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Matthew Freitas"
+        }, {
+          "name" : "address",
+          "value" : "Level 2, Lot 19, Lazenda"
+        }, {
+          "name" : "address",
+          "value" : "Commercial Centre, Phase 3, 87007"
+        }, {
+          "name" : "address",
+          "value" : "Federal Territory of Labuan"
+        }, {
+          "name" : "address",
+          "value" : "Malaysia"
+        }, {
+          "name" : "phone",
+          "value" : "+852 8192 7671"
+        }, {
+          "name" : "e-mail",
+          "value" : "support@inboxify.com"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "MF18921-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2019-04-16T16:26:09Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2019-04-16T16:26:09Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/NA3750-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "NA3750-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Nabil Asham"
+        }, {
+          "name" : "address",
+          "value" : "1 Manchester Square"
+        }, {
+          "name" : "address",
+          "value" : "W1U3AB, London"
+        }, {
+          "name" : "address",
+          "value" : "United Kingdom"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "e-mail",
+          "value" : "contact@nuqudy.com"
+        }, {
+          "name" : "phone",
+          "value" : "+44 203 239 3891"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "NA3750-RIPE"
+        }, {
+          "name" : "created",
+          "value" : "2012-07-09T14:15:26Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2012-07-09T14:15:26Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/NFAR"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "NFAR"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "NFOrce Internet Services - Administrative role account"
+        }, {
+          "name" : "address",
+          "value" : "Postbus 1142"
+        }, {
+          "name" : "address",
+          "value" : "4700BC Roosendaal"
+        }, {
+          "name" : "address",
+          "value" : "The Netherlands"
+        }, {
+          "name" : "phone",
+          "value" : "+31 (0)206919299"
+        }, {
+          "name" : "e-mail",
+          "value" : "administration@nforce.com"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "NFAR"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2010-11-13T14:42:50Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2019-02-01T16:14:14Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/NFTR"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "NFTR"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "NFOrce Internet Services - Technical role account"
+        }, {
+          "name" : "address",
+          "value" : "Postbus 1142"
+        }, {
+          "name" : "address",
+          "value" : "4700BC Roosendaal"
+        }, {
+          "name" : "address",
+          "value" : "The Netherlands"
+        }, {
+          "name" : "phone",
+          "value" : "+31 (0)206919299"
+        }, {
+          "name" : "e-mail",
+          "value" : "noc@nforce.com"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "NFTR"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2010-11-13T14:43:05Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2018-07-04T15:22:04Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/se3315-ripe"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "se3315-ripe"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Shlomi Elimeleh"
+        }, {
+          "name" : "address",
+          "value" : "P.O.B 10"
+        }, {
+          "name" : "address",
+          "value" : "60250, Or Yehuda"
+        }, {
+          "name" : "address",
+          "value" : "Israel"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "phone",
+          "value" : "+972 545688015"
+        }, {
+          "name" : "fax-no",
+          "value" : "+972 (3)6050206"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "se3315-ripe"
+        }, {
+          "name" : "created",
+          "value" : "2007-06-26T14:29:02Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2017-10-30T21:55:39Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
