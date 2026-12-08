@@ -1,0 +1,355 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : {
+      "inverse-attribute" : [ {
+        "value" : "org"
+      } ]
+    },
+    "type-filters" : { },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "ORG-DWB2-RIPE"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/109.201.150.144 - 109.201.150.159"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "109.201.150.144 - 109.201.150.159"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "109.201.150.144 - 109.201.150.159"
+        }, {
+          "name" : "netname",
+          "value" : "DulkSolutions"
+        }, {
+          "name" : "descr",
+          "value" : "DulkSolutions"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/BDD28-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "BDD28-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/BDD28-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "BDD28-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DWB2-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-DWB2-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "notify",
+          "value" : "notifications@nforce.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-lower",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2020-03-06T05:12:51Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2020-03-06T05:12:51Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/185.107.82.128 - 185.107.82.143"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.107.82.128 - 185.107.82.143"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.107.82.128 - 185.107.82.143"
+        }, {
+          "name" : "netname",
+          "value" : "REDIUM"
+        }, {
+          "name" : "descr",
+          "value" : "Redium BV"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/BDD28-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "BDD28-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/BDD28-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "BDD28-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DWB2-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-DWB2-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "notify",
+          "value" : "notifications@nforce.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-lower",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2018-07-12T13:40:45Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2018-07-12T13:40:45Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "role",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/role/AR44936-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "AR44936-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "role",
+          "value" : "Abuse Role"
+        }, {
+          "name" : "address",
+          "value" : "Velperweg 67"
+        }, {
+          "name" : "address",
+          "value" : "6824 BG Arnhem, NL"
+        }, {
+          "name" : "e-mail",
+          "value" : "abuse@redium.net"
+        }, {
+          "name" : "abuse-mailbox",
+          "value" : "abuse@redium.net"
+        }, {
+          "name" : "phone",
+          "value" : "+31 (0)202182570"
+        }, {
+          "name" : "fax-no",
+          "value" : "+31 (0)202182576"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DWB2-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-DWB2-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "AR44936-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2018-01-30T16:46:16Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2018-01-30T17:16:53Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/person/BDD28-RIPE"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "BDD28-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "B. den Dulk"
+        }, {
+          "name" : "address",
+          "value" : "Velperweg 67"
+        }, {
+          "name" : "address",
+          "value" : "6824 BG Arnhem, NL"
+        }, {
+          "name" : "e-mail",
+          "value" : "support@redium.net"
+        }, {
+          "name" : "phone",
+          "value" : "+31 (0)202182570"
+        }, {
+          "name" : "fax-no",
+          "value" : "+31 (0)202182576"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DWB2-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-DWB2-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "BDD28-RIPE"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2015-10-10T15:02:13Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2018-01-30T17:16:22Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
