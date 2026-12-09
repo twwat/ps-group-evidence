@@ -1,0 +1,117 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "45.148.152.0/22"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/45.148.152.0 - 45.148.155.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "45.148.152.0 - 45.148.155.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "45.148.152.0 - 45.148.155.255"
+        }, {
+          "name" : "netname",
+          "value" : "SC-NET-20190903"
+        }, {
+          "name" : "country",
+          "value" : "UA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-IL878-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-IL878-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/iNET12-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "iNET12-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/iNET12-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "iNET12-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ALLOCATED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/T-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "T-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "RIPE-NCC-HM-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2024-02-05T16:20:35Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2024-02-05T18:41:27Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
