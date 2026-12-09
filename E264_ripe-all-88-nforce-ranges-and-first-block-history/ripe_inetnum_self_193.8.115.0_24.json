@@ -1,0 +1,123 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "193.8.115.0/24"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/193.8.115.0 - 193.8.115.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "193.8.115.0 - 193.8.115.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "193.8.115.0 - 193.8.115.255"
+        }, {
+          "name" : "netname",
+          "value" : "NET-193-8-115-0-24"
+        }, {
+          "name" : "country",
+          "value" : "US"
+        }, {
+          "name" : "geofeed",
+          "value" : "https://geofeed.ipxo.com/geofeed.txt"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-AA2900-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-AA2900-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/AA40916-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "AA40916-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/AA40916-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "AA40916-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/AA40916-RIPE"
+          },
+          "name" : "abuse-c",
+          "value" : "AA40916-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "remarks",
+          "value" : "End User Organization"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/netutils-mnt"
+          },
+          "name" : "mnt-by",
+          "value" : "netutils-mnt",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2024-03-15T20:32:20Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2025-02-12T15:20:14Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
