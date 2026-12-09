@@ -252,6 +252,7 @@ Each folder is one item of evidence.
 |  | [E260](E260_isoc-il-whois-nsa-securest-dns-domain-li/) | 2026-12-09 | Israeli domain registry whois (whois.isoc.org.il, port 43) for nsa.co.il, dns.org.il, securest.co.il, domain.co.il; rdap.nic.ch for domain.li; curl of www.domain.li front page; 2026-12-08/09 | [Link](https://www.isoc.org.il/domain-name-registry) |
 |  | [E261](E261_ripestat-192.115.107.0-24-history-and-shlomix.com/) | 2026-12-08 | RIPEstat historical-whois (versions 1,2,3,5,7 and list), routing-history and reverse-dns for 192.115.107.0/24; RIPE REST inetnum 192.115.107.0/24 and 82.80.253.15; Verisign RDAP shlomix.com; 2026-12-08 | [Link](https://stat.ripe.net/data/historical-whois/data.json?resource=192.115.107.0/24) |
 |  | [E262](E262_gransy-registrar-rdap-group-domains-and-nameservers/) | 2026-12-09 | rdap.org -> registry RDAP and each domain's registrar RDAP (Gransy, NiceNIC, easyDNS) for 25 group, NFOrce and Securest domains plus godns.com; RIPE REST 185.136.96.237; Python name resolution of ns*.godns.com and ns*.dns.org.il; 2026-12-08/09 | [Link](https://rdap.org/domain/motherless.com) |
+|  | [E263](E263_kvk-mirror-transfirm-nforce-entertainment-bv/) | 2026-12-08 | transfirm.nl organisation page for NForce Entertainment B.V. (KvK 20110430), a mirror of the Dutch Handelsregister change log; curl 2026-12-08 | [Link](https://www.transfirm.nl/nl/organisatie/201104300000-nforce-entertainment-b.v.) |
 
 ## Footnotes in the forum post
 
