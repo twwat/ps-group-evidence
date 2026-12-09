@@ -257,6 +257,7 @@ Each folder is one item of evidence.
 |  | [E265](E265_registrars-of-domains-on-other-nforce-customers/) | 2026-12-09 | urlscan.io search page.asn:AS43350 AND date:>now-365d (1,000 most recent results, 545 apex domains), each domain's IP placed in NFOrce's RIPE blocks (E264), then registry RDAP (Verisign for .com/.net, rdap.org otherwise; the raw responses combined in one file keyed by domain); 2026-12-09 | [Link](https://urlscan.io/search/#page.asn%3AAS43350) |
 |  | [E266](E266_ripestat-46.166.189.32-29-motherless-2015-block-history/) | 2026-12-09 | RIPEstat historical-whois for 46.166.189.32 - 46.166.189.39 (version list and version 1), 2026-12-09 | [Link](https://stat.ripe.net/data/historical-whois/data.json?resource=46.166.189.32%20-%2046.166.189.39) |
 |  | [E267](E267_pieter-taks-cv-nforce-founder/) | 2026-06-04 | Pieter Taks's CV, www.ptholding.com/Resume_Pieter_Taks.pdf (Last-Modified 2026-06-04), curl 2026-12-08; text extracted with pdftotext -layout | [Link](https://www.ptholding.com/Resume_Pieter_Taks.pdf) |
+|  | [E268](E268_nforce-reseller-master-agreement-elimeleh/) | 2023-03-09 | NFOrce's Reseller Master Agreement, www.nforce.com/policies/Reseller - Agreement.pdf (Last-Modified 2023-03-10), curl 2026-12-08; text extracted with pdftotext -enc UTF-8 -layout | [Link](https://www.nforce.com/policies/Reseller%20-%20Agreement.pdf) |
 
 ## Footnotes in the forum post
 
