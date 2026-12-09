@@ -1,0 +1,204 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      }, {
+        "value" : "all-more"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "194.62.132.0/22"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/194.62.132.0 - 194.62.133.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "194.62.132.0 - 194.62.133.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "194.62.132.0 - 194.62.133.255"
+        }, {
+          "name" : "netname",
+          "value" : "UK-RR-20211018"
+        }, {
+          "name" : "country",
+          "value" : "GB"
+        }, {
+          "name" : "descr",
+          "value" : "London, United Kingdom"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-RR205-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-RR205-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/IP-RIPE"
+          },
+          "name" : "mnt-by",
+          "value" : "IP-RIPE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2021-10-18T18:25:19Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2021-10-18T18:25:23Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/194.62.134.0 - 194.62.135.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "194.62.134.0 - 194.62.135.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "194.62.134.0 - 194.62.135.255"
+        }, {
+          "name" : "netname",
+          "value" : "UK-RR-20211018"
+        }, {
+          "name" : "country",
+          "value" : "GB"
+        }, {
+          "name" : "descr",
+          "value" : "London, United Kingdom"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-RR205-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-RR205-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/IP-RIPE"
+          },
+          "name" : "mnt-by",
+          "value" : "IP-RIPE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2021-10-18T18:25:19Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2021-10-18T18:25:23Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
