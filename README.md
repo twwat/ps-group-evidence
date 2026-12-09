@@ -250,6 +250,7 @@ Each folder is one item of evidence.
 |  | [E258](E258_adsmediabox-other-callers-sendvid-embeds-and-porntrex-copies/) | 2026-10-14 | urlscan.io result API for the 18 scans in E046 (2025-12-20 to 2026-10-14) whose page is not a group or porntrex-family site, fetched 2026-12-08 | [Link](https://urlscan.io/search/#adsmediabox.com) |
 |  | [E259](E259_ripe-every-organisation-and-contact-nforce-created/) | 2026-12-08 | RIPE Database REST API, inverse lookups: every organisation and person object maintained by MNT-NFORCE, and every address block linked to each of NFOrce's six customer organisations, fetched 2026-12-08 22:45 UTC | [Link](https://rest.db.ripe.net/search.json?query-string=MNT-NFORCE&inverse-attribute=mnt-by&type-filter=organisation&flags=r&flags=B) |
 |  | [E260](E260_isoc-il-whois-nsa-securest-dns-domain-li/) | 2026-12-09 | Israeli domain registry whois (whois.isoc.org.il, port 43) for nsa.co.il, dns.org.il, securest.co.il, domain.co.il; rdap.nic.ch for domain.li; curl of www.domain.li front page; 2026-12-08/09 | [Link](https://www.isoc.org.il/domain-name-registry) |
+|  | [E261](E261_ripestat-192.115.107.0-24-history-and-shlomix.com/) | 2026-12-08 | RIPEstat historical-whois (versions 1,2,3,5,7 and list), routing-history and reverse-dns for 192.115.107.0/24; RIPE REST inetnum 192.115.107.0/24 and 82.80.253.15; Verisign RDAP shlomix.com; 2026-12-08 | [Link](https://stat.ripe.net/data/historical-whois/data.json?resource=192.115.107.0/24) |
 
 ## Footnotes in the forum post
 
