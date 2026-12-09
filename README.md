@@ -258,6 +258,7 @@ Each folder is one item of evidence.
 |  | [E266](E266_ripestat-46.166.189.32-29-motherless-2015-block-history/) | 2026-12-09 | RIPEstat historical-whois for 46.166.189.32 - 46.166.189.39 (version list and version 1), 2026-12-09 | [Link](https://stat.ripe.net/data/historical-whois/data.json?resource=46.166.189.32%20-%2046.166.189.39) |
 |  | [E267](E267_pieter-taks-cv-nforce-founder/) | 2026-06-04 | Pieter Taks's CV, www.ptholding.com/Resume_Pieter_Taks.pdf (Last-Modified 2026-06-04), curl 2026-12-08; text extracted with pdftotext -layout | [Link](https://www.ptholding.com/Resume_Pieter_Taks.pdf) |
 |  | [E268](E268_nforce-reseller-master-agreement-elimeleh/) | 2023-03-09 | NFOrce's Reseller Master Agreement, www.nforce.com/policies/Reseller - Agreement.pdf (Last-Modified 2023-03-10), curl 2026-12-08; text extracted with pdftotext -enc UTF-8 -layout | [Link](https://www.nforce.com/policies/Reseller%20-%20Agreement.pdf) |
+|  | [E269](E269_ripe-fulltext-taks-no-nforce-contact/) | 2026-12-09 | RIPE database full-text search q=Taks (apps.db.ripe.net fulltextsearch, 100 rows), 2026-12-09 | [Link](https://apps.db.ripe.net/db-web-ui/fulltextsearch?searchTerm=Taks) |
 
 ## Footnotes in the forum post
 
