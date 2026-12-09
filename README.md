@@ -255,6 +255,7 @@ Each folder is one item of evidence.
 |  | [E263](E263_kvk-mirror-transfirm-nforce-entertainment-bv/) | 2026-12-08 | transfirm.nl organisation page for NForce Entertainment B.V. (KvK 20110430), a mirror of the Dutch Handelsregister change log; curl 2026-12-08 | [Link](https://www.transfirm.nl/nl/organisatie/201104300000-nforce-entertainment-b.v.) |
 |  | [E264](E264_ripe-all-88-nforce-ranges-and-first-block-history/) | 2026-12-08 | RIPE REST search.json for each of NFOrce's 88 announced IPv4 ranges (the range object, and its more-specifics with flags M, r, B), 2026-12-08; RIPEstat historical-whois versions 1-15 of 77.247.176.32/27 | [Link](https://rest.db.ripe.net/search.json?query-string=77.247.176.0/21&type-filter=inetnum&flags=M&flags=r&flags=B) |
 |  | [E265](E265_registrars-of-domains-on-other-nforce-customers/) | 2026-12-09 | urlscan.io search page.asn:AS43350 AND date:>now-365d (1,000 most recent results, 545 apex domains), each domain's IP placed in NFOrce's RIPE blocks (E264), then registry RDAP (Verisign for .com/.net, rdap.org otherwise; the raw responses combined in one file keyed by domain); 2026-12-09 | [Link](https://urlscan.io/search/#page.asn%3AAS43350) |
+|  | [E266](E266_ripestat-46.166.189.32-29-motherless-2015-block-history/) | 2026-12-09 | RIPEstat historical-whois for 46.166.189.32 - 46.166.189.39 (version list and version 1), 2026-12-09 | [Link](https://stat.ripe.net/data/historical-whois/data.json?resource=46.166.189.32%20-%2046.166.189.39) |
 
 ## Footnotes in the forum post
 
