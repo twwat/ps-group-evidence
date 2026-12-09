@@ -1,0 +1,188 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      }, {
+        "value" : "all-more"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "83.171.232.0/22"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/83.171.232.0 - 83.171.233.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "83.171.232.0 - 83.171.233.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "83.171.232.0 - 83.171.233.255"
+        }, {
+          "name" : "netname",
+          "value" : "NL-RR-20181123"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "name" : "descr",
+          "value" : "Amsterdam"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-RR205-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-RR205-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/IP-RIPE"
+          },
+          "name" : "mnt-by",
+          "value" : "IP-RIPE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2018-11-23T17:13:38Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-08-18T19:33:40Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/83.171.234.0 - 83.171.235.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "83.171.234.0 - 83.171.235.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "83.171.234.0 - 83.171.235.255"
+        }, {
+          "name" : "netname",
+          "value" : "NL-RR-20181123"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "name" : "descr",
+          "value" : "Amsterdam"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-RR205-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-RR205-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/RR13560-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "RR13560-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/IP-RIPE"
+          },
+          "name" : "mnt-by",
+          "value" : "IP-RIPE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2018-11-23T17:13:38Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-08-18T19:33:56Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
