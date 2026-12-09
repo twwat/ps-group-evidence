@@ -1,0 +1,118 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "192.115.107.0/24"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/192.115.107.0 - 192.115.107.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "192.115.107.0 - 192.115.107.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "192.115.107.0 - 192.115.107.255"
+        }, {
+          "name" : "netname",
+          "value" : "SHLOMI-ELIMELEH"
+        }, {
+          "name" : "descr",
+          "value" : "SHLOMIX-COM"
+        }, {
+          "name" : "country",
+          "value" : "IL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/BNT1-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "BNT1-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/role/BHT2-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "BHT2-RIPE",
+          "referenced-type" : "role"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "remarks",
+          "value" : "please send ABUSE complains to abuse@bezeqint.net"
+        }, {
+          "name" : "remarks",
+          "value" : "INFRA-AW"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/AS8551-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "AS8551-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/AS8551-MNT"
+          },
+          "name" : "mnt-lower",
+          "value" : "AS8551-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2004-01-13T05:17:20Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2026-06-17T08:33:49Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
