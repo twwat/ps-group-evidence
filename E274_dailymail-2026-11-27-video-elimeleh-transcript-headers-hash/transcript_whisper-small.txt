@@ -1,0 +1,17 @@
+Machine transcript (faster-whisper 'small', CPU int8) of the Daily Mail video 1024x576_MP4_6585810855185725195.mp4; times are mm:ss from the start
+[00:00.00 - 00:05.52] It's the sinister website at the heart of the shocking kidnap and murder of Sonja Exelbe,
+[00:05.52 - 00:13.04] stabbed to death by this man, Dwayne Hall, after they met on the sick fetish website Motherless.
+[00:13.04 - 00:19.28] That no longer exists but we're in the Netherlands on the trail of the IT company that hosted it
+[00:19.28 - 00:26.32] on its servers. This building behind me one morning in July was a scene of quite a major
+[00:26.32 - 00:32.96] police operation. It was raided by Dutch police. They entered the building and impounded a load of
+[00:32.96 - 00:40.80] computer servers. It is a data center run by a company called Enforce and it was providing what's
+[00:40.80 - 00:47.92] known as web hosting services to Motherless. Well there's that Enforce. It doesn't seem to be opening.
+[00:47.92 - 00:54.32] A man came to the gate. Now he does not work for Enforce but what he did know was the owner
+[00:54.32 - 00:59.36] of Enforce is a chap called Simon. He gave us Simon's email address so that means we can get in
+[00:59.36 - 01:04.16] touch with him. Well I finally found my man. There were three people in the little room and one of
+[01:04.16 - 01:11.12] them was Simon Ellamy. He's the guy who runs the company. He's the guy who hosted Motherless
+[01:11.12 - 01:16.96] and it's appalling material. I managed to get him talking and in the end we spoke for almost
+[01:16.96 - 01:23.76] an hour. The moment you're discussing morality you can never win. It's a battle that nobody
+[01:23.76 - 01:29.60] can win it because your moral, my moral and somebody else's moral are completely different.
+[01:29.60 - 01:36.64] Simon Ellamy insists that his operations were 100% legal but Sonya XLB's horrific
+[01:36.64 - 01:43.20] killing has thrown new light on these dark porn networks and the servers that host them.
