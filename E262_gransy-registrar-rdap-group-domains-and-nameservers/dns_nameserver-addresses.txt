@@ -1,0 +1,11 @@
+resolved 2026-12-09T00:09:51Z (Python socket.gethostbyname_ex)
+ns11.godns.com ['185.136.96.237']
+ns22.godns.com ['185.136.97.237']
+ns33.godns.com ['185.136.98.237']
+ns44.godns.com ['185.136.99.237']
+ns11.dns.org.il ['185.136.96.237']
+ns22.dns.org.il ['185.136.97.237']
+ns33.dns.org.il ['185.136.98.237']
+ns44.dns.org.il ['185.136.99.237']
+ns1.dns.org.il ['77.247.177.11']
+ns2.dns.org.il ['77.247.177.22']
