@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 09 Dec 2026 00:20:38 GMT
+Content-Type: application/pdf
+Content-Length: 161267
+Last-Modified: Thu, 04 Jun 2026 09:02:03 GMT
+Connection: keep-alive
+ETag: "6a213f0b-275f3"
+X-Powered-By: PleskLin
+Accept-Ranges: bytes
+
