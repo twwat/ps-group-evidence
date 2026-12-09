@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Date: Wed, 09 Dec 2026 00:30:59 GMT
+Server: Apache
+X-Frame-Options: sameorigin
+Vary: Content-Type,Accept-Encoding
+Last-Modified: Fri, 10 Mar 2023 14:21:27 GMT
+ETag: "2030e-5f68c7a16d9ee"
+Accept-Ranges: bytes
+Content-Length: 131854
+X-Frame-Options: sameorigin
+Content-Type: application/pdf
+
