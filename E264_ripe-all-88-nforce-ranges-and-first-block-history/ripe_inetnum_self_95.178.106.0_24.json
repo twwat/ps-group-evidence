@@ -1,0 +1,118 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "95.178.106.0/24"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/95.178.106.0 - 95.178.106.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "95.178.106.0 - 95.178.106.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "95.178.106.0 - 95.178.106.255"
+        }, {
+          "name" : "netname",
+          "value" : "FTB-NEDERLAND"
+        }, {
+          "name" : "descr",
+          "value" : "Network services customers"
+        }, {
+          "name" : "descr",
+          "value" : "Reference: FTB Nederland"
+        }, {
+          "name" : "remarks",
+          "value" : "Abuse email: info@ftb-nederland.nl"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-FNB8-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-FNB8-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/MD26423-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "MD26423-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/MD26423-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "MD26423-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/TNGNET-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "TNGNET-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2020-04-26T14:55:13Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-06-16T13:14:34Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
