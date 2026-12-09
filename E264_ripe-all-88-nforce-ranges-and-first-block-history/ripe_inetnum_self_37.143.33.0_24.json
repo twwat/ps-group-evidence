@@ -1,0 +1,131 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "37.143.33.0/24"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/37.143.33.0 - 37.143.33.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "37.143.33.0 - 37.143.33.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "37.143.33.0 - 37.143.33.255"
+        }, {
+          "name" : "netname",
+          "value" : "NFORCE_ENTERTAINMENT"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-NE3-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-NE3-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFAR"
+          },
+          "name" : "admin-c",
+          "value" : "NFAR",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/NFTR"
+          },
+          "name" : "tech-c",
+          "value" : "NFTR",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "name" : "notify",
+          "value" : "notifications@nforce.com"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-by",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-lower",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "remarks",
+          "value" : "INFRA-AW"
+        }, {
+          "name" : "created",
+          "value" : "2013-08-18T22:13:33Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2024-06-03T13:57:55Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
