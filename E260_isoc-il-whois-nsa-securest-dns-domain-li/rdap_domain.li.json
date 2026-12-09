@@ -1,0 +1,100 @@
+{
+    "rdapConformance": [
+        "rdap_level_0"
+    ],
+    "notices": [
+        {
+            "title": "Acceptable Use Policy (AUP)",
+            "description": [
+                "This information is subject to an Acceptable Use Policy."
+            ],
+            "links": [
+                {
+                    "rel": "alternate",
+                    "type": "text/html",
+                    "href": "https://www.nic.ch/terms/aup/"
+                }
+            ]
+        }
+    ],
+    "objectClassName": "domain",
+    "ldhName": "domain.li",
+    "switch_name": "domain.li",
+    "handle": "domain.li",
+    "entities": [
+        {
+            "objectClassName": "entity",
+            "roles": [
+                "registrar"
+            ],
+            "vcardArray": [
+                "vcard",
+                [
+                    [
+                        "version",
+                        {
+                        },
+                        "text",
+                        "4.0"
+                    ],
+                    [
+                        "org",
+                        {
+                        },
+                        "text",
+                        "Swizzonic AG"
+                    ],
+                    [
+                        "adr",
+                        {
+                        },
+                        "text",
+                        [
+                            "",
+                            "",
+                            "Badenerstrasse 47",
+                            "Zürich",
+                            "",
+                            "8004",
+                            "CH"
+                        ]
+                    ],
+                    [
+                        "kind",
+                        {
+                        },
+                        "text",
+                        "group"
+                    ]
+                ]
+            ],
+            "url": "https://www.swizzonic.ch/company/kontaktiere-uns/"
+        }
+    ],
+    "status": [
+        "active"
+    ],
+    "events": [
+        {
+            "eventAction": "registration",
+            "eventDate": "1998-08-18"
+        }
+    ],
+    "secureDNS": {
+        "delegationSigned": false
+    },
+    "nameservers": [
+        {
+            "ldhName": "carl.ns.cloudflare.com",
+            "objectClassName": "nameserver",
+            "ipAddresses": {
+            }
+        },
+        {
+            "ldhName": "uma.ns.cloudflare.com",
+            "objectClassName": "nameserver",
+            "ipAddresses": {
+            }
+        }
+    ]
+}
