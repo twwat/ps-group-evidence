@@ -1,0 +1,48 @@
+
+% The data in the WHOIS database of the .il registry is provided
+% by ISOC-IL for information purposes, and to assist persons in 
+% obtaining information about or related to a domain name 
+% registration record. ISOC-IL does not guarantee its accuracy.
+% By submitting a WHOIS query, you agree that you will use this
+% Data only for lawful purposes and that, under no circumstances
+% will you use this Data to: (1) allow, enable, or otherwise 
+% support the transmission of mass unsolicited, commercial 
+% advertising or solicitations via e-mail (spam); 
+% or  (2) enable high volume, automated, electronic processes that 
+% apply to ISOC-IL (or its systems).
+% ISOC-IL reserves the right to modify these terms at any time.
+% By submitting this query, you agree to abide by this policy.
+ 
+query:        securest.co.il
+
+reg-name:     securest
+domain:       securest.co.il
+
+registrant:   Securest Ltd.
+e-mail:       badsyntax AT gmail.com
+nserver:      ns1.dns.org.il 
+nserver:      ns2.dns.org.il 
+assigned:     23-01-2007
+validity:     23-01-2031
+DNSSEC:       unsigned
+status:       Transfer Locked
+changed:      domain-registrar AT isoc.org.il 20070123 (Assigned)
+changed:      domain-registrar AT isoc.org.il 20110206 (Changed)
+changed:      domain-registrar AT isoc.org.il 20110227 (Changed)
+changed:      domain-registrar AT isoc.org.il 20180318 (Changed)
+changed:      domain-registrar AT isoc.org.il 20180325 (Changed)
+changed:      domain-registrar AT isoc.org.il 20180330 (Transferred)
+changed:      domain-registrar AT isoc.org.il 20180415 (Changed)
+
+admin e-mail: admin AT securest.biz
+changed:      Managing Registrar 20180321
+changed:      Managing Registrar 20180614
+
+tech e-mail:  admin AT securest.biz
+changed:      Managing Registrar 20180321
+changed:      Managing Registrar 20180614
+
+registrar name: Securest Ltd
+registrar info: http://www.domain.li/
+
+% Rights to the data above are restricted by copyright.
