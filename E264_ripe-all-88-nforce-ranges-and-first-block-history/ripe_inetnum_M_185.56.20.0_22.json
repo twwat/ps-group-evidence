@@ -1,0 +1,324 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      }, {
+        "value" : "all-more"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "185.56.20.0/22"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/185.56.20.0 - 185.56.20.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.20.0 - 185.56.20.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.20.0 - 185.56.20.255"
+        }, {
+          "name" : "netname",
+          "value" : "INFRASTRUCTURE-NFORCE"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL8-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL8-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2022-02-16T12:00:20Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-02-16T12:00:20Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/185.56.21.0 - 185.56.21.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.21.0 - 185.56.21.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.21.0 - 185.56.21.255"
+        }, {
+          "name" : "netname",
+          "value" : "INFRASTRUCTURE-NFORCE"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL8-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL8-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2022-02-16T14:26:23Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-02-16T14:26:23Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/185.56.22.0 - 185.56.22.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.22.0 - 185.56.22.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.22.0 - 185.56.22.255"
+        }, {
+          "name" : "netname",
+          "value" : "INFRASTRUCTURE-NFORCE"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL8-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL8-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2022-02-16T14:27:22Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-02-16T14:27:22Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    }, {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/185.56.23.0 - 185.56.23.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.23.0 - 185.56.23.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.23.0 - 185.56.23.255"
+        }, {
+          "name" : "netname",
+          "value" : "INFRASTRUCTURE-NFORCE"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ASSIGNED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL8-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL8-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "created",
+          "value" : "2022-02-16T14:28:06Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2022-02-16T14:28:06Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
