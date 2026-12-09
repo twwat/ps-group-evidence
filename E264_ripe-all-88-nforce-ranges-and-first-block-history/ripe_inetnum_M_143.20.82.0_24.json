@@ -1,0 +1,19 @@
+{
+  "link" : {
+    "type" : "locator",
+    "href" : "https://rest.db.ripe.net/search/?query-string=143.20.82.0/24&type-filter=inetnum&flags=M&flags=r&flags=B"
+  },
+  "errormessages" : {
+    "errormessage" : [ {
+      "severity" : "Error",
+      "text" : "ERROR:101: no entries found\n\nNo entries found in source %s.\n",
+      "args" : [ {
+        "value" : "RIPE"
+      } ]
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  }
+}
