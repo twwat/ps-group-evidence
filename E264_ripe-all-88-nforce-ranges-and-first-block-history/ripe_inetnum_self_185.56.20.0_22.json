@@ -1,0 +1,131 @@
+{
+  "service" : {
+    "name" : "search"
+  },
+  "parameters" : {
+    "inverse-lookup" : { },
+    "type-filters" : {
+      "type-filter" : [ {
+        "id" : "inetnum"
+      } ]
+    },
+    "flags" : {
+      "flag" : [ {
+        "value" : "no-referenced"
+      }, {
+        "value" : "no-filtering"
+      } ]
+    },
+    "query-strings" : {
+      "query-string" : [ {
+        "value" : "185.56.20.0/22"
+      } ]
+    },
+    "sources" : { }
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "inetnum",
+      "link" : {
+        "type" : "locator",
+        "href" : "https://rest.db.ripe.net/ripe/inetnum/185.56.20.0 - 185.56.23.255"
+      },
+      "source" : {
+        "id" : "ripe"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.20.0 - 185.56.23.255"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "inetnum",
+          "value" : "185.56.20.0 - 185.56.23.255"
+        }, {
+          "name" : "netname",
+          "value" : "UK-DEDINETWORKS-20140429"
+        }, {
+          "name" : "geoloc",
+          "value" : "51.587528 4.305060"
+        }, {
+          "name" : "country",
+          "value" : "NL"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/organisation/ORG-DNL9-RIPE"
+          },
+          "name" : "org",
+          "value" : "ORG-DNL9-RIPE",
+          "referenced-type" : "organisation"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "admin-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/person/DNL9-RIPE"
+          },
+          "name" : "tech-c",
+          "value" : "DNL9-RIPE",
+          "referenced-type" : "person"
+        }, {
+          "name" : "status",
+          "value" : "ALLOCATED PA"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/RIPE-NCC-HM-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "RIPE-NCC-HM-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/DNL-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "DNL-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "https://rest.db.ripe.net/ripe/mntner/MNT-NFORCE"
+          },
+          "name" : "mnt-routes",
+          "value" : "MNT-NFORCE",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "notify",
+          "value" : "admin@dedinetworks.com"
+        }, {
+          "name" : "created",
+          "value" : "2014-04-29T14:14:55Z"
+        }, {
+          "name" : "last-modified",
+          "value" : "2020-10-30T20:02:53Z"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
+      }
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "https://docs.db.ripe.net/terms-conditions.html"
+  },
+  "version" : {
+    "version" : "1.125",
+    "timestamp" : "2026-11-20T10:19:03Z",
+    "commit-id" : "1c96e86"
+  }
+}
