@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+X-Origin-App: api.hacienda.go.cr
+X-Origin-Route: GET /fe/ae
+Cache-Control: private, no-cache, no-store, must-revalidate
+Expires: -1
+Pragma: no-cache
+Content-Type: application/json; charset=utf-8
+Content-Length: 755
+ETag: W/"2f3-9orMxt3sVvnLsT6PKZVMy/DxspE"
+Date: Wed, 09 Dec 2026 01:22:12 GMT
+Connection: keep-alive
+Set-Cookie: Sesion03d94531=0320156b28d019823c5bdcf64d9546244f84ef8889f0127fea4aceab134e8a9495d0a983247b5fda29ded4b05bc5269731d90f36fc; Path=/; Domain=.api.hacienda.go.cr; Secure; HttpOnly
+Alt-Svc: h3=":443"; ma=93600
+Akamai-GRN: 0.0e182117.1796779332.e7777590
+Set-Cookie: _abck=BC7238C79381E4D60470501CDF94DE01~-1~YAAQDhghF+lV2i6iAQAAEtRkWBE0ZzC+eikEGllSsAoYKMfGy5lUtQF+bn6NrNgx0ACipI40lacgNR0zmRCELxr+RwXC7+R9PP8xi364x9tyR+13rOIQr23Ha4IOQ9F84ZnB8x4/Wu5Df5rvR2EfBrXVXnXa8kRiE0DR76682TjOQ7z4bj1fGoowJT/o0oZIoODlkLQ3uEmdl1qHXC/sSzVHJMJdzl4SQAH5bqb2/m4WEj0fm2hSclNDg/mH79O/7i1vCcb5katn39UyCwPQUMG0/AselLCPjvBzBFlOkDDuY0N+nKSq519+adxooLXwjff0zbjGP0+JVCX5m3VUr0VVRYrciTC66h6r244vNZMuRiJZ/qU2zMXcWR8wrotGlJ/baF8DyoouLFkmMomUFLUlitGbH/RKBDSRKQ95Uyxz1rBCvSck2wV+rD0AULBa7jeKv2BdUpvx~-1~-1~-1~-1~-1; Domain=.hacienda.go.cr; Path=/; Expires=Thu, 09 Dec 2027 01:22:12 GMT; Max-Age=31536000; Secure
+Set-Cookie: bm_sz=62A0788437E544707ED238526A450E1D~YAAQDhghF+pV2i6iAQAAEtRkWAK7Pt0sWwHnXywFl6Sw5jt7IAuj27jCfBloQotxtM5fBOCwHf5bCXFgQeF7wjc0+5UdWMo2RH3QWYdD00hN4/8pjoVCF4LV9plVuz+yRsVaffc6ggM3UvpKzd65pKSchS4bxXYIpvSXvCrRpZIro6IH0rUdTKzmLXyn4NTgZPs1RSytEofrkJXyaheHSV4FRhLlUr848X5q+FREDgV/Gjb1jmGHktJ19ZFGpcfVq1RbQZup75WMp0af9Hdg3OPj9YaRvtT1yi5kYddtcHPxL26jWeCZ0t5oar25rm8WKG6Ex6ifElByLh0G13UmuJgo2R4vhPL/eAsbB5MJUnVehQ==~3291191~3159361; Domain=.hacienda.go.cr; Path=/; Expires=Wed, 09 Dec 2026 05:22:12 GMT; Max-Age=14400
+
